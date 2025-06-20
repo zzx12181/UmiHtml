@@ -73,7 +73,7 @@ export default function Page() {
                                 className="text-xl font-semibold text-gray-800"
                                 data-oid="px65w5i"
                             >
-                                全链路UDI合规管理专家
+                                南通灵西智码科技有限公司
                             </span>
                         </div>
                         <div className="hidden md:flex space-x-8" data-oid="g_d.uxz">
@@ -622,11 +622,11 @@ export default function Page() {
                                     </span>
                                 </div>
                                 <span className="text-lg font-semibold" data-oid="j3hbmab">
-                                    UDI管理专家
+                                    南通灵西智码科技有限公司
                                 </span>
                             </div>
                             <p className="text-gray-400" data-oid="hld5s7h">
-                                全链路UDI合规管理解决方案提供商
+                                南通灵西智码科技有限公司 - 全链路UDI合规管理解决方案提供商
                             </p>
                         </div>
                         <div data-oid="-1b.ugn">
@@ -668,7 +668,8 @@ export default function Page() {
                         data-oid="g6pf7x:"
                     >
                         <p data-oid="_:nl9gl">
-                            &copy; 2024 UDI管理专家. 保留所有权利. | 隐私政策 | 服务条款
+                            &copy; 2024 南通灵西智码科技有限公司. 保留所有权利. | 隐私政策 |
+                            服务条款
                         </p>
                     </div>
                 </div>
