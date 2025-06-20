@@ -60,15 +60,14 @@ export default function Page() {
             <header className="bg-white shadow-sm border-b border-blue-100" data-oid="vxe8z7o">
                 <div className="max-w-7xl mx-auto px-6 py-4" data-oid="-lc4214">
                     <nav className="flex justify-between items-center" data-oid=".37qvf9">
-                        <div className="flex items-center space-x-2" data-oid="kk9ix7p">
-                            <div
-                                className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center"
+                        <div className="flex items-center space-x-3" data-oid="kk9ix7p">
+                            <img
+                                src="/logo.png"
+                                alt="南通灵西智码科技有限公司"
+                                className="w-10 h-10"
                                 data-oid="wv:v6e4"
-                            >
-                                <span className="text-white font-bold text-sm" data-oid="pfekkbd">
-                                    UDI
-                                </span>
-                            </div>
+                            />
+
                             <span
                                 className="text-xl font-semibold text-gray-800"
                                 data-oid="px65w5i"
@@ -609,18 +608,14 @@ export default function Page() {
                 <div className="max-w-7xl mx-auto px-6" data-oid="b2kuzy5">
                     <div className="grid md:grid-cols-4 gap-8" data-oid="e_uu_c:">
                         <div data-oid="wsvyc33">
-                            <div className="flex items-center space-x-2 mb-4" data-oid="6jlsbkf">
-                                <div
-                                    className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center"
+                            <div className="flex items-center space-x-3 mb-4" data-oid="6jlsbkf">
+                                <img
+                                    src="/logo.png"
+                                    alt="南通灵西智码科技有限公司"
+                                    className="w-8 h-8"
                                     data-oid="fnq_d:a"
-                                >
-                                    <span
-                                        className="text-white font-bold text-sm"
-                                        data-oid="5smv3-u"
-                                    >
-                                        UDI
-                                    </span>
-                                </div>
+                                />
+
                                 <span className="text-lg font-semibold" data-oid="j3hbmab">
                                     南通灵西智码科技有限公司
                                 </span>
@@ -668,8 +663,7 @@ export default function Page() {
                         data-oid="g6pf7x:"
                     >
                         <p data-oid="_:nl9gl">
-                            &copy; 2024 南通灵西智码科技有限公司. 保留所有权利. | 隐私政策 |
-                            服务条款
+                            © 2025 南通灵西智码科技有限公司. 保留所有权利. | 隐私政策 | 服务条款
                         </p>
                     </div>
                 </div>
