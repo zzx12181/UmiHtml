@@ -13,7 +13,7 @@ export default function Page() {
     const features = [
         {
             id: 'production',
-            title: 'UDI申报管理',
+            title: 'DI申报管理',
             description: '直连国家药监局数据库，自动校验DI格式',
             value: '注册效率提升50%，人工审核减少70%',
             icon: '📋',
@@ -559,15 +559,13 @@ export default function Page() {
                             </div>
                         </div>
                         <div className="mt-8 p-6 bg-blue-50 rounded-xl" data-oid="n23vhhw">
-                            <p className="text-gray-700 italic text-center" data-oid="kyyplus">
+                            <p
+                                className="text-gray-700 italic text-center"
+                                data-oid="kyyplus"
+                                key="olk-U3f0"
+                            >
                                 "通过UDI系统，我们实现了从生产到临床的全流程数字化管理，
                                 不仅满足了药监局的合规要求，还大大提升了运营效率。"
-                            </p>
-                            <p
-                                className="text-center mt-4 font-semibold text-gray-900"
-                                data-oid="0zh5iu."
-                            >
-                                — 泉州正骨医院 信息科主任
                             </p>
                         </div>
                     </div>
