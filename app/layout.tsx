@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
     return (
-        <html lang="en" data-oid="7fvacbt">
-            <body className="" data-oid="gd.k:d2">
+        <html lang="en" data-oid="n_t7z2:">
+            <body className="" data-oid="c3-quwt">
                 {children}
             </body>
         </html>
