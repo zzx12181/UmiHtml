@@ -253,8 +253,10 @@ export default function DownloadPage() {
                                     data-oid="zddy0hi"
                                 >
                                     {downloadedItems.includes(resource.id)
-                                        ? '✓ 下载中...'
-                                        : '免费下载'}
+                                        ? '✓ 访问中...'
+                                        : resource.id === 'udi-guide'
+                                          ? '访问官网'
+                                          : '免费下载'}
                                 </button>
                             </div>
                         ))}
