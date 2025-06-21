@@ -84,6 +84,9 @@ export default function DownloadPage() {
     });
 
     const handleDownload = (resourceId: string, title: string) => {
+        // 跳转到国家药监局UDI数据库
+        window.open('https://udi.nmpa.gov.cn/', '_blank');
+
         // 模拟下载过程
         setDownloadedItems((prev) => [...prev, resourceId]);
 
@@ -250,8 +253,8 @@ export default function DownloadPage() {
                                     data-oid="zddy0hi"
                                 >
                                     {downloadedItems.includes(resource.id)
-                                        ? '✓ 下载中...'
-                                        : '免费下载'}
+                                        ? '✓ 访问中...'
+                                        : '访问官网'}
                                 </button>
                             </div>
                         ))}
