@@ -3,6 +3,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import UDIFlowChart from '../components/UDIFlowChart';
 
 const features = [
     {
@@ -259,6 +260,26 @@ export default function Page() {
                     </div>
                 </div>
             </section>
+
+            {/* UDI流程图部分 */}
+            {showSecondaryContent && (
+                <section className="py-20 bg-gray-50" data-oid="udi-flowchart">
+                    <div className="max-w-7xl mx-auto px-6" data-oid="flowchart-container">
+                        <div className="text-center mb-12" data-oid="flowchart-header">
+                            <h2
+                                className="text-4xl font-bold text-gray-900 mb-4"
+                                data-oid="flowchart-title"
+                            >
+                                UDI实施流程图
+                            </h2>
+                            <p className="text-xl text-gray-600" data-oid="flowchart-subtitle">
+                                一站式UDI实施解决方案，从标准合规到定制拓展
+                            </p>
+                        </div>
+                        <UDIFlowChart data-oid="jeo5km:" />
+                    </div>
+                </section>
+            )}
 
             {/* Features Section */}
             {showSecondaryContent && (
