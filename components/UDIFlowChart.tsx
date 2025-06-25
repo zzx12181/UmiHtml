@@ -125,7 +125,7 @@ const UDIFlowChart = () => {
 
     const FlowStep = ({ step, isCustom = false }: { step: any; isCustom?: boolean }) => (
         <div
-            className="group relative"
+            className="group relative flex flex-col items-center"
             onMouseEnter={() => setHoveredStep(step.id)}
             onMouseLeave={() => setHoveredStep(null)}
             data-oid="ifafs4z"
@@ -139,15 +139,18 @@ const UDIFlowChart = () => {
                 data-oid="t4v40u5"
             >
                 <div
-                    className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300 left-px top-0"
+                    className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"
                     data-oid="l0ccx0v"
                 ></div>
-                <span className="relative z-10" data-oid="hrhx7n4">
+                <span className="relative z-10 flex items-center justify-center" data-oid="hrhx7n4">
                     {step.icon}
                 </span>
             </div>
             <div className="mt-3 text-center" data-oid="lvw.b1a">
-                <h4 className="text-sm font-semibold text-gray-800 mb-1" data-oid="k5_mh-.">
+                <h4
+                    className="text-sm font-semibold text-gray-800 mb-1 leading-tight"
+                    data-oid="k5_mh-."
+                >
                     {step.title}
                 </h4>
                 {hoveredStep === step.id && (
@@ -315,7 +318,7 @@ const UDIFlowChart = () => {
                             {customSteps.map((step, index) => (
                                 <div
                                     key={step.id}
-                                    className="flex justify-center"
+                                    className="flex justify-center items-center"
                                     data-oid="dt_juqk"
                                 >
                                     <FlowStep step={step} isCustom={true} data-oid="9c99ido" />
