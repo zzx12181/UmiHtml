@@ -64,68 +64,68 @@ export default function Page() {
     }, []);
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="zm88jr2">
+        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="nt-6h-a">
             {/* Header */}
-            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="_n4h.cd">
-                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="u96a9a:">
-                    <nav className="flex justify-between items-center" data-oid="2ledgeu">
-                        <div className="flex items-center space-x-3" data-oid="qhboenk">
+            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="cu-3s_r">
+                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="raqq42e">
+                    <nav className="flex justify-between items-center" data-oid="cqne7os">
+                        <div className="flex items-center space-x-3" data-oid="whb:6ce">
                             <Image
                                 src="/logo.png"
                                 alt="南通灵西智码科技有限公司"
                                 width={40}
                                 height={40}
                                 className="w-10 h-10"
-                                data-oid="odvu.zu"
+                                data-oid="r0f.eip"
                             />
 
                             <span
                                 className="text-xl font-semibold text-gray-800"
-                                data-oid="7_jwmwy"
+                                data-oid="f_pbspv"
                             >
                                 南通灵西智码科技有限公司
                             </span>
                         </div>
-                        <div className="hidden md:flex space-x-8" data-oid=".gd3j3q">
+                        <div className="hidden md:flex space-x-8" data-oid="05a_t_o">
                             <a
                                 href="#features"
                                 className="text-gray-600 hover:text-blue-600 transition-colors"
-                                data-oid="hi2c8uf"
+                                data-oid="-o9debl"
                             >
                                 产品功能
                             </a>
                             <a
                                 href="#solutions"
                                 className="text-gray-600 hover:text-blue-600 transition-colors"
-                                data-oid=".lb24se"
+                                data-oid="qqn33tf"
                             >
                                 解决方案
                             </a>
                             <a
                                 href="#compliance"
                                 className="text-gray-600 hover:text-blue-600 transition-colors"
-                                data-oid=":0v6ei4"
+                                data-oid="clb1n0c"
                             >
                                 合规指南
                             </a>
                             <a
                                 href="#cases"
                                 className="text-gray-600 hover:text-blue-600 transition-colors"
-                                data-oid="sttc_8s"
+                                data-oid="z5b242."
                             >
                                 客户案例
                             </a>
                         </div>
-                        <div className="flex space-x-4" data-oid="0un3_lt">
+                        <div className="flex space-x-4" data-oid="pimo0_p">
                             <button
                                 className="px-4 py-2 text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors"
-                                data-oid="kg4p78s"
+                                data-oid="xhaqfmp"
                             >
                                 免费试用
                             </button>
                             <button
                                 className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
-                                data-oid="ke3.fis"
+                                data-oid="qp5tm.c"
                             >
                                 立即咨询
                             </button>
@@ -135,121 +135,121 @@ export default function Page() {
             </header>
 
             {/* Hero Section */}
-            <section className="py-20 px-6" data-oid="hzxjjdh">
-                <div className="max-w-7xl mx-auto" data-oid="zxf_i_b">
-                    <div className="grid lg:grid-cols-2 gap-12 items-center" data-oid="l0z6p9z">
+            <section className="py-20 px-6" data-oid="i2:gtdo">
+                <div className="max-w-7xl mx-auto" data-oid="6u1hbl0">
+                    <div className="grid lg:grid-cols-2 gap-12 items-center" data-oid="ndw1a_x">
                         <div
                             className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
-                            data-oid="2:drfar"
+                            data-oid=":m.:ymy"
                         >
                             <div
                                 className="inline-flex items-center px-4 py-2 bg-green-100 text-green-800 rounded-full text-sm font-medium mb-6"
-                                data-oid="t1p0yqm"
+                                data-oid="p35alpl"
                             >
                                 🎯 与国家药监局数据库无缝对接
                             </div>
                             <h1
                                 className="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6"
-                                data-oid="7q-24dh"
+                                data-oid="77jrcvo"
                             >
                                 全链路UDI
-                                <span className="text-blue-600" data-oid="j:ytv7m">
+                                <span className="text-blue-600" data-oid="v-cnuh9">
                                     合规管理
                                 </span>
                                 专家系统
                             </h1>
                             <p
                                 className="text-xl text-gray-600 mb-8 leading-relaxed"
-                                data-oid="veh6q3l"
+                                data-oid="kx1t_8i"
                             >
                                 支持申报/下载DI数据，GS1标准兼容，全流程追溯能力，
                                 与PDA硬件协同优势，助力医疗器械企业实现合规管理
                             </p>
-                            <div className="flex flex-col sm:flex-row gap-4" data-oid="-1m_y2f">
+                            <div className="flex flex-col sm:flex-row gap-4" data-oid="f8.yn-m">
                                 <button
                                     className="px-8 py-4 bg-blue-600 text-white rounded-lg text-lg font-semibold hover:bg-blue-700 transition-colors shadow-lg"
-                                    data-oid="itf.n70"
+                                    data-oid="3uwkd9b"
                                 >
                                     观看产品演示
                                 </button>
                                 <Link
                                     href="/download"
                                     className="inline-block px-8 py-4 border-2 border-blue-600 text-blue-600 rounded-lg text-lg font-semibold hover:bg-blue-50 transition-colors"
-                                    data-oid="trxa6sk"
+                                    data-oid="2wubxyw"
                                 >
                                     下载解决方案
                                 </Link>
                             </div>
                         </div>
-                        <div className="relative" data-oid="3r9n9g3">
+                        <div className="relative" data-oid="9t3uuh9">
                             <div
                                 className="bg-white rounded-2xl shadow-2xl p-8 border border-blue-100"
-                                data-oid="lgkx_0m"
+                                data-oid="lj873f9"
                             >
                                 <div
                                     className="flex items-center justify-between mb-6"
-                                    data-oid=".91ljfx"
+                                    data-oid="8aaz73-"
                                 >
                                     <h3
                                         className="text-lg font-semibold text-gray-800"
-                                        data-oid="jn9cx5z"
+                                        data-oid="o4xaa5z"
                                     >
                                         UDI管理控制台
                                     </h3>
-                                    <div className="flex space-x-2" data-oid="beqz6sb">
+                                    <div className="flex space-x-2" data-oid="61cr:36">
                                         <div
                                             className="w-3 h-3 bg-red-400 rounded-full"
-                                            data-oid="bol:b:."
+                                            data-oid="l0dvp88"
                                         ></div>
                                         <div
                                             className="w-3 h-3 bg-yellow-400 rounded-full"
-                                            data-oid="1u1-4wa"
+                                            data-oid="nfugcco"
                                         ></div>
                                         <div
                                             className="w-3 h-3 bg-green-400 rounded-full"
-                                            data-oid="5lp4pw4"
+                                            data-oid="9nklxp6"
                                         ></div>
                                     </div>
                                 </div>
-                                <div className="space-y-4" data-oid="qdhopm9">
+                                <div className="space-y-4" data-oid="u3rn.96">
                                     <div
                                         className="flex items-center justify-between p-3 bg-green-50 rounded-lg border border-green-200"
-                                        data-oid="xkipevq"
+                                        data-oid="fgri7m1"
                                     >
-                                        <span className="text-sm text-gray-700" data-oid="uh_k1:f">
+                                        <span className="text-sm text-gray-700" data-oid="a2n.:gn">
                                             药监局数据库连接
                                         </span>
                                         <span
                                             className="text-green-600 font-semibold"
-                                            data-oid="j76mz_u"
+                                            data-oid="o-6a93j"
                                         >
                                             ✓ 已连接
                                         </span>
                                     </div>
                                     <div
                                         className="flex items-center justify-between p-3 bg-blue-50 rounded-lg border border-blue-200"
-                                        data-oid="bjh7ldt"
+                                        data-oid="81tesdj"
                                     >
-                                        <span className="text-sm text-gray-700" data-oid="84vusu2">
+                                        <span className="text-sm text-gray-700" data-oid="y1u1gq5">
                                             GS1标准兼容
                                         </span>
                                         <span
                                             className="text-blue-600 font-semibold"
-                                            data-oid="2bklu-y"
+                                            data-oid="7_kyzyp"
                                         >
                                             ✓ 已验证
                                         </span>
                                     </div>
                                     <div
                                         className="flex items-center justify-between p-3 bg-gray-50 rounded-lg border border-gray-200"
-                                        data-oid="9o_16kx"
+                                        data-oid="27rago8"
                                     >
-                                        <span className="text-sm text-gray-700" data-oid="nn6helv">
+                                        <span className="text-sm text-gray-700" data-oid="82-8t.9">
                                             实时追溯监控
                                         </span>
                                         <span
                                             className="text-gray-600 font-semibold"
-                                            data-oid="79v77.l"
+                                            data-oid="i3nd98s"
                                         >
                                             ● 运行中
                                         </span>
@@ -263,69 +263,69 @@ export default function Page() {
 
             {/* UDI流程图部分 */}
             {showSecondaryContent && (
-                <section className="py-20 bg-gray-50" data-oid="udi-flowchart">
-                    <div className="max-w-7xl mx-auto px-6" data-oid="flowchart-container">
-                        <div className="text-center mb-12" data-oid="flowchart-header">
+                <section className="py-20 bg-gray-50" data-oid="_65b3fy">
+                    <div className="max-w-7xl mx-auto px-6" data-oid="xhqq5z7">
+                        <div className="text-center mb-12" data-oid="q1c-0.8">
                             <h2
                                 className="text-4xl font-bold text-gray-900 mb-4"
-                                data-oid="flowchart-title"
+                                data-oid="-vgs93k"
                             >
                                 UDI实施流程图
                             </h2>
-                            <p className="text-xl text-gray-600" data-oid="flowchart-subtitle">
+                            <p className="text-xl text-gray-600" data-oid="lypdjuz">
                                 一站式UDI实施解决方案，从标准合规到定制拓展
                             </p>
                         </div>
-                        <UDIFlowChart data-oid="jeo5km:" />
+                        <UDIFlowChart data-oid="ys0_1ln" />
                     </div>
                 </section>
             )}
 
             {/* Features Section */}
             {showSecondaryContent && (
-                <section id="features" className="py-20 bg-white" data-oid="o9bt-mx">
-                    <div className="max-w-7xl mx-auto px-6" data-oid="_pi1:rz">
-                        <div className="text-center mb-16" data-oid="6:2.421">
+                <section id="features" className="py-20 bg-white" data-oid="psl86iv">
+                    <div className="max-w-7xl mx-auto px-6" data-oid="s-si075">
+                        <div className="text-center mb-16" data-oid="60s0s61">
                             <h2
                                 className="text-4xl font-bold text-gray-900 mb-4"
-                                data-oid="i9vsb7b"
+                                data-oid="60i0qgp"
                             >
                                 UDI全流程功能展示
                             </h2>
-                            <p className="text-xl text-gray-600" data-oid="55s4ls2">
+                            <p className="text-xl text-gray-600" data-oid="f4qvus-">
                                 从申报到追溯，全链路数字化管理
                             </p>
                         </div>
 
                         <div
                             className="grid md:grid-cols-2 lg:grid-cols-4 gap-8"
-                            data-oid="kth.g5_"
+                            data-oid="gfwtf8u"
                         >
                             {memoizedFeatures.map((feature, index) => (
                                 <div
                                     key={feature.id}
                                     className="group cursor-pointer"
-                                    data-oid="y4rqubc"
+                                    data-oid="5hxnnnf"
                                 >
                                     <div
                                         className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl border border-blue-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-2"
-                                        data-oid="vgqspqz"
+                                        data-oid="b:83p_9"
                                     >
-                                        <div className="text-4xl mb-4" data-oid="j2o5id4">
+                                        <div className="text-4xl mb-4" data-oid="wsnvw6k">
                                             {feature.icon}
                                         </div>
                                         <h3
                                             className="text-xl font-semibold text-gray-900 mb-3"
-                                            data-oid="rc.bxe6"
+                                            data-oid="yqp6zyv"
                                         >
                                             {feature.title}
                                         </h3>
-                                        <p className="text-gray-600 mb-4" data-oid="f.hx4z3">
+                                        <p className="text-gray-600 mb-4" data-oid="5.oqbu-">
                                             {feature.description}
                                         </p>
                                         <div
                                             className="bg-green-100 text-green-800 text-sm font-medium px-3 py-2 rounded-lg"
-                                            data-oid="rk-djw-"
+                                            data-oid="k4lakai"
                                         >
                                             {feature.value}
                                         </div>
@@ -342,43 +342,43 @@ export default function Page() {
                 <section
                     id="solutions"
                     className="py-20 bg-gradient-to-r from-blue-50 to-indigo-50"
-                    data-oid="fzr6syf"
+                    data-oid="q4gr3d1"
                 >
-                    <div className="max-w-7xl mx-auto px-6" data-oid="tqv6:4n">
-                        <div className="text-center mb-16" data-oid="qf57opv">
+                    <div className="max-w-7xl mx-auto px-6" data-oid="hjv5v4o">
+                        <div className="text-center mb-16" data-oid="k96k9w_">
                             <h2
                                 className="text-4xl font-bold text-gray-900 mb-4"
-                                data-oid="mlwts1m"
+                                data-oid="aqgxldu"
                             >
                                 行业解决方案
                             </h2>
-                            <p className="text-xl text-gray-600" data-oid="c6.ve7m">
+                            <p className="text-xl text-gray-600" data-oid="vwguwxs">
                                 针对高风险医疗器械的专业化管理
                             </p>
                         </div>
 
-                        <div className="grid lg:grid-cols-2 gap-8" data-oid=".aqmphv">
+                        <div className="grid lg:grid-cols-2 gap-8" data-oid="anbun53">
                             {solutions.map((solution, index) => (
                                 <div
                                     key={index}
                                     className="bg-white rounded-2xl p-8 shadow-lg border border-blue-100"
-                                    data-oid="7kaorsi"
+                                    data-oid="uqiqmx4"
                                 >
                                     <h3
                                         className="text-2xl font-semibold text-gray-900 mb-4"
-                                        data-oid="fh7-m04"
+                                        data-oid="0pm7v4q"
                                     >
                                         {solution.title}
                                     </h3>
-                                    <p className="text-gray-600 mb-6" data-oid="2_-6l.9">
+                                    <p className="text-gray-600 mb-6" data-oid="kcedcrq">
                                         {solution.description}
                                     </p>
-                                    <div className="flex flex-wrap gap-2" data-oid="-4:1ab:">
+                                    <div className="flex flex-wrap gap-2" data-oid="q8whdoc">
                                         {solution.features.map((feature, idx) => (
                                             <span
                                                 key={idx}
                                                 className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full"
-                                                data-oid="hv1wgon"
+                                                data-oid="xfbrfye"
                                             >
                                                 {feature}
                                             </span>
@@ -392,85 +392,85 @@ export default function Page() {
             )}
 
             {/* Compliance Section */}
-            <section id="compliance" className="py-20 bg-white" data-oid="ei-2-5t">
-                <div className="max-w-7xl mx-auto px-6" data-oid="fayp2ra">
-                    <div className="grid lg:grid-cols-2 gap-12 items-center" data-oid="a___m10">
-                        <div data-oid="6kj3xu7">
+            <section id="compliance" className="py-20 bg-white" data-oid="-b9yob.">
+                <div className="max-w-7xl mx-auto px-6" data-oid="f.nzeed">
+                    <div className="grid lg:grid-cols-2 gap-12 items-center" data-oid="m.:ve82">
+                        <div data-oid="n76wxa2">
                             <h2
                                 className="text-4xl font-bold text-gray-900 mb-6"
-                                data-oid="cpwm01:"
+                                data-oid="am1j10-"
                             >
                                 合规指南与政策支持
                             </h2>
-                            <div className="space-y-6" data-oid="y:vyt83">
-                                <div className="flex items-start space-x-4" data-oid="6ostdop">
+                            <div className="space-y-6" data-oid="sw6n7cx">
+                                <div className="flex items-start space-x-4" data-oid="tzzkgo4">
                                     <div
                                         className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0"
-                                        data-oid="y3zl6tm"
+                                        data-oid="o7p6fwm"
                                     >
                                         <span
                                             className="text-white text-sm font-bold"
-                                            data-oid="i05r3:2"
+                                            data-oid="l:-x6-e"
                                         >
                                             1
                                         </span>
                                     </div>
-                                    <div data-oid="z87s4_n">
+                                    <div data-oid="gya_chb">
                                         <h3
                                             className="text-lg font-semibold text-gray-900 mb-2"
-                                            data-oid="n2gsx50"
+                                            data-oid="s_6h:qn"
                                         >
                                             国家药监局2025年新规
                                         </h3>
-                                        <p className="text-gray-600" data-oid="iwn:0dk">
+                                        <p className="text-gray-600" data-oid="gs:mwuk">
                                             实时更新政策动态，确保合规管理
                                         </p>
                                     </div>
                                 </div>
-                                <div className="flex items-start space-x-4" data-oid="h:55yul">
+                                <div className="flex items-start space-x-4" data-oid="f-s_k96">
                                     <div
                                         className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0"
-                                        data-oid="rx62mxl"
+                                        data-oid="_fc8vhz"
                                     >
                                         <span
                                             className="text-white text-sm font-bold"
-                                            data-oid="ks-45nn"
+                                            data-oid="lnh4_fu"
                                         >
                                             2
                                         </span>
                                     </div>
-                                    <div data-oid="jfyvso7">
+                                    <div data-oid="4a2ikru">
                                         <h3
                                             className="text-lg font-semibold text-gray-900 mb-2"
-                                            data-oid=".rg7nxy"
+                                            data-oid="byo954h"
                                         >
                                             GS1编码规则
                                         </h3>
-                                        <p className="text-gray-600" data-oid="mp4m-rz">
+                                        <p className="text-gray-600" data-oid="gcbm1-a">
                                             中国93%器械企业采用的标准化编码
                                         </p>
                                     </div>
                                 </div>
-                                <div className="flex items-start space-x-4" data-oid="cvltvel">
+                                <div className="flex items-start space-x-4" data-oid="4sl16hx">
                                     <div
                                         className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0"
-                                        data-oid="wm-7jcb"
+                                        data-oid="o3qfdy4"
                                     >
                                         <span
                                             className="text-white text-sm font-bold"
-                                            data-oid="h2lizd-"
+                                            data-oid=":v2rbp3"
                                         >
                                             3
                                         </span>
                                     </div>
-                                    <div data-oid="2twobcq">
+                                    <div data-oid="yeqiudm">
                                         <h3
                                             className="text-lg font-semibold text-gray-900 mb-2"
-                                            data-oid="s8k20aa"
+                                            data-oid="s8-ij4a"
                                         >
                                             数据库操作指南
                                         </h3>
-                                        <p className="text-gray-600" data-oid="ls66f_w">
+                                        <p className="text-gray-600" data-oid="ewqy-79">
                                             详细的API对接文档和操作手册
                                         </p>
                                     </div>
@@ -479,68 +479,68 @@ export default function Page() {
                         </div>
                         <div
                             className="bg-gradient-to-br from-green-50 to-blue-50 rounded-2xl p-8"
-                            data-oid="3l2_jbh"
+                            data-oid="xt2chqy"
                         >
                             <h3
                                 className="text-xl font-semibold text-gray-900 mb-6"
-                                data-oid="g7ofbqq"
+                                data-oid="mlw2:o."
                             >
                                 免费资源下载
                             </h3>
-                            <div className="space-y-4" data-oid="06n9bmd">
+                            <div className="space-y-4" data-oid="6ijs_7_">
                                 <div
                                     className="bg-white p-4 rounded-lg border border-gray-200 hover:shadow-md transition-shadow cursor-pointer"
-                                    data-oid="4qxvaux"
+                                    data-oid="rswxpo8"
                                 >
                                     <div
                                         className="flex items-center justify-between"
-                                        data-oid="4t9t3w8"
+                                        data-oid="6rten3b"
                                     >
                                         <span
                                             className="font-medium text-gray-900"
-                                            data-oid="fffwjva"
+                                            data-oid="291a-dp"
                                         >
                                             药监局UDI数据库对接指南
                                         </span>
-                                        <span className="text-blue-600" data-oid="o2644cs">
+                                        <span className="text-blue-600" data-oid="bvtyaou">
                                             📄
                                         </span>
                                     </div>
                                 </div>
                                 <div
                                     className="bg-white p-4 rounded-lg border border-gray-200 hover:shadow-md transition-shadow cursor-pointer"
-                                    data-oid="yqauzkg"
+                                    data-oid="shv0u0y"
                                 >
                                     <div
                                         className="flex items-center justify-between"
-                                        data-oid="vbp13:p"
+                                        data-oid="se:.unf"
                                     >
                                         <span
                                             className="font-medium text-gray-900"
-                                            data-oid="ufbuv9l"
+                                            data-oid="wi_-kl0"
                                         >
                                             GS1赋码操作手册
                                         </span>
-                                        <span className="text-blue-600" data-oid="-f_m0s3">
+                                        <span className="text-blue-600" data-oid="we9_z-6">
                                             📄
                                         </span>
                                     </div>
                                 </div>
                                 <div
                                     className="bg-white p-4 rounded-lg border border-gray-200 hover:shadow-md transition-shadow cursor-pointer"
-                                    data-oid="jbtf_dn"
+                                    data-oid=":ri7pkc"
                                 >
                                     <div
                                         className="flex items-center justify-between"
-                                        data-oid="28n5_ug"
+                                        data-oid="jtt.91c"
                                     >
                                         <span
                                             className="font-medium text-gray-900"
-                                            data-oid="1pmntse"
+                                            data-oid="qube-yl"
                                         >
                                             2025年UDI新规解读
                                         </span>
-                                        <span className="text-blue-600" data-oid="et4t4-a">
+                                        <span className="text-blue-600" data-oid="gefpukv">
                                             📄
                                         </span>
                                     </div>
@@ -552,58 +552,58 @@ export default function Page() {
             </section>
 
             {/* Case Studies */}
-            <section id="cases" className="py-20 bg-gray-50" data-oid="i:pgjto">
-                <div className="max-w-7xl mx-auto px-6" data-oid=".pq2:ou">
-                    <div className="text-center mb-16" data-oid="3b5x1wb">
-                        <h2 className="text-4xl font-bold text-gray-900 mb-4" data-oid="qsi:l9a">
+            <section id="cases" className="py-20 bg-gray-50" data-oid="585lmba">
+                <div className="max-w-7xl mx-auto px-6" data-oid="rkoabiv">
+                    <div className="text-center mb-16" data-oid="3:.5:e5">
+                        <h2 className="text-4xl font-bold text-gray-900 mb-4" data-oid=".w0p5hy">
                             客户成功案例
                         </h2>
-                        <p className="text-xl text-gray-600" data-oid="pi955bt">
+                        <p className="text-xl text-gray-600" data-oid="-amg2q-">
                             真实数据展示管理效率提升
                         </p>
                     </div>
 
                     <div
                         className="bg-white rounded-2xl shadow-xl p-8 border border-blue-100"
-                        data-oid="t1vnfmb"
+                        data-oid="qw8.48g"
                     >
-                        <div className="grid lg:grid-cols-3 gap-8" data-oid="-zgo:f-">
-                            <div className="text-center" data-oid="3d7e7_g">
+                        <div className="grid lg:grid-cols-3 gap-8" data-oid="mertvlo">
+                            <div className="text-center" data-oid="jtc0xr5">
                                 <div
                                     className="text-4xl font-bold text-blue-600 mb-2"
-                                    data-oid="aim3kre"
+                                    data-oid="zz-e74e"
                                 >
                                     72小时 → 4小时
                                 </div>
-                                <p className="text-gray-600" data-oid="ns:5dqs">
+                                <p className="text-gray-600" data-oid="eactl-j">
                                     召回响应时间大幅缩短
                                 </p>
                             </div>
-                            <div className="text-center" data-oid="u-qmote">
+                            <div className="text-center" data-oid="y5-5k6p">
                                 <div
                                     className="text-4xl font-bold text-green-600 mb-2"
-                                    data-oid="2eq3959"
+                                    data-oid="a4zit2-"
                                 >
                                     50%
                                 </div>
-                                <p className="text-gray-600" data-oid="u:dm6nb">
+                                <p className="text-gray-600" data-oid="t01am_f">
                                     注册效率提升
                                 </p>
                             </div>
-                            <div className="text-center" data-oid="5snohya">
+                            <div className="text-center" data-oid="otvtgze">
                                 <div
                                     className="text-4xl font-bold text-purple-600 mb-2"
-                                    data-oid="yulofat"
+                                    data-oid="hb8_yvm"
                                 >
                                     70%
                                 </div>
-                                <p className="text-gray-600" data-oid="8zu3rbf">
+                                <p className="text-gray-600" data-oid="e2qckaq">
                                     人工审核减少
                                 </p>
                             </div>
                         </div>
-                        <div className="mt-8 p-6 bg-blue-50 rounded-xl" data-oid="oe5lych">
-                            <p className="text-gray-700 italic text-center" data-oid="oh6_2:d">
+                        <div className="mt-8 p-6 bg-blue-50 rounded-xl" data-oid="58bqocb">
+                            <p className="text-gray-700 italic text-center" data-oid="y_049hp">
                                 &ldquo;通过UDI系统，我们实现了从生产到临床的全流程数字化管理，
                                 不仅满足了药监局的合规要求，还大大提升了运营效率。&rdquo;
                             </p>
@@ -615,28 +615,28 @@ export default function Page() {
             {/* CTA Section */}
             <section
                 className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700"
-                data-oid="dy81c:u"
+                data-oid="2civxe7"
             >
-                <div className="max-w-4xl mx-auto text-center px-6" data-oid="9-fu.n5">
-                    <h2 className="text-4xl font-bold text-white mb-6" data-oid="2k1cf4v">
+                <div className="max-w-4xl mx-auto text-center px-6" data-oid="kkn-.k4">
+                    <h2 className="text-4xl font-bold text-white mb-6" data-oid="_hdcbby">
                         开启您的UDI合规管理之旅
                     </h2>
-                    <p className="text-xl text-blue-100 mb-8" data-oid="-r5qoeg">
+                    <p className="text-xl text-blue-100 mb-8" data-oid="07f7w4w">
                         专业技术支持，助您快速实现合规管理目标
                     </p>
                     <div
                         className="flex flex-col sm:flex-row gap-4 justify-center"
-                        data-oid="b.9hk-h"
+                        data-oid="uv6qgzb"
                     >
                         <button
                             className="px-8 py-4 bg-white text-blue-600 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg"
-                            data-oid="69rn:z6"
+                            data-oid="td3003y"
                         >
                             免费试用30天
                         </button>
                         <button
                             className="px-8 py-4 border-2 border-white text-white rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
-                            data-oid="8_2cf2y"
+                            data-oid="vymjaei"
                         >
                             预约专家咨询
                         </button>
@@ -645,67 +645,67 @@ export default function Page() {
             </section>
 
             {/* Footer */}
-            <footer className="bg-gray-900 text-white py-12" data-oid="azb9yr0">
-                <div className="max-w-7xl mx-auto px-6" data-oid="uagtx1k">
-                    <div className="grid md:grid-cols-4 gap-8" data-oid="mfc3_gk">
-                        <div data-oid="n1mj_x_">
-                            <div className="flex items-center space-x-3 mb-4" data-oid="-1e49sn">
+            <footer className="bg-gray-900 text-white py-12" data-oid="yzagwuz">
+                <div className="max-w-7xl mx-auto px-6" data-oid="8kddl.m">
+                    <div className="grid md:grid-cols-4 gap-8" data-oid="f.14f8p">
+                        <div data-oid="axdpvgn">
+                            <div className="flex items-center space-x-3 mb-4" data-oid="leann2k">
                                 <Image
                                     src="/logo.png"
                                     alt="南通灵西智码科技有限公司"
                                     width={32}
                                     height={32}
                                     className="w-8 h-8"
-                                    data-oid="asal9gc"
+                                    data-oid="l.0jt:3"
                                 />
 
-                                <span className="text-lg font-semibold" data-oid="hey-5ma">
+                                <span className="text-lg font-semibold" data-oid="38.qu17">
                                     南通灵西智码科技有限公司
                                 </span>
                             </div>
-                            <p className="text-gray-400" data-oid="k85hzlw">
+                            <p className="text-gray-400" data-oid="jtqe4kd">
                                 南通灵西智码科技有限公司 - 全链路UDI合规管理解决方案提供商
                             </p>
                         </div>
-                        <div data-oid="2de.1fd">
-                            <h3 className="font-semibold mb-4" data-oid="7cxa6tt">
+                        <div data-oid="e.3rz0h">
+                            <h3 className="font-semibold mb-4" data-oid="-tfi01h">
                                 产品功能
                             </h3>
-                            <ul className="space-y-2 text-gray-400" data-oid="c-waces">
-                                <li data-oid="g.nmllh">UDI申报管理</li>
-                                <li data-oid="-.-.p3u">多级包装管理</li>
-                                <li data-oid="eh4:nna">PDA移动应用</li>
-                                <li data-oid="hk.r:kh">全流程追溯</li>
+                            <ul className="space-y-2 text-gray-400" data-oid="79r:dc9">
+                                <li data-oid="mlc6ofx">UDI申报管理</li>
+                                <li data-oid="dv942ev">多级包装管理</li>
+                                <li data-oid="bmwlsds">PDA移动应用</li>
+                                <li data-oid="hlvrs4z">全流程追溯</li>
                             </ul>
                         </div>
-                        <div data-oid="6x50f6s">
-                            <h3 className="font-semibold mb-4" data-oid="8on-l7_">
+                        <div data-oid="e0r::ap">
+                            <h3 className="font-semibold mb-4" data-oid="pr54km:">
                                 解决方案
                             </h3>
-                            <ul className="space-y-2 text-gray-400" data-oid="abbthsr">
-                                <li data-oid="szd6cv6">植入类高值耗材</li>
-                                <li data-oid="ke:9swq">冷链医疗器械</li>
-                                <li data-oid="w7ugd16">三甲医院管理</li>
-                                <li data-oid="voe36u9">生产企业合规</li>
+                            <ul className="space-y-2 text-gray-400" data-oid="x:lnk_e">
+                                <li data-oid="w74g8ow">植入类高值耗材</li>
+                                <li data-oid="m95f3xd">冷链医疗器械</li>
+                                <li data-oid="auf--ab">三甲医院管理</li>
+                                <li data-oid="657uprl">生产企业合规</li>
                             </ul>
                         </div>
-                        <div data-oid="b:4ybkj">
-                            <h3 className="font-semibold mb-4" data-oid="r4l0u-v">
+                        <div data-oid="fuc_lj:">
+                            <h3 className="font-semibold mb-4" data-oid="u2:wryg">
                                 联系我们
                             </h3>
-                            <ul className="space-y-2 text-gray-400" data-oid="hxlwkwh">
-                                <li data-oid="u90x5dp">技术支持热线</li>
-                                <li data-oid="vtkum6u">在线客服咨询</li>
-                                <li data-oid="rpub15y">邮件：support@udi.com</li>
-                                <li data-oid="gagb:fd">微信：UDI专家</li>
+                            <ul className="space-y-2 text-gray-400" data-oid="kl15fmq">
+                                <li data-oid="z3:conu">技术支持热线</li>
+                                <li data-oid="wkfsgf8">在线客服咨询</li>
+                                <li data-oid="49rpw33">邮件：support@udi.com</li>
+                                <li data-oid="8aajjaa">微信：UDI专家</li>
                             </ul>
                         </div>
                     </div>
                     <div
                         className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400"
-                        data-oid="5kufcvo"
+                        data-oid="etlue3v"
                     >
-                        <p data-oid="hxc22b:">
+                        <p data-oid="u15jbzq">
                             © 2025 南通灵西智码科技有限公司. 保留所有权利. | 隐私政策 | 服务条款
                         </p>
                     </div>

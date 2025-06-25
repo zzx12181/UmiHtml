@@ -1,242 +1,350 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 
 const UDIFlowChart = () => {
-    return (
+    const [hoveredStep, setHoveredStep] = useState<string | null>(null);
+
+    const standardSteps = [
+        {
+            id: 'di-report',
+            icon: '📋',
+            title: 'DI申报',
+            desc: '向药监局提交器械标识申报',
+            color: 'bg-blue-500',
+            position: 'top-left',
+        },
+        {
+            id: 'pi-coding',
+            icon: '🔢',
+            title: 'PI编码',
+            desc: '生成产品标识编码',
+            color: 'bg-teal-500',
+            position: 'top-right',
+        },
+        {
+            id: 'manufacturer-code',
+            icon: '🏭',
+            title: '厂商识别代码',
+            desc: '获取GS1厂商识别代码',
+            color: 'bg-indigo-500',
+            position: 'mid-left',
+        },
+        {
+            id: 'di-coding',
+            icon: '🆔',
+            title: 'DI编码',
+            desc: '生成器械标识编码',
+            color: 'bg-blue-400',
+            position: 'mid-center',
+        },
+        {
+            id: 'udi-template',
+            icon: '🏷️',
+            title: 'UDI标签模板',
+            desc: '设计标准化标签模板',
+            color: 'bg-blue-600',
+            position: 'mid-right',
+        },
+        {
+            id: 'compliance-check',
+            icon: '✅',
+            title: '标签合规检测',
+            desc: '自动检测标签合规性',
+            color: 'bg-emerald-600',
+            position: 'bottom-left',
+        },
+        {
+            id: 'label-print',
+            icon: '🖨️',
+            title: 'UDI标签打印',
+            desc: '批量打印UDI标签',
+            color: 'bg-amber-500',
+            position: 'bottom-right',
+        },
+    ];
+
+    const customSteps = [
+        {
+            id: 'production-line',
+            icon: '⚙️',
+            title: '赋码生产线改造',
+            desc: '生产线自动赋码集成',
+            color: 'bg-purple-500',
+        },
+        {
+            id: 'system-integration',
+            icon: '🔗',
+            title: 'ERP/MES/WMS集成',
+            desc: '企业系统数据对接',
+            color: 'bg-cyan-600',
+        },
+        {
+            id: 'package-hierarchy',
+            icon: '📦',
+            title: '包装层级关联',
+            desc: '多级包装关系管理',
+            color: 'bg-blue-400',
+        },
+        {
+            id: 'inventory-mgmt',
+            icon: '📊',
+            title: '出入库管理',
+            desc: '智能库存追踪管理',
+            color: 'bg-yellow-600',
+        },
+        {
+            id: 'delivery-mgmt',
+            icon: '🚚',
+            title: '配送管理',
+            desc: '全程物流追踪',
+            color: 'bg-teal-500',
+        },
+        {
+            id: 'anti-counterfeit',
+            icon: '🛡️',
+            title: '防伪/防窜',
+            desc: '产品防伪防窜货',
+            color: 'bg-red-500',
+        },
+        {
+            id: 'trace-platform',
+            icon: '📱',
+            title: '追溯平台',
+            desc: '消费者追溯查询',
+            color: 'bg-purple-600',
+        },
+        {
+            id: 'hospital-app',
+            icon: '🏥',
+            title: '医疗机构应用',
+            desc: '医院端管理应用',
+            color: 'bg-rose-500',
+        },
+    ];
+
+    const FlowStep = ({ step, isCustom = false }: { step: any; isCustom?: boolean }) => (
         <div
-            className="w-full max-w-6xl mx-auto p-6 bg-white rounded-lg shadow-lg"
-            data-oid="p:kx9jr"
+            className="group relative"
+            onMouseEnter={() => setHoveredStep(step.id)}
+            onMouseLeave={() => setHoveredStep(null)}
+            data-oid="ifafs4z"
         >
-            <h2 className="text-2xl font-bold text-center mb-8 text-gray-800" data-oid="k2k9o9j">
-                GS1 UDI服务平台生产企业一站式UDI实施流程
-            </h2>
-
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8" data-oid="t-i1yk7">
-                {/* 左侧 - 标准合规方案 */}
+            <div
+                className={`
+                w-20 h-20 ${step.color} rounded-xl flex items-center justify-center text-white text-2xl
+                shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300
+                cursor-pointer relative overflow-hidden
+            `}
+                data-oid="t4v40u5"
+            >
                 <div
-                    className="border-2 border-dashed border-blue-300 rounded-lg p-6 bg-blue-50"
-                    data-oid="bqw78-b"
-                >
-                    <h3
-                        className="text-lg font-semibold text-center mb-6 bg-blue-100 py-2 rounded"
-                        data-oid="k9mtgx5"
+                    className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300 left-px top-0"
+                    data-oid="l0ccx0v"
+                ></div>
+                <span className="relative z-10" data-oid="hrhx7n4">
+                    {step.icon}
+                </span>
+            </div>
+            <div className="mt-3 text-center" data-oid="lvw.b1a">
+                <h4 className="text-sm font-semibold text-gray-800 mb-1" data-oid="k5_mh-.">
+                    {step.title}
+                </h4>
+                {hoveredStep === step.id && (
+                    <div
+                        className="absolute z-20 bg-gray-900 text-white text-xs rounded-lg px-3 py-2 shadow-lg -top-16 left-1/2 transform -translate-x-1/2 whitespace-nowrap"
+                        data-oid="smg_w5s"
                     >
-                        标准合规方案
-                    </h3>
-
-                    {/* 顶部行 */}
-                    <div className="flex justify-center items-center gap-4 mb-6" data-oid="30azcux">
-                        <div className="flex flex-col items-center" data-oid="y_xc.48">
-                            <div
-                                className="w-16 h-16 bg-blue-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="3k.-:z6"
-                            >
-                                📋
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="-jdsdzp">
-                                DI申报
-                            </span>
-                        </div>
-                        <div className="text-2xl text-gray-400" data-oid="iofn9.1">
-                            →
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="r--53mx">
-                            <div
-                                className="w-16 h-16 bg-teal-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="x57m0cf"
-                            >
-                                💾
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="c5urqli">
-                                PI编码
-                            </span>
-                        </div>
+                        {step.desc}
+                        <div
+                            className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-gray-900"
+                            data-oid="6fbt.uc"
+                        ></div>
                     </div>
+                )}
+            </div>
+        </div>
+    );
 
-                    {/* 中间行 */}
-                    <div className="flex justify-center items-center gap-4 mb-6" data-oid="u-lde3d">
-                        <div className="flex flex-col items-center" data-oid="__b4_2u">
-                            <div
-                                className="w-16 h-16 bg-pink-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="-.4.qm:"
-                            >
-                                🏢
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="huv7uzn">
-                                厂商识别代码
-                            </span>
-                        </div>
-                        <div className="text-2xl text-gray-400" data-oid="gmt1t1_">
-                            →
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="2aihd7q">
-                            <div
-                                className="w-16 h-16 bg-blue-400 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="x3jho.e"
-                            >
-                                👤
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="qgukw9b">
-                                DI编码
-                            </span>
-                        </div>
-                        <div className="text-2xl text-gray-400" data-oid="k3cw9ne">
-                            →
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="jvk2lg3">
-                            <div
-                                className="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="cul-3sm"
-                            >
-                                📄
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="qj5zghe">
-                                UDI标签模板
-                            </span>
-                        </div>
-                    </div>
+    const Arrow = ({
+        direction = 'right',
+        className = '',
+    }: {
+        direction?: string;
+        className?: string;
+    }) => (
+        <div className={`text-2xl text-blue-400 animate-pulse ${className}`} data-oid="kjia:9a">
+            {direction === 'right' && '→'}
+            {direction === 'left' && '←'}
+            {direction === 'down' && '↓'}
+            {direction === 'up' && '↑'}
+        </div>
+    );
 
-                    {/* 底部行 */}
-                    <div className="flex justify-center items-center gap-4" data-oid="5dbu8ag">
-                        <div className="flex flex-col items-center" data-oid="q710p8_">
+    return (
+        <div className="w-full max-w-7xl mx-auto" data-oid="k3:maly">
+            {/* 主标题 */}
+            <div className="text-center mb-12" data-oid="nckfxe4">
+                <div
+                    className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-teal-600 text-white rounded-full text-lg font-bold shadow-lg mb-4"
+                    data-oid="g95iu45"
+                >
+                    <span className="mr-2" data-oid="rjga3pd">
+                        🏭
+                    </span>
+                    GS1 UDI服务平台生产企业一站式UDI实施流程
+                </div>
+                <p className="text-gray-600 text-lg" data-oid="-ku21xp">
+                    从标准合规到定制拓展，全方位UDI解决方案
+                </p>
+            </div>
+
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-12" data-oid="._eq.4m">
+                {/* 标准合规方案 */}
+                <div className="relative" data-oid="lmre4.9">
+                    <div
+                        className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 border-2 border-blue-200 shadow-lg"
+                        data-oid="7ceg1fu"
+                    >
+                        <div className="flex items-center justify-center mb-8" data-oid="_rccgd_">
                             <div
-                                className="w-16 h-16 bg-teal-600 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="t8-z6-2"
+                                className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-bold text-lg shadow-lg"
+                                data-oid="jxl0fpo"
                             >
-                                ✅
+                                <span className="mr-2" data-oid="cjp8mq9">
+                                    📋
+                                </span>
+                                标准合规方案
                             </div>
-                            <span className="text-sm mt-2 text-center" data-oid="26p-uc_">
-                                标签合规检测
+                        </div>
+
+                        {/* 流程步骤网格 */}
+                        <div className="space-y-8" data-oid="kqh4-qi">
+                            {/* 第一行 */}
+                            <div
+                                className="flex justify-center items-center gap-8"
+                                data-oid="e71v4l:"
+                            >
+                                <FlowStep step={standardSteps[0]} data-oid="vmnx4qd" />
+                                <Arrow data-oid="no7qbz1" />
+                                <FlowStep step={standardSteps[1]} data-oid="_cpvs-c" />
+                            </div>
+
+                            <Arrow
+                                direction="down"
+                                className="flex justify-center"
+                                data-oid="6qhu7d7"
+                            />
+
+                            {/* 第二行 */}
+                            <div
+                                className="flex justify-center items-center gap-6"
+                                data-oid="3lbef1p"
+                            >
+                                <FlowStep step={standardSteps[2]} data-oid="n0ta:55" />
+                                <Arrow data-oid="2i5re91" />
+                                <FlowStep step={standardSteps[3]} data-oid=".u7ucx2" />
+                                <Arrow data-oid="lpcp5pq" />
+                                <FlowStep step={standardSteps[4]} data-oid="f-iikls" />
+                            </div>
+
+                            <Arrow
+                                direction="down"
+                                className="flex justify-center"
+                                data-oid=".lt0m31"
+                            />
+
+                            {/* 第三行 */}
+                            <div
+                                className="flex justify-center items-center gap-8"
+                                data-oid="gnzsfz6"
+                            >
+                                <FlowStep step={standardSteps[5]} data-oid="4_jz9_n" />
+                                <Arrow direction="left" data-oid="u6gkm-y" />
+                                <FlowStep step={standardSteps[6]} data-oid="s1_ji5c" />
+                            </div>
+                        </div>
+
+                        {/* 特性标签 */}
+                        <div
+                            className="mt-8 flex flex-wrap gap-2 justify-center"
+                            data-oid=".nmd1g:"
+                        >
+                            <span
+                                className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium"
+                                data-oid="hbrk6m:"
+                            >
+                                药监局认证
                             </span>
-                        </div>
-                        <div className="text-2xl text-gray-400" data-oid="v7r2m:k">
-                            ←
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="fwy57x-">
-                            <div
-                                className="w-16 h-16 bg-yellow-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="_tjrdz8"
+                            <span
+                                className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium"
+                                data-oid=".l-_5et"
                             >
-                                🖨️
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="k0dk4a8">
-                                UDI标签打印
+                                GS1标准
+                            </span>
+                            <span
+                                className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium"
+                                data-oid="d6.75cf"
+                            >
+                                自动合规检测
                             </span>
                         </div>
                     </div>
                 </div>
 
-                {/* 右侧 - 定制拓展应用 */}
-                <div
-                    className="border-2 border-dashed border-orange-300 rounded-lg p-6 bg-orange-50"
-                    data-oid="b96vay3"
-                >
-                    <h3
-                        className="text-lg font-semibold text-center mb-6 bg-orange-100 py-2 rounded"
-                        data-oid="o6ay421"
+                {/* 定制拓展应用 */}
+                <div className="relative" data-oid="9q1v1zv">
+                    <div
+                        className="bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8 border-2 border-orange-200 shadow-lg"
+                        data-oid="9f.1f3m"
                     >
-                        定制拓展应用
-                    </h3>
+                        <div className="flex items-center justify-center mb-8" data-oid="bgurn--">
+                            <div
+                                className="bg-gradient-to-r from-orange-500 to-red-500 text-white px-6 py-3 rounded-full font-bold text-lg shadow-lg"
+                                data-oid="0t3nw2h"
+                            >
+                                <span className="mr-2" data-oid="_mh5a5n">
+                                    🚀
+                                </span>
+                                定制拓展应用
+                            </div>
+                        </div>
 
-                    {/* 顶部行 */}
-                    <div className="flex justify-center items-center gap-4 mb-6" data-oid="vqe:zld">
-                        <div className="flex flex-col items-center" data-oid="31:8xz8">
-                            <div
-                                className="w-16 h-16 bg-purple-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="sgokw:u"
-                            >
-                                ⚙️
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="::xvj.6">
-                                版码生产线改造
-                            </span>
+                        {/* 应用模块网格 */}
+                        <div className="grid grid-cols-2 gap-6" data-oid="lr1jgff">
+                            {customSteps.map((step, index) => (
+                                <div
+                                    key={step.id}
+                                    className="flex justify-center"
+                                    data-oid="dt_juqk"
+                                >
+                                    <FlowStep step={step} isCustom={true} data-oid="9c99ido" />
+                                </div>
+                            ))}
                         </div>
-                        <div className="flex flex-col items-center" data-oid="ja7g5i8">
-                            <div
-                                className="w-16 h-16 bg-teal-600 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="fe:ce78"
-                            >
-                                💻
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="o92gmlh">
-                                ERP、MES、WMS等
-                                <br data-oid="-mjj9cq" />
-                                系统数据对接
-                            </span>
-                        </div>
-                    </div>
 
-                    {/* 中间行 */}
-                    <div className="flex justify-center items-center gap-4 mb-6" data-oid="0_nf1nz">
-                        <div className="flex flex-col items-center" data-oid="uxqkx4r">
-                            <div
-                                className="w-16 h-16 bg-blue-400 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="q9s44au"
+                        {/* 特性标签 */}
+                        <div
+                            className="mt-8 flex flex-wrap gap-2 justify-center"
+                            data-oid="7958mt3"
+                        >
+                            <span
+                                className="px-3 py-1 bg-orange-100 text-orange-800 rounded-full text-sm font-medium"
+                                data-oid="z5b.bby"
                             >
-                                📊
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="rdhj2w:">
-                                包装层级关联
+                                个性化定制
                             </span>
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="d03-0i2">
-                            <div
-                                className="w-16 h-16 bg-yellow-600 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="tmscube"
+                            <span
+                                className="px-3 py-1 bg-red-100 text-red-800 rounded-full text-sm font-medium"
+                                data-oid="tyu.577"
                             >
-                                💰
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="ypnl054">
-                                出入库管理
+                                系统集成
                             </span>
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="ds78kdo">
-                            <div
-                                className="w-16 h-16 bg-teal-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="k1sfsrm"
+                            <span
+                                className="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-medium"
+                                data-oid="srkkqt0"
                             >
-                                🚚
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="002.6l1">
-                                配送管理
-                            </span>
-                        </div>
-                    </div>
-
-                    {/* 底部行 */}
-                    <div className="flex justify-center items-center gap-4" data-oid="e9dlyv:">
-                        <div className="flex flex-col items-center" data-oid="lxm2j2q">
-                            <div
-                                className="w-16 h-16 bg-blue-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="ek81x9r"
-                            >
-                                🔒
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="zuu5tmt">
-                                防伪/防窜
-                            </span>
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="-om15.l">
-                            <div
-                                className="w-16 h-16 bg-purple-600 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="ejxdhws"
-                            >
-                                📱
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="41idzdj">
-                                追溯平台
-                            </span>
-                        </div>
-                        <div className="flex flex-col items-center" data-oid="cmscxbx">
-                            <div
-                                className="w-16 h-16 bg-red-500 rounded-lg flex items-center justify-center text-white text-2xl"
-                                data-oid="po3zeee"
-                            >
-                                🏥
-                            </div>
-                            <span className="text-sm mt-2 text-center" data-oid="i20pbtz">
-                                医疗机构应用
+                                全链路追溯
                             </span>
                         </div>
                     </div>
@@ -244,37 +352,131 @@ const UDIFlowChart = () => {
             </div>
 
             {/* 中央数据库 */}
-            <div className="flex justify-center mt-8" data-oid="w03dor8">
-                <div className="relative" data-oid="-eg87j2">
+            <div className="flex justify-center mt-16 relative" data-oid="g25.8xs">
+                <div className="relative group" data-oid="-k__aw:">
+                    {/* 连接线 */}
                     <div
-                        className="w-32 h-32 bg-gradient-to-br from-blue-500 to-teal-500 rounded-2xl flex items-center justify-center text-white shadow-lg"
-                        data-oid="lgdcbqq"
+                        className="absolute -top-8 left-1/2 transform -translate-x-1/2 w-px h-8 bg-gradient-to-b from-transparent to-blue-400"
+                        data-oid="l562v3l"
+                    ></div>
+                    <div
+                        className="absolute -left-32 top-1/2 transform -translate-y-1/2 w-32 h-px bg-gradient-to-r from-blue-400 to-transparent"
+                        data-oid="vpxc5bw"
+                    ></div>
+                    <div
+                        className="absolute -right-32 top-1/2 transform -translate-y-1/2 w-32 h-px bg-gradient-to-l from-blue-400 to-transparent"
+                        data-oid="ld0g0n5"
+                    ></div>
+
+                    {/* 数据库核心 */}
+                    <div
+                        className="w-40 h-40 bg-gradient-to-br from-blue-500 via-teal-500 to-cyan-500 rounded-3xl flex items-center justify-center text-white shadow-2xl transform hover:scale-105 transition-all duration-300 relative overflow-hidden"
+                        data-oid="g2p62q5"
                     >
-                        <div className="text-center" data-oid="0wmou4z">
-                            <div className="text-3xl mb-2" data-oid="drh:7s8">
+                        <div
+                            className="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-300"
+                            data-oid="9kp9jx2"
+                        ></div>
+                        <div className="text-center relative z-10" data-oid="lp25x79">
+                            <div className="text-4xl mb-3 animate-bounce" data-oid="vfil2ou">
                                 ☁️
                             </div>
-                            <div className="text-sm font-semibold" data-oid=".fcs1d5">
-                                企业UDI数据库
+                            <div className="text-lg font-bold" data-oid="66xfxx3">
+                                企业UDI
                             </div>
+                            <div className="text-lg font-bold" data-oid="sxfqqnr">
+                                数据库
+                            </div>
+                            <div className="text-sm opacity-90 mt-1" data-oid="roz:ji.">
+                                统一数据中心
+                            </div>
+                        </div>
+
+                        {/* 数据流动效果 */}
+                        <div className="absolute inset-0 opacity-30" data-oid=":gk19vv">
+                            <div
+                                className="absolute top-4 left-4 w-2 h-2 bg-white rounded-full animate-ping"
+                                data-oid="4fuv3q:"
+                            ></div>
+                            <div
+                                className="absolute top-8 right-6 w-1 h-1 bg-white rounded-full animate-ping animation-delay-200"
+                                data-oid="yqkyzyl"
+                            ></div>
+                            <div
+                                className="absolute bottom-6 left-8 w-1.5 h-1.5 bg-white rounded-full animate-ping animation-delay-400"
+                                data-oid="z9s1l6k"
+                            ></div>
                         </div>
                     </div>
 
-                    {/* 指向数据库的箭头 */}
+                    {/* 数据库功能说明 */}
                     <div
-                        className="absolute -left-20 top-1/2 transform -translate-y-1/2"
-                        data-oid="i7j-:kb"
+                        className="absolute -bottom-16 left-1/2 transform -translate-x-1/2 text-center"
+                        data-oid="y4zm1dx"
                     >
-                        <div className="text-3xl text-gray-400" data-oid=":sk:6m-">
-                            →
+                        <div
+                            className="bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200"
+                            data-oid="bufv:o:"
+                        >
+                            <p className="text-sm text-gray-600 font-medium" data-oid="cgqu35w">
+                                统一数据存储 • 实时同步 • 安全可靠
+                            </p>
                         </div>
                     </div>
-                    <div
-                        className="absolute -right-20 top-1/2 transform -translate-y-1/2"
-                        data-oid="8fb4x:5"
-                    >
-                        <div className="text-3xl text-gray-400" data-oid="r0:hcds">
-                            ←
+                </div>
+            </div>
+
+            {/* 底部统计信息 */}
+            <div
+                className="mt-20 bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-8"
+                data-oid="4_m_-0-"
+            >
+                <div
+                    className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center"
+                    data-oid="m2vszgp"
+                >
+                    <div className="group" data-oid="2gur6di">
+                        <div
+                            className="text-3xl font-bold text-blue-600 mb-2 group-hover:scale-110 transition-transform"
+                            data-oid="j02vqbc"
+                        >
+                            99.9%
+                        </div>
+                        <div className="text-gray-600 font-medium" data-oid="suat8fj">
+                            系统可用性
+                        </div>
+                    </div>
+                    <div className="group" data-oid="m-j_pzf">
+                        <div
+                            className="text-3xl font-bold text-green-600 mb-2 group-hover:scale-110 transition-transform"
+                            data-oid="9azu1ic"
+                        >
+                            50+
+                        </div>
+                        <div className="text-gray-600 font-medium" data-oid="i65nxc7">
+                            成功案例
+                        </div>
+                    </div>
+                    <div className="group" data-oid="825fys8">
+                        <div
+                            className="text-3xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
+                            data-oid="_x9vjao"
+                        >
+                            24/7
+                        </div>
+                        <div className="text-gray-600 font-medium" data-oid="_1tdf2y">
+                            技术支持
+                        </div>
+                    </div>
+                    <div className="group" data-oid="simx-e:">
+                        <div
+                            className="text-3xl font-bold text-orange-600 mb-2 group-hover:scale-110 transition-transform"
+                            data-oid="r55pymh"
+                        >
+                            100%
+                        </div>
+                        <div className="text-gray-600 font-medium" data-oid="xughte:">
+                            合规保障
                         </div>
                     </div>
                 </div>
