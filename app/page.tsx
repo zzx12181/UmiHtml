@@ -261,29 +261,9 @@ export default function Page() {
                 </div>
             </section>
 
-            {/* UDI流程图部分 */}
-            {showSecondaryContent && (
-                <section className="py-20 bg-gray-50" data-oid=":gzda:n">
-                    <div className="max-w-7xl mx-auto px-6" data-oid="6e81jid">
-                        <div className="text-center mb-12" data-oid="2jl8_k0">
-                            <h2
-                                className="text-4xl font-bold text-gray-900 mb-4"
-                                data-oid="vurnloh"
-                            >
-                                UDI实施流程图
-                            </h2>
-                            <p className="text-xl text-gray-600" data-oid="npue_.-">
-                                一站式UDI实施解决方案，从标准合规到定制拓展
-                            </p>
-                        </div>
-                        <UDIFlowChart data-oid="g0p72ja" />
-                    </div>
-                </section>
-            )}
-
             {/* Features Section */}
             {showSecondaryContent && (
-                <section id="features" className="py-20 bg-white" data-oid="wr:wjjs">
+                <section id="features" className="py-20 bg-gray-50" data-oid="wr:wjjs">
                     <div className="max-w-7xl mx-auto px-6" data-oid="c37p8.h">
                         <div className="text-center mb-16" data-oid="z9:z34i">
                             <h2
@@ -333,6 +313,26 @@ export default function Page() {
                                 </div>
                             ))}
                         </div>
+                    </div>
+                </section>
+            )}
+
+            {/* UDI流程图部分 */}
+            {showSecondaryContent && (
+                <section className="py-20 bg-white" data-oid=":gzda:n">
+                    <div className="max-w-7xl mx-auto px-6" data-oid="6e81jid">
+                        <div className="text-center mb-12" data-oid="2jl8_k0">
+                            <h2
+                                className="text-4xl font-bold text-gray-900 mb-4"
+                                data-oid="vurnloh"
+                            >
+                                UDI实施流程图
+                            </h2>
+                            <p className="text-xl text-gray-600" data-oid="npue_.-">
+                                一站式UDI实施解决方案，从标准合规到定制拓展
+                            </p>
+                        </div>
+                        <UDIFlowChart data-oid="g0p72ja" />
                     </div>
                 </section>
             )}
