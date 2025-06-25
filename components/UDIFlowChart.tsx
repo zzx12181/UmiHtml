@@ -191,15 +191,13 @@ const UDIFlowChart = () => {
                 <div
                     className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-teal-600 text-white rounded-full text-lg font-bold shadow-lg mb-4"
                     data-oid="033vrt0"
+                    key="olk-gRYr"
                 >
                     <span className="mr-2" data-oid="awt4oy4">
                         🏭
                     </span>
-                    GS1 UDI服务平台生产企业一站式UDI实施流程
+                    UDI服务平台生产企业一站式UDI实施流程
                 </div>
-                <p className="text-gray-600 text-lg" data-oid="w9e8p4f">
-                    从标准合规到定制拓展，全方位UDI解决方案
-                </p>
             </div>
 
             <div className="grid grid-cols-1 xl:grid-cols-2 gap-12" data-oid="484giyn">
