@@ -93,13 +93,7 @@ const UDIFlowChart = () => {
             desc: '智能库存追踪管理',
             color: 'bg-yellow-600',
         },
-        {
-            id: 'delivery-mgmt',
-            icon: '🚚',
-            title: '配送管理',
-            desc: '全程物流追踪',
-            color: 'bg-teal-500',
-        },
+
         {
             id: 'anti-counterfeit',
             icon: '🛡️',
