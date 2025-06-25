@@ -108,13 +108,6 @@ const UDIFlowChart = () => {
             desc: '消费者追溯查询',
             color: 'bg-purple-600',
         },
-        {
-            id: 'hospital-app',
-            icon: '🏥',
-            title: '医疗机构应用',
-            desc: '医院端管理应用',
-            color: 'bg-rose-500',
-        },
     ];
 
     const FlowStep = ({ step, isCustom = false }: { step: any; isCustom?: boolean }) => (
