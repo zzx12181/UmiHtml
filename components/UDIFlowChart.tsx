@@ -300,7 +300,7 @@ const UDIFlowChart = () => {
 
                         {/* 应用模块网格 */}
                         <div
-                            className="grid grid-cols-2 gap-x-12 gap-y-12 max-w-md mx-auto"
+                            className="grid grid-cols-2 gap-x-12 gap-y-16 max-w-md mx-auto"
                             data-oid="fmi455e"
                         >
                             <FlowStep
