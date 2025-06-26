@@ -92,8 +92,11 @@ export default function DownloadPage() {
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
+        } else if (resourceId === 'regulation-2025') {
+            // 2025年UDI新规解读跳转到指定页面
+            window.open('https://udi.nmpa.gov.cn/toMessageList.html?flag=2', '_blank');
         } else {
-            // 其他资源跳转到国家药监局UDI数据库
+            // 其他资源跳转到国家药监局UDI数据库首页
             window.open('https://udi.nmpa.gov.cn/', '_blank');
         }
 
