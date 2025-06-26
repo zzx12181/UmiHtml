@@ -283,7 +283,7 @@ const UDIFlowChart = () => {
                 {/* 定制拓展应用 */}
                 <div className="relative" data-oid="-urqf-a">
                     <div
-                        className="bg-gradient-to-br from-orange-50 to-red-50 rounded-2xl p-8 border-2 border-orange-200 shadow-lg"
+                        className="bg-gradient-to-br from-orange-50 to-red-50 p-8 border-2 border-orange-200 shadow-lg rounded-[20px] h-[743px]"
                         data-oid="0wgkl6."
                     >
                         <div className="flex items-center justify-center mb-8" data-oid="kkmf465">
