@@ -302,7 +302,7 @@ const UDIFlowChart = () => {
                         <div className="space-y-8" data-oid="fmi455e">
                             {/* 第一行 */}
                             <div
-                                className="flex justify-center items-center gap-8"
+                                className="flex justify-center items-center gap-12"
                                 data-oid="custom-row-1"
                             >
                                 <FlowStep
@@ -324,7 +324,7 @@ const UDIFlowChart = () => {
 
                             {/* 第二行 */}
                             <div
-                                className="flex justify-center items-center gap-8"
+                                className="flex justify-center items-center gap-12"
                                 data-oid="custom-row-2"
                             >
                                 <FlowStep
@@ -346,7 +346,7 @@ const UDIFlowChart = () => {
 
                             {/* 第三行 */}
                             <div
-                                className="flex justify-center items-center gap-8"
+                                className="flex justify-center items-center gap-12"
                                 data-oid="custom-row-3"
                             >
                                 <FlowStep
