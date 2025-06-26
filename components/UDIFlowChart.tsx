@@ -299,16 +299,68 @@ const UDIFlowChart = () => {
                         </div>
 
                         {/* 应用模块网格 */}
-                        <div className="grid grid-cols-2 gap-6" data-oid="fmi455e">
-                            {customSteps.map((step, index) => (
-                                <div
-                                    key={step.id}
-                                    className="flex justify-center items-center"
-                                    data-oid=".640h-w"
-                                >
-                                    <FlowStep step={step} isCustom={true} data-oid="x7of:c:" />
-                                </div>
-                            ))}
+                        <div className="space-y-8" data-oid="fmi455e">
+                            {/* 第一行 */}
+                            <div
+                                className="flex justify-center items-center gap-8"
+                                data-oid="custom-row-1"
+                            >
+                                <FlowStep
+                                    step={customSteps[0]}
+                                    isCustom={true}
+                                    data-oid="custom-step-1"
+                                />
+
+                                <FlowStep
+                                    step={customSteps[1]}
+                                    isCustom={true}
+                                    data-oid="custom-step-2"
+                                />
+                            </div>
+
+                            <div className="flex justify-center" data-oid="custom-spacer-1">
+                                <div className="h-6" data-oid="j:l-c2f"></div>
+                            </div>
+
+                            {/* 第二行 */}
+                            <div
+                                className="flex justify-center items-center gap-8"
+                                data-oid="custom-row-2"
+                            >
+                                <FlowStep
+                                    step={customSteps[2]}
+                                    isCustom={true}
+                                    data-oid="custom-step-3"
+                                />
+
+                                <FlowStep
+                                    step={customSteps[3]}
+                                    isCustom={true}
+                                    data-oid="custom-step-4"
+                                />
+                            </div>
+
+                            <div className="flex justify-center" data-oid="custom-spacer-2">
+                                <div className="h-6" data-oid=":e89woc"></div>
+                            </div>
+
+                            {/* 第三行 */}
+                            <div
+                                className="flex justify-center items-center gap-8"
+                                data-oid="custom-row-3"
+                            >
+                                <FlowStep
+                                    step={customSteps[4]}
+                                    isCustom={true}
+                                    data-oid="custom-step-5"
+                                />
+
+                                <FlowStep
+                                    step={customSteps[5]}
+                                    isCustom={true}
+                                    data-oid="custom-step-6"
+                                />
+                            </div>
                         </div>
 
                         {/* 特性标签 */}
