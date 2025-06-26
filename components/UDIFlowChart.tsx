@@ -300,7 +300,7 @@ const UDIFlowChart = () => {
 
                         {/* 应用模块网格 */}
                         <div
-                            className="grid grid-cols-2 gap-x-12 gap-y-20 max-w-md mx-auto"
+                            className="grid grid-cols-2 gap-x-12 gap-y-24 max-w-md mx-auto"
                             data-oid="fmi455e"
                         >
                             <FlowStep
@@ -432,10 +432,13 @@ const UDIFlowChart = () => {
                         data-oid="1yrs271"
                     >
                         <div
-                            className="bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200"
+                            className="bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200 w-[430px]"
                             data-oid="cwvyu16"
                         >
-                            <p className="text-sm text-gray-600 font-medium" data-oid=":omojcx">
+                            <p
+                                className="text-sm text-gray-600 font-medium w-[414px]"
+                                data-oid=":omojcx"
+                            >
                                 统一数据存储 • 实时同步 • 安全可靠
                             </p>
                         </div>
@@ -479,7 +482,7 @@ const UDIFlowChart = () => {
                             className="text-3xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
                             data-oid="aln9mrx"
                         >
-                            24/7
+                            12/6
                         </div>
                         <div className="text-gray-600 font-medium" data-oid="j0w1lca">
                             技术支持
