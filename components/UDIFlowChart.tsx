@@ -158,13 +158,8 @@ const UDIFlowChart = () => {
             icon: (
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="dqv8fx7">
                     <path
-                        d="M2,3H8V9H2V3M10,3H16V9H10V3M18,3H22V9H18V3M2,11H8V17H2V11M10,11H16V17H10V11M18,11H22V17H18V11M6,19H10V21H6V19M14,19H18V21H14V19"
-                        data-oid="xz:d7wn"
-                    />
-
-                    <path
-                        d="M4,5H6V7H4V5M12,5H14V7H12V5M20,5H22V7H20V5M4,13H6V15H4V13M12,13H14V15H12V13M20,13H22V15H20V13"
-                        data-oid="n8fkz3."
+                        d="M12,2L2,7L12,12L22,7L12,2M2,17L12,22L22,17L12,12L2,17M2,12L12,17L22,12L12,7L2,12Z"
+                        data-oid="2u5why8"
                     />
                 </svg>
             ),
