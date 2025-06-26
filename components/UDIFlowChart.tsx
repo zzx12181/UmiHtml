@@ -14,6 +14,7 @@ const UDIFlowChart = () => {
                         d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
                         data-oid="1_gl8n4"
                     />
+
                     <path d="M8,12V14H16V12H8M8,16V18H13V16H8Z" data-oid="f7kq5vq" />
                 </svg>
             ),
@@ -157,8 +158,13 @@ const UDIFlowChart = () => {
             icon: (
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="dqv8fx7">
                     <path
-                        d="M12,2L13.09,8.26L22,9L14.74,13.74L17,22L12,18.5L7,22L9.26,13.74L2,9L10.91,8.26L12,2M12,6.5L11.5,8.5L9.5,8.8L11.2,10.4L10.8,12.5L12,11.8L13.2,12.5L12.8,10.4L14.5,8.8L12.5,8.5L12,6.5Z"
-                        data-oid="6vt.o.h"
+                        d="M2,3H8V9H2V3M10,3H16V9H10V3M18,3H22V9H18V3M2,11H8V17H2V11M10,11H16V17H10V11M18,11H22V17H18V11M6,19H10V21H6V19M14,19H18V21H14V19"
+                        data-oid="xz:d7wn"
+                    />
+
+                    <path
+                        d="M4,5H6V7H4V5M12,5H14V7H12V5M20,5H22V7H20V5M4,13H6V15H4V13M12,13H14V15H12V13M20,13H22V15H20V13"
+                        data-oid="n8fkz3."
                     />
                 </svg>
             ),
