@@ -264,7 +264,8 @@ export default function DownloadPage() {
                                 >
                                     {downloadedItems.includes(resource.id)
                                         ? '✓ 访问中...'
-                                        : resource.id === 'udi-guide'
+                                        : resource.id === 'udi-guide' ||
+                                            resource.id === 'regulation-2025'
                                           ? '访问官网'
                                           : '免费下载'}
                                 </button>
