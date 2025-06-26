@@ -177,7 +177,7 @@ export default function Page() {
                                     className="inline-block px-8 py-4 border-2 border-blue-600 text-blue-600 rounded-lg text-lg font-semibold hover:bg-blue-50 transition-colors"
                                     data-oid="4qom024"
                                 >
-                                    下载解决方案
+                                    资源下载中心
                                 </Link>
                             </div>
                         </div>
