@@ -61,7 +61,7 @@ export default function ContactModal({ isOpen, onClose, title }: ContactModalPro
                                     alt="微信客服二维码"
                                     width={200}
                                     height={200}
-                                    className="w-50 h-50"
+                                    className="w-[200px] h-[200px]"
                                     data-oid="52fh:u8"
                                 />
                             </div>
