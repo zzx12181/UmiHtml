@@ -54,9 +54,6 @@ export default function ContactModal({ isOpen, onClose, title }: ContactModalPro
                 {/* 微信二维码 */}
                 <div className="p-8 bg-green-50" data-oid="dso6c-8">
                     <div className="text-center" data-oid="s3f0s_f">
-                        <h3 className="text-lg font-semibold text-gray-900 mb-6" data-oid="5ufut9f">
-                            扫码添加微信客服
-                        </h3>
                         <div className="flex justify-center mb-6" data-oid="sw8y_tr">
                             <div className="bg-white p-4 rounded-xl shadow-md" data-oid="9kl54yp">
                                 <Image
@@ -69,19 +66,15 @@ export default function ContactModal({ isOpen, onClose, title }: ContactModalPro
                                 />
                             </div>
                         </div>
-                        <p className="text-sm text-gray-600 mb-2" data-oid="7yvb5gu">
-                            扫描二维码添加微信客服
-                        </p>
                         <p className="text-sm font-medium text-green-600 mb-6" data-oid="ygl5etq">
                             专业UDI咨询顾问为您服务
                         </p>
                         <div className="pt-4 border-t border-gray-200 mb-6" data-oid="eh-f_m9">
                             <div
-                                className="flex items-center justify-center space-x-4 text-sm text-gray-500"
+                                className="flex items-center justify-center text-sm text-gray-500"
                                 data-oid="vz98.gq"
                             >
-                                <span data-oid="oyhgzap">📞 400-888-9999</span>
-                                <span data-oid="2:p.g-j">📧 support@udi.com</span>
+                                <span data-oid="oyhgzap">📞 19251316562</span>
                             </div>
                         </div>
                         <button
