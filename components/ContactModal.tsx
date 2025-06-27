@@ -66,24 +66,9 @@ export default function ContactModal({ isOpen, onClose, title }: ContactModalPro
                                 />
                             </div>
                         </div>
-                        <p className="text-sm font-medium text-green-600 mb-6" data-oid="ygl5etq">
+                        <p className="text-sm font-medium text-green-600" data-oid="ygl5etq">
                             专业UDI咨询顾问为您服务
                         </p>
-                        <div className="pt-4 border-t border-gray-200 mb-6" data-oid="eh-f_m9">
-                            <div
-                                className="flex items-center justify-center text-sm text-gray-500"
-                                data-oid="vz98.gq"
-                            >
-                                <span data-oid="oyhgzap">📞 19251316562</span>
-                            </div>
-                        </div>
-                        <button
-                            onClick={onClose}
-                            className="w-full px-6 py-3 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors font-medium"
-                            data-oid="1.qvwk8"
-                        >
-                            我知道了
-                        </button>
                     </div>
                 </div>
             </div>
