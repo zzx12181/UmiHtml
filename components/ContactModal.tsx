@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 
 interface ContactModalProps {
     isOpen: boolean;
@@ -84,64 +85,37 @@ export default function ContactModal({ isOpen, onClose, title }: ContactModalPro
                     </button>
                 </div>
 
-                {/* 联系方式信息 */}
-                <div className="p-6 bg-blue-50 border-b border-gray-200" data-oid="dso6c-8">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-4" data-oid="5ufut9f">
-                        多种联系方式
-                    </h3>
-                    <div className="space-y-3" data-oid="d::v14b">
-                        <div className="flex items-center space-x-3" data-oid=":bypy7d">
-                            <div
-                                className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center"
-                                data-oid="hl-h5im"
-                            >
-                                <span className="text-white text-sm" data-oid="l6f:_5j">
-                                    📞
-                                </span>
-                            </div>
-                            <div data-oid="d5.xu01">
-                                <p className="font-medium text-gray-900" data-oid="o44jvqm">
-                                    技术支持热线
-                                </p>
-                                <p className="text-blue-600 font-semibold" data-oid="48nbyk:">
-                                    400-888-9999
-                                </p>
+                {/* 微信二维码 */}
+                <div className="p-6 bg-green-50 border-b border-gray-200" data-oid="dso6c-8">
+                    <div className="text-center" data-oid="s3f0s_f">
+                        <h3 className="text-lg font-semibold text-gray-900 mb-4" data-oid="5ufut9f">
+                            扫码添加微信客服
+                        </h3>
+                        <div className="flex justify-center mb-4" data-oid="sw8y_tr">
+                            <div className="bg-white p-4 rounded-xl shadow-md" data-oid="9kl54yp">
+                                <Image
+                                    src="/二维码.png"
+                                    alt="微信客服二维码"
+                                    width={160}
+                                    height={160}
+                                    className="w-40 h-40"
+                                    data-oid="9zroe1o"
+                                />
                             </div>
                         </div>
-                        <div className="flex items-center space-x-3" data-oid="::x-.1u">
+                        <p className="text-sm text-gray-600 mb-2" data-oid="7yvb5gu">
+                            扫描二维码添加微信客服
+                        </p>
+                        <p className="text-sm font-medium text-green-600" data-oid="ygl5etq">
+                            专业UDI咨询顾问为您服务
+                        </p>
+                        <div className="mt-4 pt-4 border-t border-gray-200" data-oid="eh-f_m9">
                             <div
-                                className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center"
-                                data-oid="02adlcb"
+                                className="flex items-center justify-center space-x-4 text-sm text-gray-500"
+                                data-oid="vz98.gq"
                             >
-                                <span className="text-white text-sm" data-oid="b_gt8ii">
-                                    💬
-                                </span>
-                            </div>
-                            <div data-oid="qfcblzp">
-                                <p className="font-medium text-gray-900" data-oid="5s4_zh2">
-                                    微信客服
-                                </p>
-                                <p className="text-green-600 font-semibold" data-oid=":poxbn3">
-                                    UDI专家
-                                </p>
-                            </div>
-                        </div>
-                        <div className="flex items-center space-x-3" data-oid="yr5270w">
-                            <div
-                                className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center"
-                                data-oid="7_o-etn"
-                            >
-                                <span className="text-white text-sm" data-oid="ehrlbyy">
-                                    📧
-                                </span>
-                            </div>
-                            <div data-oid="uy:l9:y">
-                                <p className="font-medium text-gray-900" data-oid="j244uwt">
-                                    邮箱咨询
-                                </p>
-                                <p className="text-purple-600 font-semibold" data-oid="23y88-n">
-                                    support@udi.com
-                                </p>
+                                <span data-oid="oyhgzap">📞 400-888-9999</span>
+                                <span data-oid="2:p.g-j">📧 support@udi.com</span>
                             </div>
                         </div>
                     </div>
