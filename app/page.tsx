@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import UDIFlowChart from '../components/UDIFlowChart';
+import ContactModal from '../components/ContactModal';
 
 const features = [
     {
@@ -52,6 +53,8 @@ const solutions = [
 export default function Page() {
     const [activeTab, setActiveTab] = useState('production');
     const [isVisible, setIsVisible] = useState(false);
+    const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+    const [modalTitle, setModalTitle] = useState('');
 
     const memoizedFeatures = useMemo(() => features, []);
 
@@ -62,6 +65,16 @@ export default function Page() {
         const timer = setTimeout(() => setShowSecondaryContent(true), 100);
         return () => clearTimeout(timer);
     }, []);
+
+    const openContactModal = (title: string) => {
+        setModalTitle(title);
+        setIsContactModalOpen(true);
+    };
+
+    const closeContactModal = () => {
+        setIsContactModalOpen(false);
+        setModalTitle('');
+    };
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="g7eqi:4">
@@ -124,6 +137,7 @@ export default function Page() {
                                 免费试用
                             </button>
                             <button
+                                onClick={() => openContactModal('立即咨询')}
                                 className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
                                 data-oid=":knlrp0"
                             >
@@ -635,6 +649,7 @@ export default function Page() {
                             免费试用30天
                         </button>
                         <button
+                            onClick={() => openContactModal('预约专家咨询')}
                             className="px-8 py-4 border-2 border-white text-white rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
                             data-oid="e-8jm_w"
                         >
@@ -711,6 +726,14 @@ export default function Page() {
                     </div>
                 </div>
             </footer>
+
+            {/* 联系模态框 */}
+            <ContactModal
+                isOpen={isContactModalOpen}
+                onClose={closeContactModal}
+                title={modalTitle}
+                data-oid="x1bgj45"
+            />
         </div>
     );
 }
