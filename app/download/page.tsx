@@ -118,24 +118,24 @@ export default function DownloadPage() {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="pnk6htj">
+        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="kae.w.p">
             {/* Header */}
-            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="oag1yyn">
-                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="z28hljo">
-                    <nav className="flex justify-between items-center" data-oid="dcvyrpc">
-                        <Link href="/" className="flex items-center space-x-3" data-oid="u6-cwen">
+            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="w-akxwe">
+                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="xfaie1v">
+                    <nav className="flex justify-between items-center" data-oid="_qpbp4v">
+                        <Link href="/" className="flex items-center space-x-3" data-oid="wbisrhp">
                             <Image
                                 src="/logo.png"
                                 alt="南通灵西智码科技有限公司"
                                 width={40}
                                 height={40}
                                 className="w-10 h-10"
-                                data-oid="exlj5ln"
+                                data-oid="ultg55z"
                             />
 
                             <span
                                 className="text-xl font-semibold text-gray-800"
-                                data-oid="__x9:t_"
+                                data-oid="zvwbkkb"
                             >
                                 南通灵西智码科技有限公司
                             </span>
@@ -143,7 +143,7 @@ export default function DownloadPage() {
                         <Link
                             href="/"
                             className="px-4 py-2 text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors"
-                            data-oid="y61rb04"
+                            data-oid="tk-v_5q"
                         >
                             返回首页
                         </Link>
@@ -152,39 +152,39 @@ export default function DownloadPage() {
             </header>
 
             {/* Hero Section */}
-            <section className="py-16 px-6" data-oid="bieea0o">
-                <div className="max-w-7xl mx-auto text-center" data-oid="wlisr1p">
+            <section className="py-16 px-6" data-oid="-1cboaz">
+                <div className="max-w-7xl mx-auto text-center" data-oid="3_:lcbh">
                     <h1
                         className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6"
-                        data-oid="nknx0k8"
+                        data-oid="_zlfi26"
                     >
                         UDI解决方案
-                        <span className="text-blue-600" data-oid="6v5ehq8">
+                        <span className="text-blue-600" data-oid="ssq117h">
                             资源下载中心
                         </span>
                     </h1>
-                    <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-oid="hv7qr8h">
+                    <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-oid="mnui93_">
                         免费获取UDI合规管理相关的技术文档、操作手册、政策解读等专业资料，
                         助力您的企业快速实现合规管理目标
                     </p>
 
                     {/* Search Bar */}
-                    <div className="max-w-md mx-auto mb-8" data-oid="absy1j3">
-                        <div className="relative" data-oid="akw7tuo">
+                    <div className="max-w-md mx-auto mb-8" data-oid=".7xxy.h">
+                        <div className="relative" data-oid="lst1bho">
                             <input
                                 type="text"
                                 placeholder="搜索资源..."
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
                                 className="w-full px-4 py-3 pl-12 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                data-oid="v3:2nyf"
+                                data-oid="1_irsyz"
                             />
 
                             <div
                                 className="absolute left-4 top-1/2 transform -translate-y-1/2"
-                                data-oid="19b2zfu"
+                                data-oid="rkg5bxz"
                             >
-                                <span className="text-gray-400" data-oid="fbunjeo">
+                                <span className="text-gray-400" data-oid="jhfdmx5">
                                     🔍
                                 </span>
                             </div>
@@ -194,9 +194,9 @@ export default function DownloadPage() {
             </section>
 
             {/* Category Filter */}
-            <section className="py-8 px-6 bg-white border-y border-gray-200" data-oid="vn7hjd5">
-                <div className="max-w-7xl mx-auto" data-oid="7i6pn8.">
-                    <div className="flex flex-wrap justify-center gap-4" data-oid="iy:zk2s">
+            <section className="py-8 px-6 bg-white border-y border-gray-200" data-oid="464:8_o">
+                <div className="max-w-7xl mx-auto" data-oid="5rmqmqc">
+                    <div className="flex flex-wrap justify-center gap-4" data-oid="vp2u5j3">
                         {categories.map((category) => (
                             <button
                                 key={category}
@@ -206,7 +206,7 @@ export default function DownloadPage() {
                                         ? 'bg-blue-600 text-white'
                                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                                 }`}
-                                data-oid="a4av9qi"
+                                data-oid="m48oa-d"
                             >
                                 {category}
                             </button>
@@ -216,25 +216,25 @@ export default function DownloadPage() {
             </section>
 
             {/* Resources Grid */}
-            <section className="py-16 px-6" data-oid="5.5tc8.">
-                <div className="max-w-7xl mx-auto" data-oid="32rhljb">
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-oid="0eaedjn">
+            <section className="py-16 px-6" data-oid="op1m:sg">
+                <div className="max-w-7xl mx-auto" data-oid="_ret:4m">
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-oid="x:t6gze">
                         {filteredResources.map((resource) => (
                             <div
                                 key={resource.id}
                                 className="bg-white rounded-2xl p-6 shadow-lg border border-blue-100 hover:shadow-xl transition-all duration-300"
-                                data-oid="x3zgh3j"
+                                data-oid="4f0d.y6"
                             >
                                 <div
                                     className="flex items-start justify-between mb-4"
-                                    data-oid="7.ocujm"
+                                    data-oid="e0f:sk2"
                                 >
-                                    <div className="text-3xl" data-oid="hdkeg0x">
+                                    <div className="text-3xl" data-oid="h23585s">
                                         {resource.icon}
                                     </div>
                                     <span
                                         className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full"
-                                        data-oid="ubvuct9"
+                                        data-oid="i.ql3j3"
                                     >
                                         {resource.category}
                                     </span>
@@ -242,22 +242,22 @@ export default function DownloadPage() {
 
                                 <h3
                                     className="text-xl font-semibold text-gray-900 mb-3"
-                                    data-oid="dn6y2q1"
+                                    data-oid="5xrxwz0"
                                 >
                                     {resource.title}
                                 </h3>
 
-                                <p className="text-gray-600 mb-4 line-clamp-3" data-oid="mvx.-6q">
+                                <p className="text-gray-600 mb-4 line-clamp-3" data-oid="bk8g703">
                                     {resource.description}
                                 </p>
 
                                 <div
                                     className="flex items-center justify-between text-sm text-gray-500 mb-6"
-                                    data-oid="qofjlw6"
+                                    data-oid="rn13ia4"
                                 >
-                                    <span data-oid="d:ls:av">📁 {resource.format}</span>
-                                    <span data-oid="ixt3:9_">📏 {resource.fileSize}</span>
-                                    <span data-oid=":bnqvk:">⬇️ {resource.downloadCount}</span>
+                                    <span data-oid="vkzt3e_">📁 {resource.format}</span>
+                                    <span data-oid="_0we09p">📏 {resource.fileSize}</span>
+                                    <span data-oid=":ra0nwn">⬇️ {resource.downloadCount}</span>
                                 </div>
 
                                 <button
@@ -268,7 +268,7 @@ export default function DownloadPage() {
                                             ? 'bg-green-100 text-green-800 cursor-not-allowed'
                                             : 'bg-blue-600 text-white hover:bg-blue-700'
                                     }`}
-                                    data-oid=".3cdwig"
+                                    data-oid="cml24ly"
                                 >
                                     {downloadedItems.includes(resource.id)
                                         ? '✓ 访问中...'
@@ -282,17 +282,17 @@ export default function DownloadPage() {
                     </div>
 
                     {filteredResources.length === 0 && (
-                        <div className="text-center py-16" data-oid="39ld54x">
-                            <div className="text-6xl mb-4" data-oid="uyzy--6">
+                        <div className="text-center py-16" data-oid="hfognsb">
+                            <div className="text-6xl mb-4" data-oid="si2m4fo">
                                 📭
                             </div>
                             <h3
                                 className="text-xl font-semibold text-gray-900 mb-2"
-                                data-oid="wja5x1b"
+                                data-oid="92e3eqy"
                             >
                                 未找到相关资源
                             </h3>
-                            <p className="text-gray-600" data-oid="m-ys7g4">
+                            <p className="text-gray-600" data-oid="rr9e2qr">
                                 请尝试其他搜索关键词或选择不同的分类
                             </p>
                         </div>
@@ -303,28 +303,28 @@ export default function DownloadPage() {
             {/* Contact Section */}
             <section
                 className="py-16 bg-gradient-to-r from-blue-600 to-indigo-700"
-                data-oid=".g7zokp"
+                data-oid="yke_6hm"
             >
-                <div className="max-w-4xl mx-auto text-center px-6" data-oid="sux..h5">
-                    <h2 className="text-3xl font-bold text-white mb-6" data-oid="qb1vw3m">
+                <div className="max-w-4xl mx-auto text-center px-6" data-oid="9nuvq1v">
+                    <h2 className="text-3xl font-bold text-white mb-6" data-oid="h2ciuq7">
                         需要更多技术支持？
                     </h2>
-                    <p className="text-xl text-blue-100 mb-8" data-oid="ucizo60">
+                    <p className="text-xl text-blue-100 mb-8" data-oid="a1ujh53">
                         我们的专家团队随时为您提供专业的UDI合规管理咨询服务
                     </p>
                     <div
                         className="flex flex-col sm:flex-row gap-4 justify-center"
-                        data-oid="l6--45t"
+                        data-oid="jwmm512"
                     >
                         <button
                             className="px-8 py-4 bg-white text-blue-600 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors"
-                            data-oid="5b:hbxg"
+                            data-oid="uy183e4"
                         >
                             在线咨询
                         </button>
                         <button
                             className="px-8 py-4 border-2 border-white text-white rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
-                            data-oid="m-tn9co"
+                            data-oid="9z644ob"
                         >
                             预约演示
                         </button>
@@ -333,12 +333,12 @@ export default function DownloadPage() {
             </section>
 
             {/* Footer */}
-            <footer className="bg-gray-900 text-white py-12" data-oid="5x29i9o">
-                <div className="max-w-7xl mx-auto px-6" data-oid=".d3gfnn">
-                    <div className="text-center" data-oid="zyrz4ft">
+            <footer className="bg-gray-900 text-white py-12" data-oid="0ai5:by">
+                <div className="max-w-7xl mx-auto px-6" data-oid="l-5sv-e">
+                    <div className="text-center" data-oid="7wfaclb">
                         <div
                             className="flex items-center justify-center space-x-3 mb-4"
-                            data-oid="n8sn49q"
+                            data-oid="rfil92k"
                         >
                             <Image
                                 src="/logo.png"
@@ -346,17 +346,17 @@ export default function DownloadPage() {
                                 width={32}
                                 height={32}
                                 className="w-8 h-8"
-                                data-oid="-a1loyq"
+                                data-oid="fkob-no"
                             />
 
-                            <span className="text-lg font-semibold" data-oid="s90cj_6">
+                            <span className="text-lg font-semibold" data-oid="pi--xr0">
                                 南通灵西智码科技有限公司
                             </span>
                         </div>
-                        <p className="text-gray-400 mb-4" data-oid="jbkj6fd">
+                        <p className="text-gray-400 mb-4" data-oid="fd1z_g5">
                             全链路UDI合规管理解决方案提供商
                         </p>
-                        <p className="text-gray-500" data-oid="ibpjqro">
+                        <p className="text-gray-500" data-oid="h4f32:1">
                             © 2025 南通灵西智码科技有限公司. 保留所有权利.
                         </p>
                     </div>
