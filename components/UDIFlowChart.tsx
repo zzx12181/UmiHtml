@@ -9,13 +9,13 @@ const UDIFlowChart = () => {
         {
             id: 'di-report',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="aca99e:">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid=":q_zv8o">
                     <path
                         d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z"
-                        data-oid="db5isin"
+                        data-oid="_c3au20"
                     />
 
-                    <path d="M8,12V14H16V12H8M8,16V18H13V16H8Z" data-oid="pt9-635" />
+                    <path d="M8,12V14H16V12H8M8,16V18H13V16H8Z" data-oid="lq.0319" />
                 </svg>
             ),
 
@@ -27,10 +27,10 @@ const UDIFlowChart = () => {
         {
             id: 'pi-coding',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="8iygc8n">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid=".wnmh-e">
                     <path
                         d="M8,3A2,2 0 0,0 6,5V9A2,2 0 0,1 4,11H3V13H4A2,2 0 0,1 6,15V19A2,2 0 0,0 8,21H10V19H8V14A2,2 0 0,0 6,12A2,2 0 0,0 8,10V5H10V3M16,3A2,2 0 0,1 18,5V9A2,2 0 0,0 20,11H21V13H20A2,2 0 0,0 18,15V19A2,2 0 0,1 16,21H14V19H16V14A2,2 0 0,1 18,12A2,2 0 0,1 16,10V5H14V3H16Z"
-                        data-oid="x24x_oj"
+                        data-oid="jcj1r0y"
                     />
                 </svg>
             ),
@@ -43,10 +43,10 @@ const UDIFlowChart = () => {
         {
             id: 'manufacturer-code',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="r:m5g52">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="hfviuva">
                     <path
                         d="M12,3L2,12H5V20H19V12H22L12,3M12,8.75A2.25,2.25 0 0,1 14.25,11A2.25,2.25 0 0,1 12,13.25A2.25,2.25 0 0,1 9.75,11A2.25,2.25 0 0,1 12,8.75M12,15C13.5,15 16.5,15.75 16.5,17.25V18H7.5V17.25C7.5,15.75 10.5,15 12,15Z"
-                        data-oid="un:7tt-"
+                        data-oid="52qbl6n"
                     />
                 </svg>
             ),
@@ -59,10 +59,10 @@ const UDIFlowChart = () => {
         {
             id: 'di-coding',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="e7lik0c">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="3qe_mlp">
                     <path
                         d="M2,6H22V18H2V6M4,8V16H20V8H4M6,10H8V14H6V10M10,10H14V12H10V10M16,10H18V14H16V10M10,14H14V16H10V14Z"
-                        data-oid="_8uhs_a"
+                        data-oid="xva24n0"
                     />
                 </svg>
             ),
@@ -75,10 +75,10 @@ const UDIFlowChart = () => {
         {
             id: 'udi-template',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="5lkd_cf">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="wb.8vb3">
                     <path
                         d="M5,3C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19H5V5H12V3H5M17.78,4C17.61,4 17.43,4.07 17.3,4.2L16.08,5.41L18.58,7.91L19.8,6.7C20.06,6.44 20.06,6 19.8,5.75L18.25,4.2C18.12,4.07 17.95,4 17.78,4M15.37,6.12L8,13.5V16H10.5L17.87,8.62L15.37,6.12Z"
-                        data-oid="a0:jnsv"
+                        data-oid="-1u562g"
                     />
                 </svg>
             ),
@@ -91,10 +91,10 @@ const UDIFlowChart = () => {
         {
             id: 'compliance-check',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="eac03ev">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="nqfgcoz">
                     <path
                         d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"
-                        data-oid="5iklnw9"
+                        data-oid="mpa-wdr"
                     />
                 </svg>
             ),
@@ -107,10 +107,10 @@ const UDIFlowChart = () => {
         {
             id: 'label-print',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="u9hao9j">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="k_tiqxe">
                     <path
                         d="M18,3H6V7H18M19,12A1,1 0 0,1 18,11A1,1 0 0,1 19,10A1,1 0 0,1 20,11A1,1 0 0,1 19,12M16,19H8V14H16M19,8H5A3,3 0 0,0 2,11V17H6V21H18V17H22V11A3,3 0 0,0 19,8Z"
-                        data-oid="9o35jl4"
+                        data-oid="o:mxhav"
                     />
                 </svg>
             ),
@@ -126,10 +126,10 @@ const UDIFlowChart = () => {
         {
             id: 'production-line',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="pmh7j9l">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="apee0zm">
                     <path
                         d="M12,15.5A3.5,3.5 0 0,1 8.5,12A3.5,3.5 0 0,1 12,8.5A3.5,3.5 0 0,1 15.5,12A3.5,3.5 0 0,1 12,15.5M19.43,12.97C19.47,12.65 19.5,12.33 19.5,12C19.5,11.67 19.47,11.34 19.43,11L21.54,9.37C21.73,9.22 21.78,8.95 21.66,8.73L19.66,5.27C19.54,5.05 19.27,4.96 19.05,5.05L16.56,6.05C16.04,5.66 15.5,5.32 14.87,5.07L14.5,2.42C14.46,2.18 14.25,2 14,2H10C9.75,2 9.54,2.18 9.5,2.42L9.13,5.07C8.5,5.32 7.96,5.66 7.44,6.05L4.95,5.05C4.73,4.96 4.46,5.05 4.34,5.27L2.34,8.73C2.22,8.95 2.27,9.22 2.46,9.37L4.57,11C4.53,11.34 4.5,11.67 4.5,12C4.5,12.33 4.53,12.65 4.57,12.97L2.46,14.63C2.27,14.78 2.22,15.05 2.34,15.27L4.34,18.73C4.46,18.95 4.73,19.03 4.95,18.95L7.44,17.94C7.96,18.34 8.5,18.68 9.13,18.93L9.5,21.58C9.54,21.82 9.75,22 10,22H14C14.25,22 14.46,21.82 14.5,21.58L14.87,18.93C15.5,18.67 16.04,18.34 16.56,17.94L19.05,18.95C19.27,19.03 19.54,18.95 19.66,18.73L21.66,15.27C21.78,15.05 21.73,14.78 21.54,14.63L19.43,12.97Z"
-                        data-oid="265gsqi"
+                        data-oid="wn1m_es"
                     />
                 </svg>
             ),
@@ -141,10 +141,10 @@ const UDIFlowChart = () => {
         {
             id: 'system-integration',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="daotxex">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="ljdkwbd">
                     <path
                         d="M13,2V8H21V2M13,9V15H21V9M13,16V22H21V16M3,2V8H11V2M3,9V15H11V9M3,16V22H11V16M12,2H13V8H12M12,9H13V15H12M12,16H13V22H12M2,2H3V8H2M2,9H3V15H2M2,16H3V22H2"
-                        data-oid="74twp9:"
+                        data-oid="4:0m11s"
                     />
                 </svg>
             ),
@@ -156,10 +156,10 @@ const UDIFlowChart = () => {
         {
             id: 'package-hierarchy',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid=".b08ja7">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="kcz.l7p">
                     <path
                         d="M12,2L2,7L12,12L22,7L12,2M2,17L12,22L22,17L12,12L2,17M2,12L12,17L22,12L12,7L2,12Z"
-                        data-oid="36kzc-_"
+                        data-oid="qm_20im"
                     />
                 </svg>
             ),
@@ -171,10 +171,10 @@ const UDIFlowChart = () => {
         {
             id: 'inventory-mgmt',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="wrhu.ew">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="ww0w.da">
                     <path
                         d="M5,3H19A2,2 0 0,1 21,5V19A2,2 0 0,1 19,21H5A2,2 0 0,1 3,19V5A2,2 0 0,1 5,3M5,5V19H19V5H5M7,7H9V9H7V7M11,7H17V9H11V7M7,11H9V13H7V11M11,11H17V13H11V11M7,15H9V17H7V15M11,15H17V17H11V15Z"
-                        data-oid=".i7teo7"
+                        data-oid="j.b8:vm"
                     />
                 </svg>
             ),
@@ -186,10 +186,10 @@ const UDIFlowChart = () => {
         {
             id: 'anti-counterfeit',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="9s2ku-j">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="zew_b0x">
                     <path
                         d="M21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11V5L12,1L21,5V11M12,7C10.89,7 10,7.89 10,9A2,2 0 0,0 12,11A2,2 0 0,0 14,9C14,7.89 13.1,7 12,7M12,14C10.67,14 8,14.67 8,16V18H16V16C16,14.67 13.33,14 12,14Z"
-                        data-oid="3f44k_l"
+                        data-oid=".72.qv0"
                     />
                 </svg>
             ),
@@ -201,10 +201,10 @@ const UDIFlowChart = () => {
         {
             id: 'trace-platform',
             icon: (
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="mb9ds0-">
+                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" data-oid="vd9dxwu">
                     <path
                         d="M17,19H7V5H17M17,1H7C5.89,1 5,1.89 5,3V21C5,22.1 5.89,23 7,23H17C18.1,23 19,22.1 19,21V3C19,1.89 18.1,1 17,1M9,7H15V9H9V7M9,11H13V13H9V11M9,15H15V17H9V15Z"
-                        data-oid="nvsyklm"
+                        data-oid="o4yg2lq"
                     />
                 </svg>
             ),
@@ -220,7 +220,7 @@ const UDIFlowChart = () => {
             className="group relative flex flex-col items-center"
             onMouseEnter={() => setHoveredStep(step.id)}
             onMouseLeave={() => setHoveredStep(null)}
-            data-oid="n3klwnu"
+            data-oid="csdxoy_"
         >
             <div
                 className={`
@@ -228,32 +228,32 @@ const UDIFlowChart = () => {
                 shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300
                 cursor-pointer relative overflow-hidden
             `}
-                data-oid="2lw4-e0"
+                data-oid="cqzk0bn"
             >
                 <div
                     className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"
-                    data-oid=".8-20il"
+                    data-oid="n9:m-ow"
                 ></div>
-                <span className="relative z-10 flex items-center justify-center" data-oid="8wj62ba">
+                <span className="relative z-10 flex items-center justify-center" data-oid="nu-lv06">
                     {typeof step.icon === 'string' ? step.icon : step.icon}
                 </span>
             </div>
-            <div className="mt-3 text-center" data-oid="t-h8ihu">
+            <div className="mt-3 text-center" data-oid="3dx0cx1">
                 <h4
                     className="text-sm font-semibold text-gray-800 mb-1 leading-tight"
-                    data-oid="0dbsxl2"
+                    data-oid="q0_tj-_"
                 >
                     {step.title}
                 </h4>
                 {hoveredStep === step.id && (
                     <div
                         className="absolute z-20 bg-gray-900 text-white text-xs rounded-lg px-3 py-2 shadow-lg -top-16 left-1/2 transform -translate-x-1/2 whitespace-nowrap"
-                        data-oid="8ipoy_h"
+                        data-oid="81v_myl"
                     >
                         {step.desc}
                         <div
                             className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-gray-900"
-                            data-oid="_y:kl:c"
+                            data-oid="-qgij6_"
                         ></div>
                     </div>
                 )}
@@ -268,7 +268,7 @@ const UDIFlowChart = () => {
         direction?: string;
         className?: string;
     }) => (
-        <div className={`text-2xl text-blue-400 animate-pulse ${className}`} data-oid=":bjgi0y">
+        <div className={`text-2xl text-blue-400 animate-pulse ${className}`} data-oid="o7xz.5v">
             {direction === 'right' && '→'}
             {direction === 'left' && '←'}
             {direction === 'down' && '↓'}
@@ -277,33 +277,33 @@ const UDIFlowChart = () => {
     );
 
     return (
-        <div className="w-full max-w-7xl mx-auto" data-oid="ya3fgui">
+        <div className="w-full max-w-7xl mx-auto" data-oid="6k2w1pa">
             {/* 主标题 */}
-            <div className="text-center mb-12" data-oid="c9xyjtp">
+            <div className="text-center mb-12" data-oid="iou2870">
                 <div
                     className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-teal-600 text-white rounded-full text-lg font-bold shadow-lg mb-4"
-                    data-oid="exn_1dg"
+                    data-oid="2iq03gl"
                 >
-                    <span className="mr-2" data-oid="eva5e8y">
+                    <span className="mr-2" data-oid="d05qdy6">
                         🏭
                     </span>
                     UDI服务平台生产企业一站式UDI实施流程
                 </div>
             </div>
 
-            <div className="grid grid-cols-1 xl:grid-cols-2 gap-12" data-oid="gxb7i8_">
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-12" data-oid="op:n5a:">
                 {/* 标准合规方案 */}
-                <div className="relative" data-oid="-wpzjnh">
+                <div className="relative" data-oid="q610a2q">
                     <div
                         className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 border-2 border-blue-200 shadow-lg"
-                        data-oid="5mzmoa3"
+                        data-oid="sw.6lbg"
                     >
-                        <div className="flex items-center justify-center mb-8" data-oid="mwuf011">
+                        <div className="flex items-center justify-center mb-8" data-oid="swg3l9j">
                             <div
                                 className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-bold text-lg shadow-lg"
-                                data-oid="244r_sq"
+                                data-oid="zsmel9s"
                             >
-                                <span className="mr-2" data-oid="7vnozim">
+                                <span className="mr-2" data-oid="3vljhf0">
                                     📋
                                 </span>
                                 标准合规方案
@@ -311,72 +311,72 @@ const UDIFlowChart = () => {
                         </div>
 
                         {/* 流程步骤网格 */}
-                        <div className="space-y-8" data-oid="avvvjew">
+                        <div className="space-y-8" data-oid="m9nnnii">
                             {/* 第一行 */}
                             <div
                                 className="flex justify-center items-center gap-8"
-                                data-oid=".ujmwg_"
+                                data-oid="m4upcwk"
                             >
-                                <FlowStep step={standardSteps[0]} data-oid="8be5jq:" />
-                                <Arrow data-oid="u:2vixu" />
-                                <FlowStep step={standardSteps[1]} data-oid="rrv51m:" />
+                                <FlowStep step={standardSteps[0]} data-oid="owongf4" />
+                                <Arrow data-oid="efff156" />
+                                <FlowStep step={standardSteps[1]} data-oid="1mhv3xq" />
                             </div>
 
                             <Arrow
                                 direction="down"
                                 className="flex justify-center"
-                                data-oid="43qhu:."
+                                data-oid="__zef9."
                             />
 
                             {/* 第二行 */}
                             <div
                                 className="flex justify-center items-center gap-6"
-                                data-oid="30zeg0a"
+                                data-oid="efz_68:"
                             >
-                                <FlowStep step={standardSteps[2]} data-oid="ng8dld9" />
-                                <Arrow data-oid="91u_u_8" />
-                                <FlowStep step={standardSteps[3]} data-oid="3zu4.lq" />
-                                <Arrow data-oid="6_g9_hp" />
-                                <FlowStep step={standardSteps[4]} data-oid="x28_uzg" />
+                                <FlowStep step={standardSteps[2]} data-oid="i2hy6j_" />
+                                <Arrow data-oid="6ie..hy" />
+                                <FlowStep step={standardSteps[3]} data-oid="l:gbky4" />
+                                <Arrow data-oid="-b3:k:4" />
+                                <FlowStep step={standardSteps[4]} data-oid="apin6sy" />
                             </div>
 
                             <Arrow
                                 direction="down"
                                 className="flex justify-center"
-                                data-oid="999w42s"
+                                data-oid="rmxp885"
                             />
 
                             {/* 第三行 */}
                             <div
                                 className="flex justify-center items-center gap-8"
-                                data-oid="fdnuus7"
+                                data-oid="qxdm000"
                             >
-                                <FlowStep step={standardSteps[5]} data-oid="g4wcv4_" />
-                                <Arrow direction="left" data-oid="gb0la30" />
-                                <FlowStep step={standardSteps[6]} data-oid="lcj-wir" />
+                                <FlowStep step={standardSteps[5]} data-oid="4o-3hbg" />
+                                <Arrow direction="left" data-oid="g.kshwx" />
+                                <FlowStep step={standardSteps[6]} data-oid="jgxw._u" />
                             </div>
                         </div>
 
                         {/* 特性标签 */}
                         <div
                             className="mt-8 flex flex-wrap gap-2 justify-center"
-                            data-oid="cnfdbnp"
+                            data-oid="7c5nnvt"
                         >
                             <span
                                 className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm font-medium"
-                                data-oid="hks8d5:"
+                                data-oid=".a:zq_l"
                             >
                                 药监局认证
                             </span>
                             <span
                                 className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-medium"
-                                data-oid="vb1.cix"
+                                data-oid="o0j53kr"
                             >
                                 GS1标准
                             </span>
                             <span
                                 className="px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm font-medium"
-                                data-oid="wf6bs60"
+                                data-oid="n2n84u5"
                             >
                                 自动合规检测
                             </span>
@@ -385,17 +385,17 @@ const UDIFlowChart = () => {
                 </div>
 
                 {/* 定制拓展应用 */}
-                <div className="relative" data-oid="v-0vbyc">
+                <div className="relative" data-oid="p37glzs">
                     <div
                         className="bg-gradient-to-br from-orange-50 to-red-50 p-8 border-2 border-orange-200 shadow-lg rounded-[20px] relative h-[744px]"
-                        data-oid="c_-5kqe"
+                        data-oid="7sc0d-j"
                     >
-                        <div className="flex items-center justify-center mb-8" data-oid="di:goze">
+                        <div className="flex items-center justify-center mb-8" data-oid="px2vr9o">
                             <div
                                 className="bg-gradient-to-r from-orange-500 to-red-500 text-white px-6 py-3 rounded-full font-bold text-lg shadow-lg"
-                                data-oid="nhams9p"
+                                data-oid="lj5i.ba"
                             >
-                                <span className="mr-2" data-oid="oabt:99">
+                                <span className="mr-2" data-oid="8qj05fu">
                                     🚀
                                 </span>
                                 定制拓展应用
@@ -405,41 +405,41 @@ const UDIFlowChart = () => {
                         {/* 应用模块网格 */}
                         <div
                             className="grid grid-cols-2 gap-x-12 gap-y-24 max-w-md mx-auto"
-                            data-oid="xbky-uy"
+                            data-oid=":l7ni3d"
                         >
-                            <FlowStep step={customSteps[0]} isCustom={true} data-oid=":ymwgku" />
+                            <FlowStep step={customSteps[0]} isCustom={true} data-oid="20kbt-8" />
 
-                            <FlowStep step={customSteps[1]} isCustom={true} data-oid="cpq:6t9" />
+                            <FlowStep step={customSteps[1]} isCustom={true} data-oid="cs7mtgt" />
 
-                            <FlowStep step={customSteps[2]} isCustom={true} data-oid="bbz.fy3" />
+                            <FlowStep step={customSteps[2]} isCustom={true} data-oid=":5pgsvw" />
 
-                            <FlowStep step={customSteps[3]} isCustom={true} data-oid="1e_92_m" />
+                            <FlowStep step={customSteps[3]} isCustom={true} data-oid="qm0itc3" />
 
-                            <FlowStep step={customSteps[4]} isCustom={true} data-oid="ywxswdg" />
+                            <FlowStep step={customSteps[4]} isCustom={true} data-oid="k:.y786" />
 
-                            <FlowStep step={customSteps[5]} isCustom={true} data-oid="jm3gl.h" />
+                            <FlowStep step={customSteps[5]} isCustom={true} data-oid="gz8_7zt" />
                         </div>
 
                         {/* 特性标签 */}
                         <div
                             className="absolute bottom-8 left-8 right-8 flex flex-wrap gap-2 justify-center"
-                            data-oid="czhbt-m"
+                            data-oid=".tn5m2o"
                         >
                             <span
                                 className="px-3 py-1 bg-orange-100 text-orange-800 rounded-full text-sm font-medium"
-                                data-oid="hiq8exq"
+                                data-oid="7gv8sha"
                             >
                                 个性化定制
                             </span>
                             <span
                                 className="px-3 py-1 bg-red-100 text-red-800 rounded-full text-sm font-medium"
-                                data-oid="79tt47r"
+                                data-oid="4b8j6-z"
                             >
                                 系统集成
                             </span>
                             <span
                                 className="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-medium"
-                                data-oid="d7z2s77"
+                                data-oid="h-jfr:j"
                             >
                                 全链路追溯
                             </span>
@@ -449,59 +449,59 @@ const UDIFlowChart = () => {
             </div>
 
             {/* 中央数据库 */}
-            <div className="flex justify-center mt-16 relative" data-oid="-w_v47a">
-                <div className="relative group" data-oid="q8qbfjz">
+            <div className="flex justify-center mt-16 relative" data-oid="e9g3-sd">
+                <div className="relative group" data-oid="y9w7dx2">
                     {/* 连接线 */}
                     <div
                         className="absolute -top-8 left-1/2 transform -translate-x-1/2 w-px h-8 bg-gradient-to-b from-transparent to-blue-400"
-                        data-oid="soesop-"
+                        data-oid=".ugs-92"
                     ></div>
                     <div
                         className="absolute -left-32 top-1/2 transform -translate-y-1/2 w-32 h-px bg-gradient-to-r from-blue-400 to-transparent"
-                        data-oid="z91ofg3"
+                        data-oid="43q:6u3"
                     ></div>
                     <div
                         className="absolute -right-32 top-1/2 transform -translate-y-1/2 w-32 h-px bg-gradient-to-l from-blue-400 to-transparent"
-                        data-oid="mbzx:c7"
+                        data-oid="l_tzw:."
                     ></div>
 
                     {/* 数据库核心 */}
                     <div
                         className="w-40 h-40 bg-gradient-to-br from-blue-500 via-teal-500 to-cyan-500 rounded-3xl flex items-center justify-center text-white shadow-2xl transform hover:scale-105 transition-all duration-300 relative overflow-hidden"
-                        data-oid="4.a1h8_"
+                        data-oid="y_rw19w"
                     >
                         <div
                             className="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity duration-300"
-                            data-oid="h7za8t:"
+                            data-oid="1gxqe-7"
                         ></div>
-                        <div className="text-center relative z-10" data-oid="-9az_ng">
-                            <div className="text-4xl mb-3 animate-bounce" data-oid="c.bcg8k">
+                        <div className="text-center relative z-10" data-oid="rrw7-4j">
+                            <div className="text-4xl mb-3 animate-bounce" data-oid="tuxid7v">
                                 ☁️
                             </div>
-                            <div className="text-lg font-bold" data-oid="jagz4vj">
+                            <div className="text-lg font-bold" data-oid=".dx0sov">
                                 企业UDI
                             </div>
-                            <div className="text-lg font-bold" data-oid="t4fk3aq">
+                            <div className="text-lg font-bold" data-oid="v4i7_qa">
                                 数据库
                             </div>
-                            <div className="text-sm opacity-90 mt-1" data-oid="b9anb2q">
+                            <div className="text-sm opacity-90 mt-1" data-oid="tu8yjrm">
                                 统一数据中心
                             </div>
                         </div>
 
                         {/* 数据流动效果 */}
-                        <div className="absolute inset-0 opacity-30" data-oid="ef1t4.e">
+                        <div className="absolute inset-0 opacity-30" data-oid="q4egpnq">
                             <div
                                 className="absolute top-4 left-4 w-2 h-2 bg-white rounded-full animate-ping"
-                                data-oid="5n24iw7"
+                                data-oid="pg4vzcj"
                             ></div>
                             <div
                                 className="absolute top-8 right-6 w-1 h-1 bg-white rounded-full animate-ping animation-delay-200"
-                                data-oid="7_1jwha"
+                                data-oid="9l3t1hn"
                             ></div>
                             <div
                                 className="absolute bottom-6 left-8 w-1.5 h-1.5 bg-white rounded-full animate-ping animation-delay-400"
-                                data-oid="9aa_zy5"
+                                data-oid=".xqj5cu"
                             ></div>
                         </div>
                     </div>
@@ -509,15 +509,15 @@ const UDIFlowChart = () => {
                     {/* 数据库功能说明 */}
                     <div
                         className="absolute -bottom-16 left-1/2 transform -translate-x-1/2 text-center"
-                        data-oid="fn9tsbi"
+                        data-oid="xfxamto"
                     >
                         <div
                             className="bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200 w-[430px]"
-                            data-oid="dwo5agj"
+                            data-oid="nmt1n3k"
                         >
                             <p
                                 className="text-sm text-gray-600 font-medium w-[414px]"
-                                data-oid="k1un60z"
+                                data-oid="ol681qj"
                             >
                                 统一数据存储 • 实时同步 • 安全可靠
                             </p>
@@ -529,53 +529,53 @@ const UDIFlowChart = () => {
             {/* 底部统计信息 */}
             <div
                 className="mt-20 bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl p-8"
-                data-oid="jo_-xjs"
+                data-oid="rmbjov:"
             >
                 <div
                     className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center"
-                    data-oid="vb_bfwr"
+                    data-oid=".:qvvn9"
                 >
-                    <div className="group" data-oid="94hgl0j">
+                    <div className="group" data-oid="c6qlw6r">
                         <div
                             className="text-3xl font-bold text-blue-600 mb-2 group-hover:scale-110 transition-transform"
-                            data-oid="1wtyrqt"
+                            data-oid="w7fxjpw"
                         >
                             99.9%
                         </div>
-                        <div className="text-gray-600 font-medium" data-oid="3u-oa1_">
+                        <div className="text-gray-600 font-medium" data-oid="cmc80zo">
                             系统可用性
                         </div>
                     </div>
-                    <div className="group" data-oid="5_ept.c">
+                    <div className="group" data-oid="48z42ht">
                         <div
                             className="text-3xl font-bold text-green-600 mb-2 group-hover:scale-110 transition-transform"
-                            data-oid="_2r_v1z"
+                            data-oid="-svyk6v"
                         >
                             50+
                         </div>
-                        <div className="text-gray-600 font-medium" data-oid="ch9dnle">
+                        <div className="text-gray-600 font-medium" data-oid="99j.wh8">
                             成功案例
                         </div>
                     </div>
-                    <div className="group" data-oid="tqc5:1m">
+                    <div className="group" data-oid="o-3.umd">
                         <div
                             className="text-3xl font-bold text-purple-600 mb-2 group-hover:scale-110 transition-transform"
-                            data-oid="4_n:92s"
+                            data-oid="3a1rfo6"
                         >
                             12/6
                         </div>
-                        <div className="text-gray-600 font-medium" data-oid="4gr3a3d">
+                        <div className="text-gray-600 font-medium" data-oid="lh.jmqe">
                             技术支持
                         </div>
                     </div>
-                    <div className="group" data-oid="hcfjgdw">
+                    <div className="group" data-oid="h732zyk">
                         <div
                             className="text-3xl font-bold text-orange-600 mb-2 group-hover:scale-110 transition-transform"
-                            data-oid="mvc3w.h"
+                            data-oid="fpj6v86"
                         >
                             100%
                         </div>
-                        <div className="text-gray-600 font-medium" data-oid="n535v53">
+                        <div className="text-gray-600 font-medium" data-oid="45zk6tn">
                             合规保障
                         </div>
                     </div>
