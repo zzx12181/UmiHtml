@@ -49,27 +49,27 @@ export default function GS1GuidePage() {
     }, [sections]);
 
     return (
-        <div className="min-h-screen bg-gray-50" data-oid="7u2ksuh">
+        <div className="min-h-screen bg-gray-50" data-oid="3mealmo">
             {/* Header */}
             <header
                 className="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50"
-                data-oid="j2bq:i4"
+                data-oid="-15zop-"
             >
-                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="m4rdfv1">
-                    <nav className="flex justify-between items-center" data-oid="zyszspz">
-                        <Link href="/" className="flex items-center space-x-3" data-oid="iiwpsi0">
+                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="0bi3t6v">
+                    <nav className="flex justify-between items-center" data-oid="g_2m8_y">
+                        <Link href="/" className="flex items-center space-x-3" data-oid="pvst66d">
                             <Image
                                 src="/logo.png"
                                 alt="南通灵西智码科技有限公司"
                                 width={40}
                                 height={40}
                                 className="w-10 h-10"
-                                data-oid="y4drv.8"
+                                data-oid="c9j7tk-"
                             />
 
                             <span
                                 className="text-xl font-semibold text-gray-800"
-                                data-oid=":z::een"
+                                data-oid="n59sz7t"
                             >
                                 南通灵西智码科技有限公司
                             </span>
@@ -77,7 +77,7 @@ export default function GS1GuidePage() {
                         <Link
                             href="/download"
                             className="px-4 py-2 text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors"
-                            data-oid="hvq_4ji"
+                            data-oid="bsbbe8c"
                         >
                             返回下载页
                         </Link>
@@ -85,20 +85,20 @@ export default function GS1GuidePage() {
                 </div>
             </header>
 
-            <div className="max-w-7xl mx-auto px-6 py-8" data-oid="av_qzhy">
-                <div className="flex gap-8" data-oid="62.r7k_">
+            <div className="max-w-7xl mx-auto px-6 py-8" data-oid="via6942">
+                <div className="flex gap-8" data-oid="h32wpsg">
                     {/* Sidebar Navigation */}
-                    <div className="w-64 flex-shrink-0" data-oid="j6u2kea">
+                    <div className="w-64 flex-shrink-0" data-oid="mvzwjkl">
                         <div
                             className="bg-white rounded-lg shadow-sm border border-gray-200 sticky top-24"
-                            data-oid="i7fc0n."
+                            data-oid="apu2phm"
                         >
-                            <div className="p-4 border-b border-gray-200" data-oid="nl:s_j9">
-                                <h3 className="font-semibold text-gray-900" data-oid="yqhe_:f">
+                            <div className="p-4 border-b border-gray-200" data-oid="t0twciq">
+                                <h3 className="font-semibold text-gray-900" data-oid="d25crsi">
                                     目录导航
                                 </h3>
                             </div>
-                            <nav className="p-2" data-oid="aicri.y">
+                            <nav className="p-2" data-oid="v26v2qc">
                                 {sections.map((section) => (
                                     <button
                                         key={section.id}
@@ -108,7 +108,7 @@ export default function GS1GuidePage() {
                                                 ? 'bg-blue-100 text-blue-700 font-medium'
                                                 : 'text-gray-600 hover:bg-gray-100'
                                         }`}
-                                        data-oid=".7a_q.w"
+                                        data-oid="rbvzrq5"
                                     >
                                         {section.title}
                                     </button>
@@ -118,150 +118,150 @@ export default function GS1GuidePage() {
                     </div>
 
                     {/* Main Content */}
-                    <div className="flex-1" data-oid="h9yuri-">
+                    <div className="flex-1" data-oid="5k3bvf0">
                         <div
                             className="bg-white rounded-lg shadow-sm border border-gray-200"
-                            data-oid="71d01x_"
+                            data-oid="8.me.19"
                         >
-                            <div className="p-8" data-oid="_xw0xt7">
+                            <div className="p-8" data-oid="8qtebxg">
                                 {/* Document Header */}
                                 <div
                                     className="text-center mb-8 pb-8 border-b border-gray-200"
-                                    data-oid="twccjdv"
+                                    data-oid="5:rnl_k"
                                 >
                                     <h1
                                         className="text-4xl font-bold text-gray-900 mb-4"
-                                        data-oid="d_cbudv"
+                                        data-oid="mwvl2ym"
                                     >
                                         GS1赋码操作指南
                                     </h1>
-                                    <div className="text-gray-600 space-y-1" data-oid="ouc-51j">
-                                        <p className="text-lg font-medium" data-oid="p8rgffj">
+                                    <div className="text-gray-600 space-y-1" data-oid="mts291e">
+                                        <p className="text-lg font-medium" data-oid="n6dba7s">
                                             南通灵西智码科技有限公司
                                         </p>
-                                        <p data-oid="wmtiiuh">版本：v2.0</p>
-                                        <p data-oid="ops-elw">更新日期：2025年1月</p>
+                                        <p data-oid="i_uy0ed">版本：v2.0</p>
+                                        <p data-oid="38v6sz4">更新日期：2025年1月</p>
                                     </div>
                                 </div>
 
                                 {/* 概述 */}
-                                <section id="概述" className="mb-12" data-oid="a_ic.71">
+                                <section id="概述" className="mb-12" data-oid="hf5hdpk">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="n3k5z42"
+                                        data-oid="l3af7gm"
                                     >
                                         概述
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="000j11x">
-                                        <div data-oid="_bylqmr">
+                                    <div className="space-y-6" data-oid="epzvj48">
+                                        <div data-oid="s43wplt">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-3"
-                                                data-oid="mumii5:"
+                                                data-oid="uwqnc3z"
                                             >
                                                 什么是GS1
                                             </h3>
                                             <p
                                                 className="text-gray-700 leading-relaxed"
-                                                data-oid="zaf4trs"
+                                                data-oid="k.j7pm_"
                                             >
                                                 GS1是一个全球性的标准化组织，为各行各业提供标准化的标识系统。GS1标准被全球150多个国家和地区采用，在中国，93%的医疗器械企业采用GS1标准进行产品编码。
                                             </p>
                                         </div>
 
-                                        <div data-oid="gqid-w-">
+                                        <div data-oid="ee9-j5a">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-3"
-                                                data-oid="2w1_d03"
+                                                data-oid="r4kll_y"
                                             >
                                                 UDI系统中的GS1标准
                                             </h3>
                                             <p
                                                 className="text-gray-700 leading-relaxed"
-                                                data-oid="j:mamry"
+                                                data-oid="j9lxhs7"
                                             >
                                                 医疗器械唯一标识(UDI)系统中，GS1标准作为主要的编码发码机构之一，为医疗器械提供全球唯一的产品标识码(DI)和生产标识码(PI)。
                                             </p>
                                         </div>
 
-                                        <div data-oid="1-iyv22">
+                                        <div data-oid="8-kjhb8">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-3"
-                                                data-oid="mnm.41h"
+                                                data-oid="9bao42:"
                                             >
                                                 本指南的目标
                                             </h3>
-                                            <p className="text-gray-700 mb-3" data-oid="34y1:w-">
+                                            <p className="text-gray-700 mb-3" data-oid="-sfscd1">
                                                 本指南旨在帮助医疗器械企业：
                                             </p>
                                             <ul
                                                 className="list-disc list-inside text-gray-700 space-y-1 ml-4"
-                                                data-oid="v9_bb7w"
+                                                data-oid="i0-w88w"
                                             >
-                                                <li data-oid="f_-u5l9">理解GS1编码规则和要求</li>
-                                                <li data-oid="z-ft6mb">掌握正确的赋码操作流程</li>
-                                                <li data-oid="2_xhhtw">解决常见的编码问题</li>
-                                                <li data-oid="g6f0gll">确保UDI合规性</li>
+                                                <li data-oid="6ge3y4x">理解GS1编码规则和要求</li>
+                                                <li data-oid="a5:k2_8">掌握正确的赋码操作流程</li>
+                                                <li data-oid="0xgzlo2">解决常见的编码问题</li>
+                                                <li data-oid="_.eof5n">确保UDI合规性</li>
                                             </ul>
                                         </div>
                                     </div>
                                 </section>
 
                                 {/* GS1编码体系介绍 */}
-                                <section id="gs1编码体系介绍" className="mb-12" data-oid="ifr7.sv">
+                                <section id="gs1编码体系介绍" className="mb-12" data-oid=":35m3sf">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="5fziml."
+                                        data-oid="gdh7cd9"
                                     >
                                         GS1编码体系介绍
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="391yvbr">
-                                        <div data-oid="x37e4yp">
+                                    <div className="space-y-8" data-oid="z_go07u">
+                                        <div data-oid="bw6oj5o">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="0lfy1o-"
+                                                data-oid="5r24faf"
                                             >
                                                 主要编码标准
                                             </h3>
 
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="et-4rwb"
+                                                data-oid="kv97h6v"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg"
-                                                    data-oid="hdrorjq"
+                                                    data-oid=":7w3ag2"
                                                 >
                                                     <h4
                                                         className="font-semibold text-blue-800 mb-2"
-                                                        data-oid="zvykcpo"
+                                                        data-oid="nf7cjyl"
                                                     >
                                                         1. GTIN (Global Trade Item Number)
                                                     </h4>
                                                     <ul
                                                         className="text-sm text-blue-700 space-y-1"
-                                                        data-oid="elw5or-"
+                                                        data-oid="e2ydwbg"
                                                     >
-                                                        <li data-oid="jknu1om">
-                                                            <strong data-oid="1oywvyo">
+                                                        <li data-oid="v2u9tiq">
+                                                            <strong data-oid="rl:ajzg">
                                                                 用途：
                                                             </strong>
                                                             用于医疗器械的DI编码
                                                         </li>
-                                                        <li data-oid="sy8ca9w">
-                                                            <strong data-oid="z30hrm5">
+                                                        <li data-oid="1_fa648">
+                                                            <strong data-oid="t-ymqrn">
                                                                 结构：
                                                             </strong>
                                                             14位数字
                                                         </li>
-                                                        <li data-oid="zi177m-">
-                                                            <strong data-oid="u5bb4iz">
+                                                        <li data-oid="db-:tp_">
+                                                            <strong data-oid="4-dxggx">
                                                                 格式：
                                                             </strong>
                                                             <code
                                                                 className="bg-white px-1 rounded"
-                                                                data-oid="gzfq11e"
+                                                                data-oid="2_pvtq0"
                                                             >
                                                                 (01)12345678901234
                                                             </code>
@@ -271,37 +271,37 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg"
-                                                    data-oid="z7_-tru"
+                                                    data-oid="zml2z.9"
                                                 >
                                                     <h4
                                                         className="font-semibold text-green-800 mb-2"
-                                                        data-oid="e-_bwd2"
+                                                        data-oid="9.9.rhh"
                                                     >
                                                         2. SSCC (Serial Shipping Container Code)
                                                     </h4>
                                                     <ul
                                                         className="text-sm text-green-700 space-y-1"
-                                                        data-oid="rta9-zk"
+                                                        data-oid="810xfg4"
                                                     >
-                                                        <li data-oid="2o5r:2t">
-                                                            <strong data-oid="j-w1xus">
+                                                        <li data-oid="6woo4p2">
+                                                            <strong data-oid="hwwod1f">
                                                                 用途：
                                                             </strong>
                                                             用于物流单元标识
                                                         </li>
-                                                        <li data-oid="6aum590">
-                                                            <strong data-oid="3x.xz57">
+                                                        <li data-oid="faarzez">
+                                                            <strong data-oid="s:edy28">
                                                                 结构：
                                                             </strong>
                                                             18位数字
                                                         </li>
-                                                        <li data-oid="dihxfii">
-                                                            <strong data-oid="mjq7d7c">
+                                                        <li data-oid="71jb5ui">
+                                                            <strong data-oid="3112-4t">
                                                                 格式：
                                                             </strong>
                                                             <code
                                                                 className="bg-white px-1 rounded"
-                                                                data-oid="u-dkbo5"
+                                                                data-oid="ce9-fm2"
                                                             >
                                                                 (00)123456789012345678
                                                             </code>
@@ -310,68 +310,68 @@ export default function GS1GuidePage() {
                                                 </div>
                                             </div>
 
-                                            <div className="mt-6" data-oid="cjfv1rc">
+                                            <div className="mt-6" data-oid="6l:zdc5">
                                                 <h4
                                                     className="font-semibold text-gray-800 mb-3"
-                                                    data-oid="te3r.o1"
+                                                    data-oid="sjzx1ob"
                                                 >
                                                     3. 应用标识符(AI)
                                                 </h4>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="7e:4g17"
+                                                    data-oid="_b8h4d6"
                                                 >
                                                     <p
                                                         className="text-gray-700 mb-3"
-                                                        data-oid="zxwtu37"
+                                                        data-oid="gheyw0x"
                                                     >
-                                                        <strong data-oid="s5sn2vb">定义：</strong>
+                                                        <strong data-oid="bjbuifm">定义：</strong>
                                                         用于标识数据元素的2-4位数字
                                                     </p>
                                                     <div
                                                         className="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm"
-                                                        data-oid="3_57p11"
+                                                        data-oid=".ukztvz"
                                                     >
-                                                        <div data-oid=":eavo::">
+                                                        <div data-oid="42ytk63">
                                                             <code
                                                                 className="bg-white px-2 py-1 rounded"
-                                                                data-oid="4b7be2x"
+                                                                data-oid="mjkysz1"
                                                             >
                                                                 (01)
                                                             </code>{' '}
                                                             GTIN
                                                         </div>
-                                                        <div data-oid="nzfj14-">
+                                                        <div data-oid="9giv2ac">
                                                             <code
                                                                 className="bg-white px-2 py-1 rounded"
-                                                                data-oid="_v8q1nn"
+                                                                data-oid="y:v4-nh"
                                                             >
                                                                 (11)
                                                             </code>{' '}
                                                             生产日期
                                                         </div>
-                                                        <div data-oid="kf6ve-f">
+                                                        <div data-oid="vk_cd7d">
                                                             <code
                                                                 className="bg-white px-2 py-1 rounded"
-                                                                data-oid="8oc:4kg"
+                                                                data-oid="e38og9o"
                                                             >
                                                                 (17)
                                                             </code>{' '}
                                                             失效日期
                                                         </div>
-                                                        <div data-oid="5obz6pi">
+                                                        <div data-oid="tj43p:a">
                                                             <code
                                                                 className="bg-white px-2 py-1 rounded"
-                                                                data-oid="cjh0dw7"
+                                                                data-oid="r6qvsa:"
                                                             >
                                                                 (10)
                                                             </code>{' '}
                                                             批号
                                                         </div>
-                                                        <div data-oid="w6sg_d1">
+                                                        <div data-oid="8iao-sc">
                                                             <code
                                                                 className="bg-white px-2 py-1 rounded"
-                                                                data-oid="25qpc2."
+                                                                data-oid="_1t7wnj"
                                                             >
                                                                 (21)
                                                             </code>{' '}
@@ -382,29 +382,29 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="r6l9-wj">
+                                        <div data-oid="1oiuy.z">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="iwljng:"
+                                                data-oid="qsygxzh"
                                             >
                                                 编码结构详解
                                             </h3>
                                             <div
                                                 className="bg-gray-50 p-6 rounded-lg"
-                                                data-oid="xxr9e8n"
+                                                data-oid="yi:hpei"
                                             >
                                                 <h4
                                                     className="font-semibold mb-4 text-lg"
-                                                    data-oid="bx_orm5"
+                                                    data-oid="5bsaiyr"
                                                 >
                                                     GTIN-14编码结构详解
                                                 </h4>
 
                                                 {/* 结构概述 */}
-                                                <div className="mb-6" data-oid="f0:rgg3">
+                                                <div className="mb-6" data-oid="oy-xdhi">
                                                     <p
                                                         className="text-gray-700 mb-4"
-                                                        data-oid="g65b5.y"
+                                                        data-oid="rst60qx"
                                                     >
                                                         GTIN-14是全球贸易项目代码的14位数字格式，由四个部分组成，每个部分都有特定的含义和作用：
                                                     </p>
@@ -413,11 +413,11 @@ export default function GS1GuidePage() {
                                                 {/* 可视化结构图 */}
                                                 <div
                                                     className="bg-white p-6 rounded border mb-6"
-                                                    data-oid="pnp8n:."
+                                                    data-oid="94xov9i"
                                                 >
                                                     <h5
                                                         className="font-semibold mb-4 text-center"
-                                                        data-oid="t4holx3"
+                                                        data-oid="nfgnohq"
                                                     >
                                                         GTIN-14结构示意图
                                                     </h5>
@@ -425,11 +425,11 @@ export default function GS1GuidePage() {
                                                     {/* 示例数字 */}
                                                     <div
                                                         className="mb-4 flex justify-center"
-                                                        data-oid="5c08rxd"
+                                                        data-oid="sflhslb"
                                                     >
                                                         <div
                                                             className="inline-flex gap-1"
-                                                            data-oid="g:hqk3l"
+                                                            data-oid=":ib_3-r"
                                                         >
                                                             {[
                                                                 '0',
@@ -459,7 +459,7 @@ export default function GS1GuidePage() {
                                                                                 ? 'bg-yellow-100 border-yellow-300'
                                                                                 : 'bg-purple-100 border-purple-300'
                                                                     }`}
-                                                                    data-oid="6lz1:6p"
+                                                                    data-oid="cnu59sa"
                                                                 >
                                                                     {digit}
                                                                 </div>
@@ -470,96 +470,96 @@ export default function GS1GuidePage() {
                                                     {/* 结构标识 */}
                                                     <div
                                                         className="grid grid-cols-4 gap-4 text-center"
-                                                        data-oid="ne3.k-."
+                                                        data-oid="d9t9nk0"
                                                     >
                                                         <div
                                                             className="bg-red-50 p-3 rounded-lg border border-red-200"
-                                                            data-oid="w_y2yb-"
+                                                            data-oid="h6kufiq"
                                                         >
                                                             <div
                                                                 className="font-semibold text-red-800 mb-1"
-                                                                data-oid="w3ujj9:"
+                                                                data-oid="_2f_mqu"
                                                             >
                                                                 指示符
                                                             </div>
                                                             <div
                                                                 className="text-sm text-red-600"
-                                                                data-oid="14o.kt7"
+                                                                data-oid="e6bb9jo"
                                                             >
                                                                 1位
                                                             </div>
                                                             <div
                                                                 className="text-xs text-red-500 mt-1"
-                                                                data-oid=":34t5ua"
+                                                                data-oid="xucgu28"
                                                             >
                                                                 包装层级
                                                             </div>
                                                         </div>
                                                         <div
                                                             className="bg-green-50 p-3 rounded-lg border border-green-200"
-                                                            data-oid="d9nteq2"
+                                                            data-oid="z_8u91o"
                                                         >
                                                             <div
                                                                 className="font-semibold text-green-800 mb-1"
-                                                                data-oid="ijjifuc"
+                                                                data-oid="zay96dk"
                                                             >
                                                                 公司前缀
                                                             </div>
                                                             <div
                                                                 className="text-sm text-green-600"
-                                                                data-oid="2hpf60c"
+                                                                data-oid="d1v3vzu"
                                                             >
                                                                 7位
                                                             </div>
                                                             <div
                                                                 className="text-xs text-green-500 mt-1"
-                                                                data-oid="bbao--y"
+                                                                data-oid="g2e0:it"
                                                             >
                                                                 GS1分配
                                                             </div>
                                                         </div>
                                                         <div
                                                             className="bg-yellow-50 p-3 rounded-lg border border-yellow-200"
-                                                            data-oid="537eak8"
+                                                            data-oid="m3m_fzr"
                                                         >
                                                             <div
                                                                 className="font-semibold text-yellow-800 mb-1"
-                                                                data-oid="7ym2x3e"
+                                                                data-oid="uqdpq:."
                                                             >
                                                                 项目参考
                                                             </div>
                                                             <div
                                                                 className="text-sm text-yellow-600"
-                                                                data-oid=":t51r-e"
+                                                                data-oid="9onrnhb"
                                                             >
                                                                 5位
                                                             </div>
                                                             <div
                                                                 className="text-xs text-yellow-500 mt-1"
-                                                                data-oid="3l0j:66"
+                                                                data-oid="c:jhweu"
                                                             >
                                                                 企业分配
                                                             </div>
                                                         </div>
                                                         <div
                                                             className="bg-purple-50 p-3 rounded-lg border border-purple-200"
-                                                            data-oid="o.1_g-9"
+                                                            data-oid="st5.18_"
                                                         >
                                                             <div
                                                                 className="font-semibold text-purple-800 mb-1"
-                                                                data-oid=".nfyojy"
+                                                                data-oid="1fb88b2"
                                                             >
                                                                 校验码
                                                             </div>
                                                             <div
                                                                 className="text-sm text-purple-600"
-                                                                data-oid="w-8-bgc"
+                                                                data-oid="fjzkni4"
                                                             >
                                                                 1位
                                                             </div>
                                                             <div
                                                                 className="text-xs text-purple-500 mt-1"
-                                                                data-oid="3.apb14"
+                                                                data-oid="yu8p.i-"
                                                             >
                                                                 MOD 10
                                                             </div>
@@ -568,18 +568,18 @@ export default function GS1GuidePage() {
                                                 </div>
 
                                                 {/* 详细说明 */}
-                                                <div className="space-y-6" data-oid="gsfyp2v">
+                                                <div className="space-y-6" data-oid="4g:pn80">
                                                     <div
                                                         className="bg-red-50 p-4 rounded-lg border border-red-200"
-                                                        data-oid=":.pamc5"
+                                                        data-oid="x5-1rs3"
                                                     >
                                                         <h6
                                                             className="font-semibold text-red-800 mb-2 flex items-center"
-                                                            data-oid="y_agay4"
+                                                            data-oid="h67n41y"
                                                         >
                                                             <span
                                                                 className="bg-red-200 text-red-800 px-2 py-1 rounded mr-2 text-sm"
-                                                                data-oid="puu1-g4"
+                                                                data-oid="y9zfpfw"
                                                             >
                                                                 1
                                                             </span>
@@ -587,39 +587,39 @@ export default function GS1GuidePage() {
                                                         </h6>
                                                         <div
                                                             className="text-red-700 space-y-2"
-                                                            data-oid="5:38lbg"
+                                                            data-oid="u5:thur"
                                                         >
-                                                            <p data-oid="_qv2adc">
-                                                                <strong data-oid=".dnez.8">
+                                                            <p data-oid="6tbftjr">
+                                                                <strong data-oid="clhzj7z">
                                                                     作用：
                                                                 </strong>
                                                                 标识不同的包装层级
                                                             </p>
-                                                            <p data-oid="5v.:lqd">
-                                                                <strong data-oid="8gz:z5.">
+                                                            <p data-oid="_.2pjhe">
+                                                                <strong data-oid=":kysr_0">
                                                                     取值范围：
                                                                 </strong>
                                                                 0-9
                                                             </p>
-                                                            <div data-oid="awcgn_c">
-                                                                <strong data-oid=".tjcdcn">
+                                                            <div data-oid="oy4v-l8">
+                                                                <strong data-oid="qw-eo3c">
                                                                     常用值：
                                                                 </strong>
                                                                 <ul
                                                                     className="ml-4 mt-1 space-y-1"
-                                                                    data-oid="vyb7.zl"
+                                                                    data-oid="h0z9b65"
                                                                 >
-                                                                    <li data-oid="md0xggh">
+                                                                    <li data-oid="39j4o_7">
                                                                         •
                                                                         0：基础包装（最小销售单元）
                                                                     </li>
-                                                                    <li data-oid="n39vfll">
+                                                                    <li data-oid="3nh2d1w">
                                                                         • 1：中包装（如10支装）
                                                                     </li>
-                                                                    <li data-oid="mdwubif">
+                                                                    <li data-oid="e-zimhg">
                                                                         • 2：外包装（如100支装）
                                                                     </li>
-                                                                    <li data-oid="_5ku6wv">
+                                                                    <li data-oid="gbzz2cj">
                                                                         • 3-9：更大包装层级
                                                                     </li>
                                                                 </ul>
@@ -629,15 +629,15 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                        data-oid="r37bi2_"
+                                                        data-oid="hu5on:0"
                                                     >
                                                         <h6
                                                             className="font-semibold text-green-800 mb-2 flex items-center"
-                                                            data-oid="n9.0ng2"
+                                                            data-oid="4ds5f1c"
                                                         >
                                                             <span
                                                                 className="bg-green-200 text-green-800 px-2 py-1 rounded mr-2 text-sm"
-                                                                data-oid="8f4qvsj"
+                                                                data-oid="3g:z4qo"
                                                             >
                                                                 2-8
                                                             </span>
@@ -645,53 +645,53 @@ export default function GS1GuidePage() {
                                                         </h6>
                                                         <div
                                                             className="text-green-700 space-y-2"
-                                                            data-oid="qv2ftrr"
+                                                            data-oid="km3zdki"
                                                         >
-                                                            <p data-oid="1kqn8ov">
-                                                                <strong data-oid="z-4xbwy">
+                                                            <p data-oid="k9mzbir">
+                                                                <strong data-oid="_bz-njt">
                                                                     作用：
                                                                 </strong>
                                                                 唯一标识企业身份
                                                             </p>
-                                                            <p data-oid="04xdkac">
-                                                                <strong data-oid="1pulrdy">
+                                                            <p data-oid="9ekh--7">
+                                                                <strong data-oid="kwwwudr">
                                                                     长度：
                                                                 </strong>
                                                                 7-10位（本例为7位：6901234）
                                                             </p>
-                                                            <p data-oid="l_yd4le">
-                                                                <strong data-oid="-swv7qf">
+                                                            <p data-oid="kgvz989">
+                                                                <strong data-oid="do-8ggr">
                                                                     分配机构：
                                                                 </strong>
                                                                 中国物品编码中心（GS1 China）
                                                             </p>
-                                                            <p data-oid="v6mrvy.">
-                                                                <strong data-oid="uosa14.">
+                                                            <p data-oid="k5lbh8r">
+                                                                <strong data-oid="ks4nnip">
                                                                     特点：
                                                                 </strong>
                                                                 全球唯一，一个企业对应一个公司前缀
                                                             </p>
                                                             <div
                                                                 className="bg-white p-2 rounded border"
-                                                                data-oid="9s3--5_"
+                                                                data-oid="7p4fxh3"
                                                             >
-                                                                <strong data-oid="nk44aof">
+                                                                <strong data-oid="vit1m8d">
                                                                     申请流程：
                                                                 </strong>
                                                                 <ol
                                                                     className="ml-4 mt-1 space-y-1"
-                                                                    data-oid="otv2zxw"
+                                                                    data-oid="15xx.af"
                                                                 >
-                                                                    <li data-oid="g-cgm8h">
+                                                                    <li data-oid="9iccd1e">
                                                                         1. 向GS1中国提交申请
                                                                     </li>
-                                                                    <li data-oid="ijvxwb1">
+                                                                    <li data-oid="p51t0w3">
                                                                         2. 提供企业资质材料
                                                                     </li>
-                                                                    <li data-oid="fub4o9g">
+                                                                    <li data-oid="2gg32jc">
                                                                         3. 缴纳年费
                                                                     </li>
-                                                                    <li data-oid="va019rs">
+                                                                    <li data-oid="7ad_s71">
                                                                         4. 获得公司前缀
                                                                     </li>
                                                                 </ol>
@@ -701,15 +701,15 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-yellow-50 p-4 rounded-lg border border-yellow-200"
-                                                        data-oid="fmu26kv"
+                                                        data-oid="54ke-fl"
                                                     >
                                                         <h6
                                                             className="font-semibold text-yellow-800 mb-2 flex items-center"
-                                                            data-oid="c2cocv:"
+                                                            data-oid="8-dgb-a"
                                                         >
                                                             <span
                                                                 className="bg-yellow-200 text-yellow-800 px-2 py-1 rounded mr-2 text-sm"
-                                                                data-oid="onw:5d2"
+                                                                data-oid="6p0w0ij"
                                                             >
                                                                 9-13
                                                             </span>
@@ -717,47 +717,47 @@ export default function GS1GuidePage() {
                                                         </h6>
                                                         <div
                                                             className="text-yellow-700 space-y-2"
-                                                            data-oid="f2-:g8v"
+                                                            data-oid="m19-:d-"
                                                         >
-                                                            <p data-oid="7z-b_m8">
-                                                                <strong data-oid="0k8lu4f">
+                                                            <p data-oid="j22u95r">
+                                                                <strong data-oid="dg03r6m">
                                                                     作用：
                                                                 </strong>
                                                                 标识企业内部的具体产品
                                                             </p>
-                                                            <p data-oid="llho1dc">
-                                                                <strong data-oid="uiu5vt8">
+                                                            <p data-oid="2poz1mr">
+                                                                <strong data-oid="m4a4._3">
                                                                     长度：
                                                                 </strong>
                                                                 3-6位（本例为5位：56789）
                                                             </p>
-                                                            <p data-oid="fg:vnu3">
-                                                                <strong data-oid="bo:lv9u">
+                                                            <p data-oid="nvzbole">
+                                                                <strong data-oid="nhst1qx">
                                                                     分配权：
                                                                 </strong>
                                                                 企业自主分配和管理
                                                             </p>
                                                             <div
                                                                 className="bg-white p-2 rounded border"
-                                                                data-oid="14h.p4a"
+                                                                data-oid="on7srql"
                                                             >
-                                                                <strong data-oid="zpnnjp2">
+                                                                <strong data-oid="npwopcj">
                                                                     分配建议：
                                                                 </strong>
                                                                 <ul
                                                                     className="ml-4 mt-1 space-y-1"
-                                                                    data-oid="vpfrjqn"
+                                                                    data-oid="4vzzbw5"
                                                                 >
-                                                                    <li data-oid="h.tdsl4">
+                                                                    <li data-oid="46kodwo">
                                                                         • 按产品类别分段管理
                                                                     </li>
-                                                                    <li data-oid="46mii09">
+                                                                    <li data-oid=":xai5g0">
                                                                         • 预留扩展空间
                                                                     </li>
-                                                                    <li data-oid="7521t6f">
+                                                                    <li data-oid="tev60sm">
                                                                         • 建立内部编码规则
                                                                     </li>
-                                                                    <li data-oid="kj2a37q">
+                                                                    <li data-oid=":7_1i.a">
                                                                         • 避免重复使用
                                                                     </li>
                                                                 </ul>
@@ -767,15 +767,15 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                        data-oid="az4bgx3"
+                                                        data-oid="921g-zb"
                                                     >
                                                         <h6
                                                             className="font-semibold text-purple-800 mb-2 flex items-center"
-                                                            data-oid="dopre9l"
+                                                            data-oid="nyf8ei0"
                                                         >
                                                             <span
                                                                 className="bg-purple-200 text-purple-800 px-2 py-1 rounded mr-2 text-sm"
-                                                                data-oid="r_vb3mo"
+                                                                data-oid="eihyz0q"
                                                             >
                                                                 14
                                                             </span>
@@ -783,26 +783,26 @@ export default function GS1GuidePage() {
                                                         </h6>
                                                         <div
                                                             className="text-purple-700 space-y-2"
-                                                            data-oid="d1pn1z7"
+                                                            data-oid="38-l9aq"
                                                         >
-                                                            <p data-oid="fq1_5o2">
-                                                                <strong data-oid="7tbbbgk">
+                                                            <p data-oid="sg9euqj">
+                                                                <strong data-oid="6yl2gk:">
                                                                     作用：
                                                                 </strong>
                                                                 验证GTIN的正确性，防止输入错误
                                                             </p>
-                                                            <p data-oid="w3g10w7">
-                                                                <strong data-oid="ma.y.:r">
+                                                            <p data-oid="lsmcazk">
+                                                                <strong data-oid="p6u07ju">
                                                                     算法：
                                                                 </strong>
                                                                 MOD 10算法
                                                             </p>
                                                             <div
                                                                 className="bg-white p-3 rounded border"
-                                                                data-oid="l-.oiw6"
+                                                                data-oid="wrdtyvm"
                                                             >
-                                                                <p data-oid="._f.u.e">
-                                                                    <strong data-oid="lpemvfu">
+                                                                <p data-oid="-k-dx39">
+                                                                    <strong data-oid="6kq3saw">
                                                                         说明：
                                                                     </strong>
                                                                     校验码通过MOD
@@ -816,60 +816,60 @@ export default function GS1GuidePage() {
                                                 {/* 实际应用示例 */}
                                                 <div
                                                     className="mt-6 bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="vnjxtgv"
+                                                    data-oid="4hcpedx"
                                                 >
                                                     <h6
                                                         className="font-semibold text-blue-800 mb-3"
-                                                        data-oid="_1.7ixw"
+                                                        data-oid="i8psk80"
                                                     >
                                                         实际应用示例
                                                     </h6>
-                                                    <div className="space-y-3" data-oid="l-zfcrd">
+                                                    <div className="space-y-3" data-oid=".xo-8dg">
                                                         <div
                                                             className="bg-white p-3 rounded border"
-                                                            data-oid="dztzobj"
+                                                            data-oid="ct.g3u."
                                                         >
                                                             <div
                                                                 className="font-mono text-lg mb-2"
-                                                                data-oid="qc2t26r"
+                                                                data-oid="tc6hn8l"
                                                             >
                                                                 06901234567890
                                                             </div>
                                                             <div
                                                                 className="grid grid-cols-4 gap-2 text-sm"
-                                                                data-oid="u0cqe-r"
+                                                                data-oid="tsialyv"
                                                             >
-                                                                <div data-oid="qgc_guj">
+                                                                <div data-oid="e._3rym">
                                                                     <span
                                                                         className="font-semibold"
-                                                                        data-oid="rpkmmss"
+                                                                        data-oid=":9xa:np"
                                                                     >
                                                                         0
                                                                     </span>{' '}
                                                                     - 基础包装
                                                                 </div>
-                                                                <div data-oid="hq3ojrb">
+                                                                <div data-oid="r:kmjjb">
                                                                     <span
                                                                         className="font-semibold"
-                                                                        data-oid="i46dae1"
+                                                                        data-oid="3-hjbyf"
                                                                     >
                                                                         6901234
                                                                     </span>{' '}
                                                                     - 某医疗器械公司
                                                                 </div>
-                                                                <div data-oid="cr6g24o">
+                                                                <div data-oid="p.022f:">
                                                                     <span
                                                                         className="font-semibold"
-                                                                        data-oid="uhh.ljs"
+                                                                        data-oid="5yzeu.t"
                                                                     >
                                                                         56789
                                                                     </span>{' '}
                                                                     - 输液器产品
                                                                 </div>
-                                                                <div data-oid="b0t_2cc">
+                                                                <div data-oid="cy93n08">
                                                                     <span
                                                                         className="font-semibold"
-                                                                        data-oid="vj67obn"
+                                                                        data-oid="8a54j0s"
                                                                     >
                                                                         0
                                                                     </span>{' '}
@@ -879,9 +879,9 @@ export default function GS1GuidePage() {
                                                         </div>
                                                         <div
                                                             className="text-sm text-blue-700"
-                                                            data-oid="nphc19s"
+                                                            data-oid="xaj:328"
                                                         >
-                                                            <strong data-oid="a9p470-">
+                                                            <strong data-oid="tbfn4:a">
                                                                 解读：
                                                             </strong>
                                                             这是某医疗器械公司生产的输液器产品的基础包装GTIN码
@@ -897,92 +897,92 @@ export default function GS1GuidePage() {
                                 <section
                                     id="医疗器械udi-di编码规则"
                                     className="mb-12"
-                                    data-oid="dlrp3.q"
+                                    data-oid="tr9jkm9"
                                 >
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="5s7i1ox"
+                                        data-oid="u-q842n"
                                     >
                                         医疗器械UDI-DI编码规则
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="bow_tp3">
-                                        <div data-oid="o.594sv">
+                                    <div className="space-y-8" data-oid=":w48gt9">
+                                        <div data-oid="tb::.tb">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="dkp3p-v"
+                                                data-oid="xbss3no"
                                             >
                                                 基本要求
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-4"
-                                                data-oid="uy1ig03"
+                                                data-oid="7hmlxd1"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg text-center"
-                                                    data-oid="x-a.j0c"
+                                                    data-oid="f39zr9-"
                                                 >
                                                     <div
                                                         className="text-2xl mb-2"
-                                                        data-oid="lyawv63"
+                                                        data-oid="gpn59c_"
                                                     >
                                                         🔑
                                                     </div>
                                                     <h4
                                                         className="font-semibold text-blue-800"
-                                                        data-oid="z_.l47g"
+                                                        data-oid="mds-w:a"
                                                     >
                                                         唯一性
                                                     </h4>
                                                     <p
                                                         className="text-sm text-blue-700"
-                                                        data-oid="3-tgfx7"
+                                                        data-oid="vun1qj5"
                                                     >
                                                         每个医疗器械规格型号对应唯一的DI
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg text-center"
-                                                    data-oid="242l9qh"
+                                                    data-oid="x5hjnnq"
                                                 >
                                                     <div
                                                         className="text-2xl mb-2"
-                                                        data-oid="xv2-m-c"
+                                                        data-oid="nnw-xlv"
                                                     >
                                                         🔒
                                                     </div>
                                                     <h4
                                                         className="font-semibold text-green-800"
-                                                        data-oid="5i:vx5w"
+                                                        data-oid="e17j_ck"
                                                     >
                                                         稳定性
                                                     </h4>
                                                     <p
                                                         className="text-sm text-green-700"
-                                                        data-oid="m408o2p"
+                                                        data-oid="ch2f.q-"
                                                     >
                                                         DI在产品生命周期内保持不变
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg text-center"
-                                                    data-oid="vrku4j5"
+                                                    data-oid="_a-s0.b"
                                                 >
                                                     <div
                                                         className="text-2xl mb-2"
-                                                        data-oid="uhd7.bt"
+                                                        data-oid=":2zmjrb"
                                                     >
                                                         🌍
                                                     </div>
                                                     <h4
                                                         className="font-semibold text-purple-800"
-                                                        data-oid="3xzxi9h"
+                                                        data-oid="yuysp3_"
                                                     >
                                                         全球性
                                                     </h4>
                                                     <p
                                                         className="text-sm text-purple-700"
-                                                        data-oid="cq7wyi5"
+                                                        data-oid="_kreai3"
                                                     >
                                                         遵循国际标准，确保全球唯一
                                                     </p>
@@ -990,34 +990,34 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="4cba.d0">
+                                        <div data-oid="yc-0vga">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="cg73rg6"
+                                                data-oid="7lbyj_n"
                                             >
                                                 DI编码原则
                                             </h3>
 
-                                            <div className="space-y-6" data-oid="ii7z7_d">
+                                            <div className="space-y-6" data-oid="64.b6ye">
                                                 <div
                                                     className="bg-gray-50 p-6 rounded-lg"
-                                                    data-oid="w7r3y9g"
+                                                    data-oid=".ovbpia"
                                                 >
                                                     <h4
                                                         className="font-semibold text-gray-800 mb-3"
-                                                        data-oid="ymtqt4_"
+                                                        data-oid="m7sqb1p"
                                                     >
                                                         1. 一个规格型号一个DI
                                                     </h4>
                                                     <ul
                                                         className="text-gray-700 space-y-1"
-                                                        data-oid="-vpbzh9"
+                                                        data-oid="vtch63a"
                                                     >
-                                                        <li data-oid="gzwne1j">
+                                                        <li data-oid="l:2vs4h">
                                                             •
                                                             不同规格、型号、尺寸的产品必须使用不同的DI
                                                         </li>
-                                                        <li data-oid="fsvj6z5">
+                                                        <li data-oid="7b_tff_">
                                                             • 相同规格型号的产品使用相同的DI
                                                         </li>
                                                     </ul>
@@ -1025,27 +1025,27 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="grid md:grid-cols-2 gap-6"
-                                                    data-oid="da80cta"
+                                                    data-oid="b38k45j"
                                                 >
                                                     <div
                                                         className="bg-green-50 p-4 rounded-lg"
-                                                        data-oid="arxfzdg"
+                                                        data-oid="5lalny:"
                                                     >
                                                         <h4
                                                             className="font-semibold text-green-800 mb-3"
-                                                            data-oid="15z749f"
+                                                            data-oid="pxdf6_2"
                                                         >
                                                             ✅ 影响DI分配的因素
                                                         </h4>
                                                         <ul
                                                             className="text-sm text-green-700 space-y-1"
-                                                            data-oid="e14gx_v"
+                                                            data-oid="ppf_t56"
                                                         >
-                                                            <li data-oid="h03yzo9">• 产品名称</li>
-                                                            <li data-oid="ozrevi8">• 规格型号</li>
-                                                            <li data-oid="pz2lgw-">• 包装规格</li>
-                                                            <li data-oid="-c80m_g">• 灭菌方式</li>
-                                                            <li data-oid="_u6iz22">
+                                                            <li data-oid="o820-c7">• 产品名称</li>
+                                                            <li data-oid="w96v86y">• 规格型号</li>
+                                                            <li data-oid="10albkw">• 包装规格</li>
+                                                            <li data-oid="wygjsea">• 灭菌方式</li>
+                                                            <li data-oid="zxz9s:s">
                                                                 • 使用期限（对于有失效期的产品）
                                                             </li>
                                                         </ul>
@@ -1053,22 +1053,22 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-red-50 p-4 rounded-lg"
-                                                        data-oid="i9q6hnb"
+                                                        data-oid="v5db6rz"
                                                     >
                                                         <h4
                                                             className="font-semibold text-red-800 mb-3"
-                                                            data-oid="0o4iun8"
+                                                            data-oid="yo84old"
                                                         >
                                                             ❌ 不影响DI分配的因素
                                                         </h4>
                                                         <ul
                                                             className="text-sm text-red-700 space-y-1"
-                                                            data-oid="eb.fsxn"
+                                                            data-oid="l-tv74n"
                                                         >
-                                                            <li data-oid="kkdvela">• 生产批号</li>
-                                                            <li data-oid="7vmsd:e">• 生产日期</li>
-                                                            <li data-oid="6pzykk2">• 序列号</li>
-                                                            <li data-oid="x7-ptc5">
+                                                            <li data-oid="hu6pfb:">• 生产批号</li>
+                                                            <li data-oid="itj-8gc">• 生产日期</li>
+                                                            <li data-oid="otae0s6">• 序列号</li>
+                                                            <li data-oid="w44gcg3">
                                                                 • 生产厂址（同一注册证下）
                                                             </li>
                                                         </ul>
@@ -1077,165 +1077,165 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="s-9c:ak">
+                                        <div data-oid="yshuh_-">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="5mauq73"
+                                                data-oid="h6e83gj"
                                             >
                                                 编码实例
                                             </h3>
                                             <div
                                                 className="bg-blue-50 p-6 rounded-lg"
-                                                data-oid="k21j:h-"
+                                                data-oid="qhx3f.d"
                                             >
                                                 <h4
                                                     className="font-semibold text-blue-800 mb-4"
-                                                    data-oid="voz1:z7"
+                                                    data-oid="vc4e7g_"
                                                 >
                                                     示例产品：一次性使用输液器
                                                 </h4>
-                                                <div className="overflow-x-auto" data-oid="atwowkq">
+                                                <div className="overflow-x-auto" data-oid="9jf46c8">
                                                     <table
                                                         className="w-full bg-white rounded border"
-                                                        data-oid="bucezsp"
+                                                        data-oid="qw2z0u0"
                                                     >
                                                         <thead
                                                             className="bg-blue-100"
-                                                            data-oid="a3gol_c"
+                                                            data-oid="0d__aaz"
                                                         >
-                                                            <tr data-oid="z:qjqrz">
+                                                            <tr data-oid="h9u9gws">
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="c:k3ei5"
+                                                                    data-oid="tshm5z_"
                                                                 >
                                                                     项目
                                                                 </th>
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="85gxoza"
+                                                                    data-oid="mht1lbn"
                                                                 >
                                                                     值
                                                                 </th>
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="nec4gk0"
+                                                                    data-oid="1:nr33i"
                                                                 >
                                                                     说明
                                                                 </th>
                                                             </tr>
                                                         </thead>
-                                                        <tbody data-oid="441dy.f">
+                                                        <tbody data-oid="463sizn">
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="rq2i4wo"
+                                                                data-oid="qoqp8y0"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2 font-medium"
-                                                                    data-oid=":8ahdxo"
+                                                                    data-oid="rh..7pb"
                                                                 >
                                                                     产品名称
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="ttmexcd"
+                                                                    data-oid="4pb--_b"
                                                                 >
                                                                     一次性使用输液器
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="4t:.n8k"
+                                                                    data-oid="ftn1puu"
                                                                 >
                                                                     基本产品名称
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="_0o2rg-"
+                                                                data-oid="6immq.8"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2 font-medium"
-                                                                    data-oid="uanirez"
+                                                                    data-oid="_eeatcw"
                                                                 >
                                                                     规格
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="lg--kn6"
+                                                                    data-oid="zzn355g"
                                                                 >
                                                                     成人型
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="hfk5e9h"
+                                                                    data-oid="842mec7"
                                                                 >
                                                                     规格信息
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="kcwdmi2"
+                                                                data-oid="1z33rct"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2 font-medium"
-                                                                    data-oid="bpt8tpk"
+                                                                    data-oid="rt2014-"
                                                                 >
                                                                     型号
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="ruy.ocp"
+                                                                    data-oid="lnjijo7"
                                                                 >
                                                                     SL-001
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="w-frdgo"
+                                                                    data-oid="c8ww00j"
                                                                 >
                                                                     型号信息
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid=".pn3lx3"
+                                                                data-oid="b1c7cwq"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2 font-medium"
-                                                                    data-oid="c_z59nl"
+                                                                    data-oid="16xgo9f"
                                                                 >
                                                                     包装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid=":45nfkk"
+                                                                    data-oid="qp5slgi"
                                                                 >
                                                                     单支装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid=":9j2.hg"
+                                                                    data-oid="32dqiu-"
                                                                 >
                                                                     包装规格
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t bg-yellow-50"
-                                                                data-oid="yae2ca5"
+                                                                data-oid="fu:k7iw"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2 font-medium"
-                                                                    data-oid="m33apk3"
+                                                                    data-oid="egs:vn2"
                                                                 >
                                                                     DI
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 font-mono"
-                                                                    data-oid="jo:k283"
+                                                                    data-oid=":xjuk:9"
                                                                 >
                                                                     06901234567890
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="_-n_xmn"
+                                                                    data-oid="pv.dg31"
                                                                 >
                                                                     对应的GTIN-14
                                                                 </td>
@@ -1249,58 +1249,58 @@ export default function GS1GuidePage() {
                                 </section>
 
                                 {/* 赋码操作步骤 */}
-                                <section id="赋码操作步骤" className="mb-12" data-oid="syz2n18">
+                                <section id="赋码操作步骤" className="mb-12" data-oid="z.5ki5y">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="2nf33r3"
+                                        data-oid="3x3s-uw"
                                     >
                                         赋码操作步骤
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="4hti_ia">
-                                        <div data-oid="3:7fjfl">
+                                    <div className="space-y-8" data-oid="w51wfvl">
+                                        <div data-oid="odck93u">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="263ua-5"
+                                                data-oid="din5bt0"
                                             >
                                                 步骤一：准备工作
                                             </h3>
 
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="x3.w7mz"
+                                                data-oid="xeyyalf"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-6 rounded-lg"
-                                                    data-oid="qe6oiy9"
+                                                    data-oid="2x:ii-r"
                                                 >
                                                     <h4
                                                         className="font-semibold text-blue-800 mb-3"
-                                                        data-oid="wx9rhwb"
+                                                        data-oid=".-c2m.s"
                                                     >
                                                         1.1 获取GS1公司前缀
                                                     </h4>
                                                     <div
                                                         className="bg-white p-4 rounded border text-sm"
-                                                        data-oid="volq1pc"
+                                                        data-oid="hvulk02"
                                                     >
                                                         <p
                                                             className="font-medium mb-2"
-                                                            data-oid="t69ytv2"
+                                                            data-oid=":dzgqkx"
                                                         >
                                                             联系方式：
                                                         </p>
                                                         <ul
                                                             className="space-y-1 text-gray-700"
-                                                            data-oid="ctfn6-x"
+                                                            data-oid="zxgjhz5"
                                                         >
-                                                            <li data-oid="b65z2ob">
+                                                            <li data-oid="bw_tjtf">
                                                                 • 中国物品编码中心
                                                             </li>
-                                                            <li data-oid="9lys-hh">
+                                                            <li data-oid="n4ftb.5">
                                                                 • 网址：www.gs1cn.org
                                                             </li>
-                                                            <li data-oid="aj3hd-s">
+                                                            <li data-oid="bl_97q8">
                                                                 • 电话：010-84295058
                                                             </li>
                                                         </ul>
@@ -1309,105 +1309,105 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-green-50 p-6 rounded-lg"
-                                                    data-oid="q0nv1n0"
+                                                    data-oid="559qobd"
                                                 >
                                                     <h4
                                                         className="font-semibold text-green-800 mb-3"
-                                                        data-oid="4j-7nil"
+                                                        data-oid="670r:d0"
                                                     >
                                                         1.2 产品信息整理
                                                     </h4>
                                                     <div
                                                         className="bg-white p-4 rounded border text-sm"
-                                                        data-oid="ag0k01g"
+                                                        data-oid="e2eqeie"
                                                     >
                                                         <p
                                                             className="font-medium mb-2"
-                                                            data-oid="ac3m15_"
+                                                            data-oid="eb1qbm_"
                                                         >
                                                             产品基本信息：
                                                         </p>
                                                         <ul
                                                             className="space-y-1 text-gray-700"
-                                                            data-oid="kwxkx1q"
+                                                            data-oid="6v1olz."
                                                         >
-                                                            <li data-oid="zaj01vo">☐ 产品名称</li>
-                                                            <li data-oid=".f00oem">☐ 注册证号</li>
-                                                            <li data-oid="r6abo1l">
+                                                            <li data-oid="k7kaum-">☐ 产品名称</li>
+                                                            <li data-oid="t0nhf17">☐ 注册证号</li>
+                                                            <li data-oid="fpnlv51">
                                                                 ☐ 技术要求编号
                                                             </li>
-                                                            <li data-oid="7:vmwnm">
+                                                            <li data-oid="lbpb4b7">
                                                                 ☐ 规格型号列表
                                                             </li>
-                                                            <li data-oid=".n-z7y5">☐ 包装信息</li>
-                                                            <li data-oid="9meoq5n">☐ 灭菌方式</li>
-                                                            <li data-oid="k-tip0g">☐ 使用期限</li>
+                                                            <li data-oid="ip.8qjr">☐ 包装信息</li>
+                                                            <li data-oid="e4078u-">☐ 灭菌方式</li>
+                                                            <li data-oid="w50jhuv">☐ 使用期限</li>
                                                         </ul>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
 
-                                        <div data-oid="bg17aw:">
+                                        <div data-oid="x7p_bsf">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="9.:v67d"
+                                                data-oid="twg92bl"
                                             >
                                                 步骤二：DI编码分配
                                             </h3>
 
-                                            <div className="space-y-6" data-oid="i.r79ga">
-                                                <div data-oid="vd7i.k1">
+                                            <div className="space-y-6" data-oid="a::r249">
+                                                <div data-oid="tao:rd3">
                                                     <h4
                                                         className="font-semibold text-gray-800 mb-3"
-                                                        data-oid="icmegf3"
+                                                        data-oid="f.t64qv"
                                                     >
                                                         2.1 确定编码策略
                                                     </h4>
                                                     <div
                                                         className="grid md:grid-cols-2 gap-4"
-                                                        data-oid="gul_p3r"
+                                                        data-oid="etfsr:o"
                                                     >
                                                         <div
                                                             className="bg-blue-50 p-4 rounded-lg"
-                                                            data-oid="qr8fyh-"
+                                                            data-oid="h8vy.rd"
                                                         >
                                                             <h5
                                                                 className="font-semibold text-blue-800 mb-2"
-                                                                data-oid="hv-3v1h"
+                                                                data-oid="06ltm12"
                                                             >
                                                                 方案A：按产品系列编码
                                                             </h5>
                                                             <ul
                                                                 className="text-sm text-blue-700 space-y-1"
-                                                                data-oid="_lyc.mx"
+                                                                data-oid="i_hc33."
                                                             >
-                                                                <li data-oid="nsb3vy7">
+                                                                <li data-oid="qhbbcjw">
                                                                     • 适用于产品种类较少的企业
                                                                 </li>
-                                                                <li data-oid="ulbt5_a">
+                                                                <li data-oid="d-c:suj">
                                                                     • 编码简单，易于管理
                                                                 </li>
                                                             </ul>
                                                         </div>
                                                         <div
                                                             className="bg-green-50 p-4 rounded-lg"
-                                                            data-oid="r8l79v4"
+                                                            data-oid="xp-r2dr"
                                                         >
                                                             <h5
                                                                 className="font-semibold text-green-800 mb-2"
-                                                                data-oid="gu9n41a"
+                                                                data-oid="hlj6evn"
                                                             >
                                                                 方案B：按产品类别编码
                                                             </h5>
                                                             <ul
                                                                 className="text-sm text-green-700 space-y-1"
-                                                                data-oid="ga084jb"
+                                                                data-oid="f00oa5r"
                                                             >
-                                                                <li data-oid="oh2o76m">
+                                                                <li data-oid="_0miytj">
                                                                     • 适用于产品种类较多的企业
                                                                 </li>
-                                                                <li data-oid="6kek7_3">
+                                                                <li data-oid="ekon24y">
                                                                     • 便于分类管理
                                                                 </li>
                                                             </ul>
@@ -1415,20 +1415,20 @@ export default function GS1GuidePage() {
                                                     </div>
                                                 </div>
 
-                                                <div data-oid="owbqlk4">
+                                                <div data-oid="9-:uiah">
                                                     <h4
                                                         className="font-semibold text-gray-800 mb-3"
-                                                        data-oid="ae65vr3"
+                                                        data-oid="rrt2-hm"
                                                     >
                                                         2.2 编码分配流程
                                                     </h4>
                                                     <div
                                                         className="bg-gray-50 p-6 rounded-lg"
-                                                        data-oid="vs-ckvt"
+                                                        data-oid="wea1itc"
                                                     >
                                                         <div
                                                             className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-7 gap-4"
-                                                            data-oid="-eoyqi_"
+                                                            data-oid="a92q7n."
                                                         >
                                                             {[
                                                                 '产品信息收集',
@@ -1442,17 +1442,17 @@ export default function GS1GuidePage() {
                                                                 <div
                                                                     key={index}
                                                                     className="text-center"
-                                                                    data-oid="2d_4div"
+                                                                    data-oid="q..f6c0"
                                                                 >
                                                                     <div
                                                                         className="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center mx-auto mb-2 text-sm font-bold"
-                                                                        data-oid="d7vrh4a"
+                                                                        data-oid="ssdlzy-"
                                                                     >
                                                                         {index + 1}
                                                                     </div>
                                                                     <p
                                                                         className="text-xs text-gray-700"
-                                                                        data-oid="kh9-5sn"
+                                                                        data-oid="zaisac_"
                                                                     >
                                                                         {step}
                                                                     </p>
@@ -1464,49 +1464,49 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="39fxxzk">
+                                        <div data-oid="ld.2wzk">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="zq.qfhf"
+                                                data-oid="6ad47fe"
                                             >
                                                 步骤三：PI编码规则
                                             </h3>
 
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid=":y1bk8p"
+                                                data-oid="7:lr57b"
                                             >
-                                                <div className="space-y-4" data-oid="kok8lr3">
+                                                <div className="space-y-4" data-oid="93720_f">
                                                     <div
                                                         className="bg-blue-50 p-4 rounded-lg"
-                                                        data-oid="0eg6vbf"
+                                                        data-oid="uvrbcez"
                                                     >
                                                         <h4
                                                             className="font-semibold text-blue-800 mb-2"
-                                                            data-oid=".5618on"
+                                                            data-oid="bhktk2w"
                                                         >
                                                             批号编码(AI: 10)
                                                         </h4>
                                                         <div
                                                             className="bg-white p-3 rounded border font-mono text-sm"
-                                                            data-oid="81q815v"
+                                                            data-oid="hz6qbia"
                                                         >
-                                                            <p data-oid="ylpjyqo">格式：(10)批号</p>
-                                                            <p data-oid="osjuvsp">
+                                                            <p data-oid="4o-ch:e">格式：(10)批号</p>
+                                                            <p data-oid="r4uqte9">
                                                                 示例：(10)20250115A
                                                             </p>
                                                         </div>
                                                         <ul
                                                             className="text-sm text-blue-700 mt-2 space-y-1"
-                                                            data-oid="xblnwyy"
+                                                            data-oid="-9nc7l4"
                                                         >
-                                                            <li data-oid="80araqy">
+                                                            <li data-oid="1lg5n7t">
                                                                 • 最多20个字符
                                                             </li>
-                                                            <li data-oid="yrt5ggt">
+                                                            <li data-oid="nf..zip">
                                                                 • 可含字母、数字
                                                             </li>
-                                                            <li data-oid="w6-w9x:">
+                                                            <li data-oid="e0s0gvb">
                                                                 • 企业内部唯一
                                                             </li>
                                                         </ul>
@@ -1514,67 +1514,67 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-green-50 p-4 rounded-lg"
-                                                        data-oid="awj:0f3"
+                                                        data-oid="272tenc"
                                                     >
                                                         <h4
                                                             className="font-semibold text-green-800 mb-2"
-                                                            data-oid="xh.4zva"
+                                                            data-oid="bq426q-"
                                                         >
                                                             序列号编码(AI: 21)
                                                         </h4>
                                                         <div
                                                             className="bg-white p-3 rounded border font-mono text-sm"
-                                                            data-oid="jxi02ot"
+                                                            data-oid="5vvn-lh"
                                                         >
-                                                            <p data-oid="_hp4354">
+                                                            <p data-oid="ddot54_">
                                                                 格式：(21)序列号
                                                             </p>
-                                                            <p data-oid="g0niyw4">
+                                                            <p data-oid="nk6:v1e">
                                                                 示例：(21)ABC123456789
                                                             </p>
                                                         </div>
                                                         <ul
                                                             className="text-sm text-green-700 mt-2 space-y-1"
-                                                            data-oid="ziglkc7"
+                                                            data-oid="5t_dlp0"
                                                         >
-                                                            <li data-oid="4nmirr6">
+                                                            <li data-oid="bu62e5t">
                                                                 • 最多20个字符
                                                             </li>
-                                                            <li data-oid="q2nn900">
+                                                            <li data-oid="sghgxav">
                                                                 • 同一DI下唯一
                                                             </li>
-                                                            <li data-oid="ly0l4im">
+                                                            <li data-oid="ap37v0s">
                                                                 • 可含字母、数字、特殊字符
                                                             </li>
                                                         </ul>
                                                     </div>
                                                 </div>
 
-                                                <div className="space-y-4" data-oid="fchaal1">
+                                                <div className="space-y-4" data-oid="zh9kzlg">
                                                     <div
                                                         className="bg-yellow-50 p-4 rounded-lg"
-                                                        data-oid="xaxal69"
+                                                        data-oid="9dzxwoi"
                                                     >
                                                         <h4
                                                             className="font-semibold text-yellow-800 mb-2"
-                                                            data-oid="_b091.u"
+                                                            data-oid="ih_0e50"
                                                         >
                                                             生产日期编码(AI: 11)
                                                         </h4>
                                                         <div
                                                             className="bg-white p-3 rounded border font-mono text-sm"
-                                                            data-oid="y745-_i"
+                                                            data-oid="czsfm42"
                                                         >
-                                                            <p data-oid="c9a:cxt">
+                                                            <p data-oid="il2c3ol">
                                                                 格式：(11)YYMMDD
                                                             </p>
-                                                            <p data-oid="ngf_8i:">
+                                                            <p data-oid="4xjezr7">
                                                                 示例：(11)250115
                                                             </p>
                                                         </div>
                                                         <p
                                                             className="text-sm text-yellow-700 mt-2"
-                                                            data-oid="-c4_gd9"
+                                                            data-oid="ga.fq_a"
                                                         >
                                                             说明：表示2025年1月15日
                                                         </p>
@@ -1582,28 +1582,28 @@ export default function GS1GuidePage() {
 
                                                     <div
                                                         className="bg-red-50 p-4 rounded-lg"
-                                                        data-oid="vv0jtrg"
+                                                        data-oid="uvs7ehs"
                                                     >
                                                         <h4
                                                             className="font-semibold text-red-800 mb-2"
-                                                            data-oid="y2xy96:"
+                                                            data-oid="2zx0nxs"
                                                         >
                                                             失效日期编码(AI: 17)
                                                         </h4>
                                                         <div
                                                             className="bg-white p-3 rounded border font-mono text-sm"
-                                                            data-oid="ps0y9td"
+                                                            data-oid="y:ne98_"
                                                         >
-                                                            <p data-oid="fcphb30">
+                                                            <p data-oid="_try2ii">
                                                                 格式：(17)YYMMDD
                                                             </p>
-                                                            <p data-oid="r6o1e65">
+                                                            <p data-oid="lha32w2">
                                                                 示例：(17)280115
                                                             </p>
                                                         </div>
                                                         <p
                                                             className="text-sm text-red-700 mt-2"
-                                                            data-oid="3-.a8le"
+                                                            data-oid="7xvab_6"
                                                         >
                                                             说明：表示2028年1月15日
                                                         </p>
@@ -1612,47 +1612,47 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="3804a5k">
+                                        <div data-oid="jrdauqc">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid=".7n3s.5"
+                                                data-oid="d9760o9"
                                             >
                                                 步骤四：完整UDI构建
                                             </h3>
 
                                             <div
                                                 className="bg-gray-50 p-6 rounded-lg"
-                                                data-oid="nx9fly1"
+                                                data-oid="cnux-1r"
                                             >
-                                                <div className="mb-4" data-oid="j64_auj">
+                                                <div className="mb-4" data-oid="i6dl52s">
                                                     <h4
                                                         className="font-semibold text-gray-800 mb-2"
-                                                        data-oid="tjxsh4b"
+                                                        data-oid="xxcbqqx"
                                                     >
                                                         UDI组成
                                                     </h4>
                                                     <div
                                                         className="bg-white p-4 rounded border"
-                                                        data-oid=".0505zu"
+                                                        data-oid="ywqyipg"
                                                     >
                                                         <p
                                                             className="font-mono text-lg mb-2"
-                                                            data-oid="cwkoq7z"
+                                                            data-oid="vt1wf5f"
                                                         >
                                                             UDI = DI + PI
                                                         </p>
                                                         <ul
                                                             className="text-sm text-gray-700 space-y-1"
-                                                            data-oid="sxer4o0"
+                                                            data-oid="opch2:0"
                                                         >
-                                                            <li data-oid="kicdo0b">
-                                                                <strong data-oid="b3_eapd">
+                                                            <li data-oid="3q1s7h0">
+                                                                <strong data-oid="mj637ly">
                                                                     DI：
                                                                 </strong>
                                                                 设备标识符（必需）
                                                             </li>
-                                                            <li data-oid=".lbnpg0">
-                                                                <strong data-oid="r1q.opl">
+                                                            <li data-oid="7810s79">
+                                                                <strong data-oid="dkp2zhl">
                                                                     PI：
                                                                 </strong>
                                                                 生产标识符（根据产品类型可选）
@@ -1661,67 +1661,67 @@ export default function GS1GuidePage() {
                                                     </div>
                                                 </div>
 
-                                                <div data-oid="v628p33">
+                                                <div data-oid="8p.s.8f">
                                                     <h4
                                                         className="font-semibold text-gray-800 mb-2"
-                                                        data-oid="or2m3jx"
+                                                        data-oid="z8rmvhx"
                                                     >
                                                         UDI示例
                                                     </h4>
                                                     <div
                                                         className="bg-white p-4 rounded border"
-                                                        data-oid="e97g1pm"
+                                                        data-oid="a.75.qo"
                                                     >
                                                         <div
                                                             className="font-mono text-sm mb-4 p-3 bg-blue-50 rounded"
-                                                            data-oid="31w_ble"
+                                                            data-oid="p8emb84"
                                                         >
                                                             (01)06901234567890(11)250115(17)280115(10)LOT001(21)SN123456
                                                         </div>
                                                         <div
                                                             className="text-sm space-y-1"
-                                                            data-oid="ea.o_6p"
+                                                            data-oid=":-_wjj8"
                                                         >
-                                                            <p data-oid="mcg263x">
+                                                            <p data-oid="gwqouli">
                                                                 <span
                                                                     className="font-mono bg-blue-100 px-1 rounded"
-                                                                    data-oid="qyb8yk3"
+                                                                    data-oid="jqw1ug:"
                                                                 >
                                                                     (01)06901234567890
                                                                 </span>{' '}
                                                                 ← DI部分
                                                             </p>
-                                                            <p data-oid="uaxbp9y">
+                                                            <p data-oid="zc47mpp">
                                                                 <span
                                                                     className="font-mono bg-yellow-100 px-1 rounded"
-                                                                    data-oid="ttnelm9"
+                                                                    data-oid="xt:nl5y"
                                                                 >
                                                                     (11)250115
                                                                 </span>{' '}
                                                                 ← 生产日期：2025年1月15日
                                                             </p>
-                                                            <p data-oid="2ka8lg2">
+                                                            <p data-oid="f-1psn0">
                                                                 <span
                                                                     className="font-mono bg-red-100 px-1 rounded"
-                                                                    data-oid="p-ly-c."
+                                                                    data-oid="rp-i5-j"
                                                                 >
                                                                     (17)280115
                                                                 </span>{' '}
                                                                 ← 失效日期：2028年1月15日
                                                             </p>
-                                                            <p data-oid="uzz.qj0">
+                                                            <p data-oid="3grb0o8">
                                                                 <span
                                                                     className="font-mono bg-green-100 px-1 rounded"
-                                                                    data-oid="b2yxzqk"
+                                                                    data-oid="hs6fclf"
                                                                 >
                                                                     (10)LOT001
                                                                 </span>{' '}
                                                                 ← 批号：LOT001
                                                             </p>
-                                                            <p data-oid=":-:7z6j">
+                                                            <p data-oid="n3lvc8f">
                                                                 <span
                                                                     className="font-mono bg-purple-100 px-1 rounded"
-                                                                    data-oid="nep2c-."
+                                                                    data-oid="7b6:9pp"
                                                                 >
                                                                     (21)SN123456
                                                                 </span>{' '}
@@ -1736,71 +1736,71 @@ export default function GS1GuidePage() {
                                 </section>
 
                                 {/* 编码验证方法 */}
-                                <section id="编码验证方法" className="mb-12" data-oid="txl5iee">
+                                <section id="编码验证方法" className="mb-12" data-oid="vgb22o:">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid=".pl4_o9"
+                                        data-oid="j413u-1"
                                     >
                                         编码验证方法
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="o6mmmc:">
-                                        <div data-oid="zgb7j-e">
+                                    <div className="space-y-8" data-oid="i5kgubw">
+                                        <div data-oid="5a83_kt">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="th7bw.g"
+                                                data-oid="v7x11_s"
                                             >
                                                 验证工具
                                             </h3>
 
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="-o77cm0"
+                                                data-oid="i4itxqz"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-6 rounded-lg"
-                                                    data-oid="x5_oc5c"
+                                                    data-oid="y:001d4"
                                                 >
                                                     <h4
                                                         className="font-semibold text-blue-800 mb-3"
-                                                        data-oid="rrx:v5p"
+                                                        data-oid="aorh6o7"
                                                     >
                                                         1. 在线验证工具
                                                     </h4>
                                                     <div
                                                         className="bg-white p-4 rounded border"
-                                                        data-oid="lr26940"
+                                                        data-oid="tbirqvh"
                                                     >
                                                         <p
                                                             className="font-medium mb-2"
-                                                            data-oid="4fve2wu"
+                                                            data-oid="i4:3lpw"
                                                         >
                                                             GS1中国官方验证：
                                                         </p>
                                                         <p
                                                             className="text-sm text-gray-700 mb-3"
-                                                            data-oid="ohb-5od"
+                                                            data-oid="9eywr2a"
                                                         >
                                                             网址：www.gs1cn.org/service/check_gtin.jsp
                                                         </p>
-                                                        <div className="text-sm" data-oid="h76_4ri">
+                                                        <div className="text-sm" data-oid="4bqg087">
                                                             <p
                                                                 className="font-medium mb-1"
-                                                                data-oid=":-.zv10"
+                                                                data-oid="9-cc7dx"
                                                             >
                                                                 功能：
                                                             </p>
                                                             <ul
                                                                 className="text-gray-700 space-y-1"
-                                                                data-oid="im84226"
+                                                                data-oid="-o71vc9"
                                                             >
-                                                                <li data-oid="ui.is0:">
+                                                                <li data-oid="gyvkpmn">
                                                                     • GTIN格式检查
                                                                 </li>
-                                                                <li data-oid="jd_bo10">
+                                                                <li data-oid="hlrrlrv">
                                                                     • 校验码验证
                                                                 </li>
-                                                                <li data-oid=".upa9w_">
+                                                                <li data-oid="n8jvhux">
                                                                     • 编码有效性确认
                                                                 </li>
                                                             </ul>
@@ -1810,25 +1810,25 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-green-50 p-6 rounded-lg"
-                                                    data-oid="90y:px4"
+                                                    data-oid="w00af_p"
                                                 >
                                                     <h4
                                                         className="font-semibold text-green-800 mb-3"
-                                                        data-oid="74ry4j6"
+                                                        data-oid="0gsg:p_"
                                                     >
                                                         2. 软件验证工具
                                                     </h4>
                                                     <ul
                                                         className="text-sm text-green-700 space-y-2"
-                                                        data-oid="7mbsfj:"
+                                                        data-oid="3kk85ew"
                                                     >
-                                                        <li data-oid="54pbr-n">
+                                                        <li data-oid="5rm:ucl">
                                                             • GS1条码验证软件
                                                         </li>
-                                                        <li data-oid="kw8ezsn">
+                                                        <li data-oid="w:9gsfd">
                                                             • 第三方编码验证工具
                                                         </li>
-                                                        <li data-oid="lb5i2_v">
+                                                        <li data-oid="8_ggddi">
                                                             • 企业内部验证系统
                                                         </li>
                                                     </ul>
@@ -1836,43 +1836,43 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="d:8ijky">
+                                        <div data-oid="bz_io9b">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="nr0ru:s"
+                                                data-oid="voft7h0"
                                             >
                                                 验证步骤
                                             </h3>
 
-                                            <div className="space-y-4" data-oid="mi2i844">
+                                            <div className="space-y-4" data-oid="gb.nm2u">
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg"
-                                                    data-oid="_qua41s"
+                                                    data-oid="kwmn8ez"
                                                 >
                                                     <h4
                                                         className="font-semibold text-blue-800 mb-2"
-                                                        data-oid="xnu6v.2"
+                                                        data-oid="ot8.i0t"
                                                     >
                                                         第一步：格式验证
                                                     </h4>
-                                                    <p className="text-blue-700" data-oid="z-p9yfw">
+                                                    <p className="text-blue-700" data-oid="b7j:p_p">
                                                         验证GTIN是否为14位数字格式
                                                     </p>
                                                 </div>
 
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg"
-                                                    data-oid="2ts2sza"
+                                                    data-oid="2udy4w3"
                                                 >
                                                     <h4
                                                         className="font-semibold text-green-800 mb-2"
-                                                        data-oid="-v3wpdw"
+                                                        data-oid="jazfg.6"
                                                     >
                                                         第二步：校验码验证
                                                     </h4>
                                                     <p
                                                         className="text-green-700"
-                                                        data-oid="q0v1_ed"
+                                                        data-oid="6ktsibr"
                                                     >
                                                         使用MOD 10算法验证校验码是否正确
                                                     </p>
@@ -1880,21 +1880,21 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-yellow-50 p-4 rounded-lg"
-                                                    data-oid="5-9zwa3"
+                                                    data-oid="g9knblr"
                                                 >
                                                     <h4
                                                         className="font-semibold text-yellow-800 mb-2"
-                                                        data-oid="7-s2nrk"
+                                                        data-oid="gc9-3oq"
                                                     >
                                                         第三步：业务规则验证
                                                     </h4>
                                                     <ul
                                                         className="text-yellow-700 space-y-1"
-                                                        data-oid="gihiz69"
+                                                        data-oid="yymodl4"
                                                     >
-                                                        <li data-oid="v4aa0lf">• 公司前缀有效性</li>
-                                                        <li data-oid="2u.jdkr">• 产品信息一致性</li>
-                                                        <li data-oid="zrl2_ud">
+                                                        <li data-oid="w-rn2tt">• 公司前缀有效性</li>
+                                                        <li data-oid="1njvlkc">• 产品信息一致性</li>
+                                                        <li data-oid="o126bc5">
                                                             • 编码使用权限确认
                                                         </li>
                                                     </ul>
@@ -1905,48 +1905,48 @@ export default function GS1GuidePage() {
                                 </section>
 
                                 {/* 常见问题解答 */}
-                                <section id="常见问题解答" className="mb-12" data-oid="96lla1y">
+                                <section id="常见问题解答" className="mb-12" data-oid="b7dot2r">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="sem7s-9"
+                                        data-oid="w.9z0yo"
                                     >
                                         常见问题解答
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="_.._0fr">
+                                    <div className="space-y-6" data-oid="v7s8g6:">
                                         {[
                                             {
                                                 q: '如何确定一个产品是否需要分配新的DI？',
                                                 a: (
-                                                    <div className="space-y-4" data-oid="glbwk13">
+                                                    <div className="space-y-4" data-oid="uw02v2a">
                                                         <div
                                                             className="grid md:grid-cols-2 gap-4"
-                                                            data-oid="lhb4-5j"
+                                                            data-oid="p1wymjl"
                                                         >
                                                             <div
                                                                 className="bg-green-50 p-4 rounded-lg"
-                                                                data-oid="8r7g6o2"
+                                                                data-oid="6rf5av."
                                                             >
                                                                 <h5
                                                                     className="font-semibold text-green-800 mb-2"
-                                                                    data-oid=".ujqu82"
+                                                                    data-oid="9o2s8gw"
                                                                 >
                                                                     ✅ 需要新DI的情况：
                                                                 </h5>
                                                                 <ul
                                                                     className="text-sm text-green-700 space-y-1"
-                                                                    data-oid="l0auc85"
+                                                                    data-oid="rkc0ly7"
                                                                 >
-                                                                    <li data-oid="xx-wmnx">
+                                                                    <li data-oid="j9olvkk">
                                                                         • 产品规格型号不同
                                                                     </li>
-                                                                    <li data-oid="wsn3r1q">
+                                                                    <li data-oid=".wqh-_q">
                                                                         • 包装规格发生变化
                                                                     </li>
-                                                                    <li data-oid="7ib6bt1">
+                                                                    <li data-oid="vk2lwl.">
                                                                         • 灭菌方式改变
                                                                     </li>
-                                                                    <li data-oid="ktcr0ok">
+                                                                    <li data-oid="g54hc5f">
                                                                         •
                                                                         使用期限类型变化（从无期限变为有期限）
                                                                     </li>
@@ -1954,28 +1954,28 @@ export default function GS1GuidePage() {
                                                             </div>
                                                             <div
                                                                 className="bg-red-50 p-4 rounded-lg"
-                                                                data-oid="ur4e7wh"
+                                                                data-oid="zt61vfj"
                                                             >
                                                                 <h5
                                                                     className="font-semibold text-red-800 mb-2"
-                                                                    data-oid=".c8qjh7"
+                                                                    data-oid="pjg.n1f"
                                                                 >
                                                                     ❌ 不需要新DI的情况：
                                                                 </h5>
                                                                 <ul
                                                                     className="text-sm text-red-700 space-y-1"
-                                                                    data-oid="pggfcep"
+                                                                    data-oid="fi1sd2i"
                                                                 >
-                                                                    <li data-oid="5fdyr14">
+                                                                    <li data-oid="nh1vtrx">
                                                                         • 仅生产批号不同
                                                                     </li>
-                                                                    <li data-oid="u0.9m3m">
+                                                                    <li data-oid="-r0r0an">
                                                                         • 仅生产日期不同
                                                                     </li>
-                                                                    <li data-oid="02za-co">
+                                                                    <li data-oid="c.c1hos">
                                                                         • 仅序列号不同
                                                                     </li>
-                                                                    <li data-oid="s3s.onv">
+                                                                    <li data-oid="aeghuc.">
                                                                         • 生产地址变更（同一注册证）
                                                                     </li>
                                                                 </ul>
@@ -1987,45 +1987,45 @@ export default function GS1GuidePage() {
                                             {
                                                 q: '如何处理包装层级编码？',
                                                 a: (
-                                                    <div className="space-y-4" data-oid="w:.eq.q">
+                                                    <div className="space-y-4" data-oid=".3ru1ye">
                                                         <p
                                                             className="text-gray-700"
-                                                            data-oid="3d.e56y"
+                                                            data-oid="owu9qqb"
                                                         >
                                                             不同包装层级需要不同的GTIN：
                                                         </p>
                                                         <div
                                                             className="bg-white p-4 rounded border"
-                                                            data-oid="1nxq5nr"
+                                                            data-oid="5symkpc"
                                                         >
                                                             <div
                                                                 className="space-y-2 font-mono text-sm"
-                                                                data-oid="p..g_h2"
+                                                                data-oid="_y10m6c"
                                                             >
-                                                                <p data-oid="njmvixf">
+                                                                <p data-oid="4:4igzn">
                                                                     单支装输液器：
                                                                 </p>
                                                                 <p
                                                                     className="ml-4 text-blue-600"
-                                                                    data-oid="2dy76wy"
+                                                                    data-oid="9pk4-ac"
                                                                 >
                                                                     DI: (01)06901234567890
                                                                 </p>
-                                                                <p data-oid="sffafh2">
+                                                                <p data-oid="m8e._zy">
                                                                     10支装（中包装）：
                                                                 </p>
                                                                 <p
                                                                     className="ml-4 text-green-600"
-                                                                    data-oid="hpot9kk"
+                                                                    data-oid="0t:q4b_"
                                                                 >
                                                                     DI: (01)16901234567899
                                                                 </p>
-                                                                <p data-oid="_ur5-bm">
+                                                                <p data-oid="82fi-7z">
                                                                     100支装（外包装）：
                                                                 </p>
                                                                 <p
                                                                     className="ml-4 text-purple-600"
-                                                                    data-oid="._7fcr6"
+                                                                    data-oid="f1q5np2"
                                                                 >
                                                                     DI: (01)26901234567898
                                                                 </p>
@@ -2033,13 +2033,13 @@ export default function GS1GuidePage() {
                                                         </div>
                                                         <div
                                                             className="bg-yellow-50 p-3 rounded"
-                                                            data-oid=".l_4vqm"
+                                                            data-oid="loe-44j"
                                                         >
                                                             <p
                                                                 className="text-sm text-yellow-800"
-                                                                data-oid="flbujbs"
+                                                                data-oid="5de5cha"
                                                             >
-                                                                <strong data-oid="v6bcafk">
+                                                                <strong data-oid="o:zll4_">
                                                                     注意：
                                                                 </strong>
                                                                 指示符不同表示不同的包装层级。
@@ -2052,19 +2052,19 @@ export default function GS1GuidePage() {
                                             <div
                                                 key={index}
                                                 className="bg-white border border-gray-200 rounded-lg p-6"
-                                                data-oid="49oam9r"
+                                                data-oid="ju-3yys"
                                             >
                                                 <h4
                                                     className="text-lg font-semibold text-gray-800 mb-4"
-                                                    data-oid="kk6wrl."
+                                                    data-oid="m7qnhm7"
                                                 >
                                                     Q{index + 1}: {faq.q}
                                                 </h4>
-                                                <div className="text-gray-700" data-oid="iyh_7zt">
-                                                    <strong data-oid="56:k3rt">
+                                                <div className="text-gray-700" data-oid=":jd28ow">
+                                                    <strong data-oid="ubjxza:">
                                                         A{index + 1}：
                                                     </strong>
-                                                    <div className="mt-2" data-oid="z1e.uid">
+                                                    <div className="mt-2" data-oid="hapsm0m">
                                                         {faq.a}
                                                     </div>
                                                 </div>
@@ -2074,51 +2074,51 @@ export default function GS1GuidePage() {
                                 </section>
 
                                 {/* 实际案例分析 */}
-                                <section id="实际案例分析" className="mb-12" data-oid="bg9dhqb">
+                                <section id="实际案例分析" className="mb-12" data-oid="32:.m27">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="5d9:yjb"
+                                        data-oid="91mwlmw"
                                     >
                                         实际案例分析
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="kziw8hy">
+                                    <div className="space-y-8" data-oid="0mn9nyq">
                                         <div
                                             className="bg-blue-50 p-6 rounded-lg"
-                                            data-oid="gry7n8."
+                                            data-oid="ug2im78"
                                         >
                                             <h3
                                                 className="text-xl font-semibold text-blue-800 mb-4"
-                                                data-oid="mnnmcri"
+                                                data-oid="zbxfv_x"
                                             >
                                                 案例一：一次性使用注射器
                                             </h3>
 
-                                            <div className="space-y-4" data-oid="l-de-b4">
+                                            <div className="space-y-4" data-oid="19p0av7">
                                                 <div
                                                     className="bg-white p-4 rounded border"
-                                                    data-oid="u20f0.t"
+                                                    data-oid="zwz5.a-"
                                                 >
                                                     <h4
                                                         className="font-semibold mb-2"
-                                                        data-oid="9-mhtqs"
+                                                        data-oid="gcfp6ay"
                                                     >
                                                         产品信息：
                                                     </h4>
                                                     <ul
                                                         className="text-sm text-gray-700 space-y-1"
-                                                        data-oid="z155qx5"
+                                                        data-oid="nl0x3l_"
                                                     >
-                                                        <li data-oid="l6gvxyi">
+                                                        <li data-oid="i746u32">
                                                             • 产品名称：一次性使用无菌注射器
                                                         </li>
-                                                        <li data-oid="wkbbtf3">
+                                                        <li data-oid="qj-q_:o">
                                                             • 规格：1ml、2ml、5ml、10ml
                                                         </li>
-                                                        <li data-oid="re.u5r3">
+                                                        <li data-oid="sjs1pkg">
                                                             • 包装：单支装、100支装
                                                         </li>
-                                                        <li data-oid="a183_4.">
+                                                        <li data-oid=":9t69bx">
                                                             • 灭菌方式：环氧乙烷灭菌
                                                         </li>
                                                     </ul>
@@ -2126,35 +2126,35 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-white rounded border overflow-x-auto"
-                                                    data-oid="k4qcgtj"
+                                                    data-oid="j.az2ue"
                                                 >
-                                                    <table className="w-full" data-oid="ea1qd94">
+                                                    <table className="w-full" data-oid="04eevpi">
                                                         <thead
                                                             className="bg-blue-100"
-                                                            data-oid=":-9odwh"
+                                                            data-oid=":p_6-3x"
                                                         >
-                                                            <tr data-oid="fliy5ok">
+                                                            <tr data-oid="p6-b4c9">
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="1-.wbv2"
+                                                                    data-oid="79bxm5c"
                                                                 >
                                                                     规格
                                                                 </th>
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="vome6bf"
+                                                                    data-oid="adxw27t"
                                                                 >
                                                                     包装
                                                                 </th>
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="v_u.48r"
+                                                                    data-oid="ixzy330"
                                                                 >
                                                                     DI
                                                                 </th>
                                                                 <th
                                                                     className="px-4 py-2 text-left"
-                                                                    data-oid="5:4cf48"
+                                                                    data-oid="1hzsqbw"
                                                                 >
                                                                     说明
                                                                 </th>
@@ -2162,120 +2162,120 @@ export default function GS1GuidePage() {
                                                         </thead>
                                                         <tbody
                                                             className="text-sm"
-                                                            data-oid="pghron0"
+                                                            data-oid=":6k:5jk"
                                                         >
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="l:csrv6"
+                                                                data-oid="3gct6a6"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid=":ehn2u9"
+                                                                    data-oid="9an-srg"
                                                                 >
                                                                     1ml
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="naae7sm"
+                                                                    data-oid="m_98ytj"
                                                                 >
                                                                     单支装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 font-mono"
-                                                                    data-oid="a248z9h"
+                                                                    data-oid="8xcob6a"
                                                                 >
                                                                     (01)06901234567890
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="-cj0bqi"
+                                                                    data-oid="7afbbl:"
                                                                 >
                                                                     基础编码
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="b:y37q5"
+                                                                data-oid="fq5s3-i"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="jbg6-3g"
+                                                                    data-oid="vbdho4v"
                                                                 >
                                                                     1ml
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="qo60dx8"
+                                                                    data-oid="cr6gxio"
                                                                 >
                                                                     100支装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 font-mono"
-                                                                    data-oid="kh4sylr"
+                                                                    data-oid="czg_3ik"
                                                                 >
                                                                     (01)16901234567897
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="zmn.1ui"
+                                                                    data-oid="3hfa714"
                                                                 >
                                                                     指示符变为1
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="25fg-lj"
+                                                                data-oid="-0a0k5o"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="8122gk6"
+                                                                    data-oid="d3r2:r:"
                                                                 >
                                                                     2ml
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="_7tj-xg"
+                                                                    data-oid="xls9zgk"
                                                                 >
                                                                     单支装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 font-mono"
-                                                                    data-oid="1eylr.0"
+                                                                    data-oid="vztasa4"
                                                                 >
                                                                     (01)06901234567906
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid="-qkwm:h"
+                                                                    data-oid="dmy8n7x"
                                                                 >
                                                                     项目参考号+1
                                                                 </td>
                                                             </tr>
                                                             <tr
                                                                 className="border-t"
-                                                                data-oid="4yqzy:x"
+                                                                data-oid="4:rw-z8"
                                                             >
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="e.mf7h8"
+                                                                    data-oid="a7:wrwv"
                                                                 >
                                                                     5ml
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2"
-                                                                    data-oid="y:7vbod"
+                                                                    data-oid="k1p6.2k"
                                                                 >
                                                                     单支装
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 font-mono"
-                                                                    data-oid="efj.q58"
+                                                                    data-oid="kifc-bk"
                                                                 >
                                                                     (01)06901234567913
                                                                 </td>
                                                                 <td
                                                                     className="px-4 py-2 text-gray-600"
-                                                                    data-oid=":_xz_jk"
+                                                                    data-oid=".3luhtq"
                                                                 >
                                                                     项目参考号+2
                                                                 </td>
@@ -2286,31 +2286,31 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-white p-4 rounded border"
-                                                    data-oid="s.xx:q3"
+                                                    data-oid="j2vb63o"
                                                 >
                                                     <h4
                                                         className="font-semibold mb-2"
-                                                        data-oid="4d42u-l"
+                                                        data-oid="boks0g9"
                                                     >
                                                         完整UDI示例：
                                                     </h4>
                                                     <div
                                                         className="text-sm space-y-2"
-                                                        data-oid="lgdvxb3"
+                                                        data-oid="rh3ucrs"
                                                     >
-                                                        <p data-oid="cks_p8m">
+                                                        <p data-oid="9jze:w_">
                                                             产品：1ml注射器，单支装
                                                         </p>
-                                                        <p data-oid="eq0n::o">批号：LOT20250115</p>
-                                                        <p data-oid="592ysr6">
+                                                        <p data-oid="t0310h6">批号：LOT20250115</p>
+                                                        <p data-oid="25e.rvh">
                                                             生产日期：2025年1月15日
                                                         </p>
-                                                        <p data-oid="w0-xbd9">
+                                                        <p data-oid="z-0y5p1">
                                                             失效日期：2028年1月15日
                                                         </p>
                                                         <div
                                                             className="bg-gray-100 p-3 rounded font-mono"
-                                                            data-oid="6a_0gud"
+                                                            data-oid="u2objpc"
                                                         >
                                                             (01)06901234567890(11)250115(17)280115(10)LOT20250115
                                                         </div>
@@ -2321,40 +2321,40 @@ export default function GS1GuidePage() {
 
                                         <div
                                             className="bg-green-50 p-6 rounded-lg"
-                                            data-oid="b:q2yul"
+                                            data-oid="3stxu1_"
                                         >
                                             <h3
                                                 className="text-xl font-semibold text-green-800 mb-4"
-                                                data-oid="jw86168"
+                                                data-oid="j_w8a-:"
                                             >
                                                 案例二：心脏起搏器（植入性器械）
                                             </h3>
 
-                                            <div className="space-y-4" data-oid="05yxndr">
+                                            <div className="space-y-4" data-oid="r56z.i1">
                                                 <div
                                                     className="bg-white p-4 rounded border"
-                                                    data-oid="mq20fcy"
+                                                    data-oid="i1r-4w1"
                                                 >
                                                     <h4
                                                         className="font-semibold mb-2"
-                                                        data-oid="tu1ro2x"
+                                                        data-oid="7okpcjf"
                                                     >
                                                         产品信息：
                                                     </h4>
                                                     <ul
                                                         className="text-sm text-gray-700 space-y-1"
-                                                        data-oid="v1m1d7w"
+                                                        data-oid="y8t7an3"
                                                     >
-                                                        <li data-oid="8sfataw">
+                                                        <li data-oid="r3-5c3g">
                                                             • 产品名称：植入式心脏起搏器
                                                         </li>
-                                                        <li data-oid="u:k5ux0">
+                                                        <li data-oid="b2nanck">
                                                             • 型号：PM-2024-A
                                                         </li>
-                                                        <li data-oid="v7:dlu3">
+                                                        <li data-oid="f_w2ge6">
                                                             • 类别：III类植入性器械
                                                         </li>
-                                                        <li data-oid="z5jhj4v">
+                                                        <li data-oid="60k998t">
                                                             • 要求：必须有序列号
                                                         </li>
                                                     </ul>
@@ -2362,37 +2362,37 @@ export default function GS1GuidePage() {
 
                                                 <div
                                                     className="bg-white p-4 rounded border"
-                                                    data-oid="iz.9ye3"
+                                                    data-oid="euclnvn"
                                                 >
                                                     <h4
                                                         className="font-semibold mb-2"
-                                                        data-oid="8am47u7"
+                                                        data-oid="dcl7cw3"
                                                     >
                                                         编码方案：
                                                     </h4>
                                                     <div
                                                         className="bg-gray-100 p-3 rounded font-mono text-sm"
-                                                        data-oid="k6nx:rc"
+                                                        data-oid=".y2ghve"
                                                     >
-                                                        <p data-oid="ufj7.5r">
+                                                        <p data-oid="ln9:8wc">
                                                             DI：(01)06901234568001
                                                         </p>
-                                                        <p data-oid="180mpoh">
+                                                        <p data-oid="byto3qw">
                                                             PI：(11)250115(17)321231(10)BATCH001(21)SN2025010001
                                                         </p>
                                                     </div>
                                                     <div
                                                         className="mt-3 text-sm space-y-1"
-                                                        data-oid="w:b0-dw"
+                                                        data-oid="j1pzuz_"
                                                     >
-                                                        <p data-oid="2nbq26:">
+                                                        <p data-oid="1.pk7.8">
                                                             • 生产日期：2025年1月15日
                                                         </p>
-                                                        <p data-oid="affyxy.">
+                                                        <p data-oid="1rp.ahx">
                                                             • 失效日期：2032年12月31日（7年有效期）
                                                         </p>
-                                                        <p data-oid="_icdl25">• 批号：BATCH001</p>
-                                                        <p data-oid="mfv9ij:">
+                                                        <p data-oid="t3lg5ec">• 批号：BATCH001</p>
+                                                        <p data-oid="4jepxss">
                                                             • 序列号：SN2025010001（必需）
                                                         </p>
                                                     </div>
@@ -2403,253 +2403,253 @@ export default function GS1GuidePage() {
                                 </section>
 
                                 {/* 附录 */}
-                                <section id="附录" className="mb-12" data-oid="qav8e4n">
+                                <section id="附录" className="mb-12" data-oid="37z4gph">
                                     <h2
                                         className="text-3xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-blue-500"
-                                        data-oid="lo191qt"
+                                        data-oid="pa47uf:"
                                     >
                                         附录
                                     </h2>
 
-                                    <div className="space-y-8" data-oid="_eftfew">
-                                        <div data-oid="a1pldd.">
+                                    <div className="space-y-8" data-oid="m6maeqf">
+                                        <div data-oid="lwc4ver">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="3o_ht0:"
+                                                data-oid="s0ex5cx"
                                             >
                                                 附录A：GS1应用标识符清单
                                             </h3>
                                             <div
                                                 className="bg-white rounded border overflow-x-auto"
-                                                data-oid="v_3u-c3"
+                                                data-oid="j480xzc"
                                             >
-                                                <table className="w-full" data-oid="mz3cf1c">
+                                                <table className="w-full" data-oid="g-zz1hu">
                                                     <thead
                                                         className="bg-gray-100"
-                                                        data-oid="aa5pf:2"
+                                                        data-oid="qia.8vb"
                                                     >
-                                                        <tr data-oid="vxxeyrh">
+                                                        <tr data-oid="58.f8fe">
                                                             <th
                                                                 className="px-4 py-2 text-left"
-                                                                data-oid="c7amzyi"
+                                                                data-oid="8z3la9e"
                                                             >
                                                                 AI
                                                             </th>
                                                             <th
                                                                 className="px-4 py-2 text-left"
-                                                                data-oid="ux.-:ld"
+                                                                data-oid="5frnmbw"
                                                             >
                                                                 名称
                                                             </th>
                                                             <th
                                                                 className="px-4 py-2 text-left"
-                                                                data-oid="p3a4m2:"
+                                                                data-oid="dxpznv7"
                                                             >
                                                                 数据格式
                                                             </th>
                                                             <th
                                                                 className="px-4 py-2 text-left"
-                                                                data-oid=":i:7ixv"
+                                                                data-oid="1:34o94"
                                                             >
                                                                 长度
                                                             </th>
                                                             <th
                                                                 className="px-4 py-2 text-left"
-                                                                data-oid="htl:pty"
+                                                                data-oid="36vfs62"
                                                             >
                                                                 说明
                                                             </th>
                                                         </tr>
                                                     </thead>
-                                                    <tbody className="text-sm" data-oid="2vd4qpx">
-                                                        <tr className="border-t" data-oid="dlay51p">
+                                                    <tbody className="text-sm" data-oid="pdmxgsc">
+                                                        <tr className="border-t" data-oid="174gxn1">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="ce_pq15"
+                                                                data-oid="djpr2s7"
                                                             >
                                                                 00
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="l5fhy_0"
+                                                                data-oid="9trp_a3"
                                                             >
                                                                 SSCC
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="g-w3exm"
+                                                                data-oid="v4.2bgu"
                                                             >
                                                                 n18
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="nra9_74"
+                                                                data-oid="yfn9mll"
                                                             >
                                                                 固定18位
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="mdcteoh"
+                                                                data-oid="_5d0_v2"
                                                             >
                                                                 系列货运包装箱代码
                                                             </td>
                                                         </tr>
-                                                        <tr className="border-t" data-oid="vxpmo52">
+                                                        <tr className="border-t" data-oid="-04_oy7">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="1ljprkp"
+                                                                data-oid=":3-tmqa"
                                                             >
                                                                 01
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="c5iithb"
+                                                                data-oid="vgruzyq"
                                                             >
                                                                 GTIN
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="crhc88s"
+                                                                data-oid="thb71bt"
                                                             >
                                                                 n14
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="-s-7uz9"
+                                                                data-oid="9u.:23a"
                                                             >
                                                                 固定14位
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="1_6itpl"
+                                                                data-oid="lwoc--8"
                                                             >
                                                                 全球贸易项目代码
                                                             </td>
                                                         </tr>
-                                                        <tr className="border-t" data-oid="ijvq:5f">
+                                                        <tr className="border-t" data-oid="p6vtfbd">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="iat3b6t"
+                                                                data-oid="-9jac:8"
                                                             >
                                                                 10
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="im_6_id"
+                                                                data-oid="alih6qr"
                                                             >
                                                                 批号
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="hpk2uzh"
+                                                                data-oid="nt4ouof"
                                                             >
                                                                 an..20
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="zcwq:wy"
+                                                                data-oid="71h4zjb"
                                                             >
                                                                 可变，最多20字符
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="ki_2v-5"
+                                                                data-oid="fue6cz_"
                                                             >
                                                                 批号/批次号
                                                             </td>
                                                         </tr>
-                                                        <tr className="border-t" data-oid="d2ld.f5">
+                                                        <tr className="border-t" data-oid="0pj88.b">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="2yy9_o6"
+                                                                data-oid="mb5zpj:"
                                                             >
                                                                 11
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="8v00zft"
+                                                                data-oid="145e0gn"
                                                             >
                                                                 生产日期
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="sszas95"
+                                                                data-oid="op3tm3v"
                                                             >
                                                                 n6
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="djhdrgi"
+                                                                data-oid="evya7nw"
                                                             >
                                                                 固定6位
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="n1xa28n"
+                                                                data-oid="jbfo91y"
                                                             >
                                                                 生产日期(YYMMDD)
                                                             </td>
                                                         </tr>
-                                                        <tr className="border-t" data-oid="3.yp_s:">
+                                                        <tr className="border-t" data-oid="vyp-pp7">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="u3l_i:m"
+                                                                data-oid="h0hcx.f"
                                                             >
                                                                 17
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="hjt6xvu"
+                                                                data-oid=".j_0pnl"
                                                             >
                                                                 失效日期
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="2mtl0kw"
+                                                                data-oid=".4qubtb"
                                                             >
                                                                 n6
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="w89v_bb"
+                                                                data-oid="-080rd4"
                                                             >
                                                                 固定6位
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="is9vsr5"
+                                                                data-oid="032.4k:"
                                                             >
                                                                 失效日期(YYMMDD)
                                                             </td>
                                                         </tr>
-                                                        <tr className="border-t" data-oid="-1-d.-5">
+                                                        <tr className="border-t" data-oid="kjar0vn">
                                                             <td
                                                                 className="px-4 py-2 font-mono"
-                                                                data-oid="-beiy12"
+                                                                data-oid="ha4_r2c"
                                                             >
                                                                 21
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="6a0ry.h"
+                                                                data-oid="x_f4acg"
                                                             >
                                                                 序列号
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="r.b9tum"
+                                                                data-oid="_kjty:u"
                                                             >
                                                                 an..20
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="qapymp:"
+                                                                data-oid="2glr49f"
                                                             >
                                                                 可变，最多20字符
                                                             </td>
                                                             <td
                                                                 className="px-4 py-2"
-                                                                data-oid="zjfehwi"
+                                                                data-oid=".mli2ze"
                                                             >
                                                                 序列号
                                                             </td>
@@ -2659,83 +2659,83 @@ export default function GS1GuidePage() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="9xyxra5">
+                                        <div data-oid="k1rddy4">
                                             <h3
                                                 className="text-xl font-semibold text-gray-800 mb-4"
-                                                data-oid="k4_jz9k"
+                                                data-oid="sta964."
                                             >
                                                 附录C：联系方式
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="m0bzpn5"
+                                                data-oid="4-cq4mi"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg"
-                                                    data-oid="r0fp8ii"
+                                                    data-oid="3ksz6ok"
                                                 >
                                                     <h4
                                                         className="font-semibold text-blue-800 mb-2"
-                                                        data-oid="660rr:d"
+                                                        data-oid="hn:4djl"
                                                     >
                                                         技术支持
                                                     </h4>
                                                     <div
                                                         className="text-sm text-blue-700 space-y-1"
-                                                        data-oid="a9lha5y"
+                                                        data-oid="k6oda6w"
                                                     >
-                                                        <p data-oid="5h-shqo">
+                                                        <p data-oid="e2zpb71">
                                                             南通灵西智码科技有限公司
                                                         </p>
-                                                        <p data-oid="joi0pmr">电话：400-123-4567</p>
-                                                        <p data-oid="ku8e1w4">
+                                                        <p data-oid="6ju7vmg">电话：400-123-4567</p>
+                                                        <p data-oid="0uhz2ji">
                                                             邮箱：support@udi.com
                                                         </p>
-                                                        <p data-oid="w-_i9i3">微信：UDI专家</p>
+                                                        <p data-oid="notp7ri">微信：UDI专家</p>
                                                     </div>
                                                 </div>
 
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg"
-                                                    data-oid="5b7-:pa"
+                                                    data-oid="-1wg_fc"
                                                 >
                                                     <h4
                                                         className="font-semibold text-green-800 mb-2"
-                                                        data-oid="iu9owhn"
+                                                        data-oid="32ila2j"
                                                     >
                                                         GS1中国
                                                     </h4>
                                                     <div
                                                         className="text-sm text-green-700 space-y-1"
-                                                        data-oid="zhm_3jj"
+                                                        data-oid="_2-_hss"
                                                     >
-                                                        <p data-oid=".778-b5">中国物品编码中心</p>
-                                                        <p data-oid="_xdbzik">
+                                                        <p data-oid="efvby7j">中国物品编码中心</p>
+                                                        <p data-oid="jrhzrdi">
                                                             网址：www.gs1cn.org
                                                         </p>
-                                                        <p data-oid="absv8lz">电话：010-84295058</p>
+                                                        <p data-oid="-9-czii">电话：010-84295058</p>
                                                     </div>
                                                 </div>
 
                                                 <div
                                                     className="bg-yellow-50 p-4 rounded-lg"
-                                                    data-oid="wfjhm1a"
+                                                    data-oid="5mn1wmt"
                                                 >
                                                     <h4
                                                         className="font-semibold text-yellow-800 mb-2"
-                                                        data-oid=":rxntob"
+                                                        data-oid="a3:j-k1"
                                                     >
                                                         国家药监局
                                                     </h4>
                                                     <div
                                                         className="text-sm text-yellow-700 space-y-1"
-                                                        data-oid="ftpa-jm"
+                                                        data-oid="k2qo4mz"
                                                     >
-                                                        <p data-oid="yc05pfw">UDI数据库：</p>
-                                                        <p data-oid="omsp62s">
+                                                        <p data-oid="vda:ryk">UDI数据库：</p>
+                                                        <p data-oid="i5yn9gj">
                                                             https://udi.nmpa.gov.cn/
                                                         </p>
-                                                        <p data-oid="w0zso.a">
+                                                        <p data-oid="nwtcrqe">
                                                             咨询电话：010-88330815
                                                         </p>
                                                     </div>
@@ -2748,20 +2748,20 @@ export default function GS1GuidePage() {
                                 {/* Document Footer */}
                                 <div
                                     className="mt-12 pt-8 border-t border-gray-200 text-center text-gray-600"
-                                    data-oid="9v5e_vn"
+                                    data-oid="kaayptw"
                                 >
-                                    <div className="space-y-2" data-oid="s.526yg">
-                                        <p data-oid="cgqi30s">
-                                            <strong data-oid="ydpg7eq">文档信息</strong>
+                                    <div className="space-y-2" data-oid="3x9i99p">
+                                        <p data-oid="aplh6bb">
+                                            <strong data-oid="96cymnc">文档信息</strong>
                                         </p>
-                                        <p data-oid="4.kktb1">
+                                        <p data-oid=".n-v49s">
                                             创建日期：2025年1月 | 最后更新：2025年1月 | 版本：v2.0
                                         </p>
-                                        <p data-oid="fw00k8b">作者：南通灵西智码科技有限公司</p>
-                                        <p data-oid="p8z4q0g">
+                                        <p data-oid="f:stpx1">作者：南通灵西智码科技有限公司</p>
+                                        <p data-oid="mf0gq_q">
                                             版权：© 2025 南通灵西智码科技有限公司
                                         </p>
-                                        <p className="text-sm italic" data-oid="3a51_eu">
+                                        <p className="text-sm italic" data-oid="tbk-wdi">
                                             本指南仅供参考，具体实施请遵循最新的国家法规和标准要求。
                                         </p>
                                     </div>
