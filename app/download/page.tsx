@@ -9,61 +9,61 @@ const downloadResources = [
         id: 'udi-guide',
         title: '药监局UDI数据库对接指南',
         description: '详细介绍如何与国家药监局UDI数据库进行对接，包括API文档、数据格式说明等',
-        fileSize: '2.5MB',
-        format: 'PDF',
-        downloadCount: '1,234',
+        accessCount: '1,234',
         category: '技术文档',
         icon: '📋',
+        type: 'external', // 外部链接
+        badge: '官方权威',
     },
     {
         id: 'gs1-manual',
         title: 'GS1赋码操作手册',
         description: 'GS1标准编码规则详解，包含实际操作步骤和常见问题解答',
-        fileSize: '1.8MB',
-        format: 'PDF',
-        downloadCount: '987',
+        accessCount: '987',
         category: '操作手册',
         icon: '📖',
+        type: 'internal', // 内部页面
+        badge: '实用指南',
     },
     {
         id: 'regulation-2025',
         title: '2025年UDI新规解读',
         description: '最新政策解读，帮助企业理解合规要求和实施路径',
-        fileSize: '1.2MB',
-        format: 'PDF',
-        downloadCount: '2,156',
+        accessCount: '2,156',
         category: '政策解读',
         icon: '📄',
+        type: 'external', // 外部链接
+        badge: '最新政策',
     },
     {
         id: 'implementation-plan',
         title: 'UDI实施方案模板',
         description: '企业UDI实施的标准化方案模板，可直接使用或参考',
-        fileSize: '3.1MB',
-        format: 'DOCX',
-        downloadCount: '756',
+        accessCount: '756',
         category: '方案模板',
         icon: '📝',
+        type: 'internal', // 内部页面
+        badge: '实施模板',
     },
     {
         id: 'case-study',
         title: '成功案例分析报告',
         description: '真实客户案例分析，展示UDI系统实施效果和ROI数据',
-        fileSize: '4.2MB',
-        format: 'PDF',
-        downloadCount: '1,543',
+        accessCount: '1,543',
         category: '案例分析',
         icon: '📊',
+        type: 'internal', // 内部页面
+        badge: '真实案例',
     },
     {
         id: 'training-video',
         title: '系统操作培训视频',
         description: '完整的系统操作培训视频，从基础设置到高级功能应用',
-        fileSize: '125MB',
-        format: 'MP4',
-        downloadCount: '432',
+        accessCount: '432',
         category: '培训资料',
         icon: '🎥',
+        type: 'internal', // 内部页面
+        badge: '视频教程',
     },
 ];
 
@@ -89,30 +89,33 @@ export default function DownloadPage() {
     });
 
     const handleDownload = (resourceId: string, title: string) => {
-        // 模拟下载过程
+        // 模拟跳转过程
         setDownloadedItems((prev) => [...prev, resourceId]);
 
-        if (resourceId === 'gs1-manual') {
-            // GS1赋码操作手册 - 跳转到GS1指南页面
+        if (resourceId === 'udi-guide') {
+            // 药监局UDI数据库对接指南 - 跳转到官方数据库
+            window.open('https://udi.nmpa.gov.cn/', '_blank');
+        } else if (resourceId === 'gs1-manual') {
+            // GS1赋码操作手册 - 跳转到GS1学习页面
             window.open('/gs1-guide', '_blank');
         } else if (resourceId === 'regulation-2025') {
-            // 2025年UDI新规解读跳转到指定页面
+            // 2025年UDI新规解读 - 跳转到政策页面
             window.open('https://udi.nmpa.gov.cn/toMessageList.html?flag=2', '_blank');
         } else if (resourceId === 'implementation-plan') {
             // UDI实施方案模板 - 跳转到实施方案页面
             window.open('/udi-implementation-plan', '_blank');
         } else if (resourceId === 'case-study') {
-            // 成功案例分析报告 - 跳转到药监局UDI首页
-            window.open('https://udi.nmpa.gov.cn/', '_blank');
-        } else {
-            // 其他资源跳转到国家药监局UDI数据库首页
-            window.open('https://udi.nmpa.gov.cn/', '_blank');
+            // 成功案例分析报告 - 跳转到案例分析页面
+            window.open('/case-study-report', '_blank');
+        } else if (resourceId === 'training-video') {
+            // 系统操作培训视频 - 跳转到培训页面
+            window.open('/training-videos', '_blank');
         }
 
-        // 这里可以添加实际的下载逻辑
-        console.log(`访问资源: ${title}`);
+        // 记录用户访问行为
+        console.log(`用户访问资源: ${title}`);
 
-        // 模拟访问完成后移除下载状态
+        // 模拟跳转完成后移除加载状态
         setTimeout(() => {
             setDownloadedItems((prev) => prev.filter((id) => id !== resourceId));
         }, 2000);
@@ -226,60 +229,97 @@ export default function DownloadPage() {
                         {filteredResources.map((resource) => (
                             <div
                                 key={resource.id}
-                                className="bg-white rounded-2xl p-6 shadow-lg border border-blue-100 hover:shadow-xl transition-all duration-300"
+                                className="bg-white rounded-2xl p-6 shadow-lg border border-blue-100 hover:shadow-xl transition-all duration-300 group flex flex-col h-full"
                                 data-oid="mpwq1gm"
                             >
+                                {/* Header Section - Fixed Height */}
                                 <div
-                                    className="flex items-start justify-between mb-4"
+                                    className="flex items-start justify-between mb-4 min-h-[60px]"
                                     data-oid=".kasnik"
                                 >
-                                    <div className="text-3xl" data-oid="zcbvkjv">
+                                    <div className="text-3xl flex items-center" data-oid="zcbvkjv">
                                         {resource.icon}
                                     </div>
-                                    <span
-                                        className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full"
-                                        data-oid="6_.5d1g"
+                                    <div
+                                        className="flex flex-col items-end gap-2"
+                                        data-oid="s0_y49k"
                                     >
-                                        {resource.category}
-                                    </span>
+                                        <span
+                                            className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full whitespace-nowrap"
+                                            data-oid="6_.5d1g"
+                                        >
+                                            {resource.category}
+                                        </span>
+                                        <span
+                                            className={`px-2 py-1 text-xs rounded-full whitespace-nowrap ${
+                                                resource.type === 'external'
+                                                    ? 'bg-green-100 text-green-700'
+                                                    : 'bg-purple-100 text-purple-700'
+                                            }`}
+                                            data-oid="la77wgu"
+                                        >
+                                            {resource.badge}
+                                        </span>
+                                    </div>
                                 </div>
 
+                                {/* Title Section - Fixed Height */}
                                 <h3
-                                    className="text-xl font-semibold text-gray-900 mb-3"
+                                    className="text-xl font-semibold text-gray-900 mb-3 min-h-[56px] flex items-start leading-tight"
                                     data-oid="j19:sqt"
                                 >
                                     {resource.title}
                                 </h3>
 
-                                <p className="text-gray-600 mb-4 line-clamp-3" data-oid="1jg8283">
+                                {/* Description Section - Flexible Height */}
+                                <p
+                                    className="text-gray-600 mb-6 line-clamp-3 flex-grow"
+                                    data-oid="1jg8283"
+                                >
                                     {resource.description}
                                 </p>
 
+                                {/* Stats Section - Fixed Height */}
                                 <div
-                                    className="flex items-center justify-between text-sm text-gray-500 mb-6"
+                                    className="flex items-center justify-start text-sm text-gray-500 mb-6 min-h-[20px]"
                                     data-oid="jdeg2b-"
                                 >
-                                    <span data-oid="g.gf1b5">📁 {resource.format}</span>
-                                    <span data-oid="uztbybc">📏 {resource.fileSize}</span>
-                                    <span data-oid=".0n1w5-">⬇️ {resource.downloadCount}</span>
+                                    <div className="flex items-center gap-4" data-oid="409mcv:">
+                                        <span
+                                            className="flex items-center gap-1"
+                                            data-oid="widnoh5"
+                                        >
+                                            👥 {resource.accessCount} 次访问
+                                        </span>
+                                        <span
+                                            className="flex items-center gap-1"
+                                            data-oid="km-pw4z"
+                                        >
+                                            {resource.type === 'external'
+                                                ? '🔗 外部链接'
+                                                : '📱 在线查看'}
+                                        </span>
+                                    </div>
                                 </div>
 
+                                {/* Button Section - Fixed Height */}
                                 <button
                                     onClick={() => handleDownload(resource.id, resource.title)}
                                     disabled={downloadedItems.includes(resource.id)}
-                                    className={`w-full py-3 rounded-lg font-semibold transition-colors ${downloadedItems.includes(resource.id) ? 'bg-green-100 text-green-800 cursor-not-allowed' : 'bg-blue-600 text-white hover:bg-blue-700'}`}
+                                    className={`w-full py-3 rounded-lg font-semibold transition-all duration-200 mt-auto ${
+                                        downloadedItems.includes(resource.id)
+                                            ? 'bg-green-100 text-green-800 cursor-not-allowed'
+                                            : resource.type === 'external'
+                                              ? 'bg-green-600 text-white hover:bg-green-700 group-hover:shadow-lg'
+                                              : 'bg-blue-600 text-white hover:bg-blue-700 group-hover:shadow-lg'
+                                    }`}
                                     data-oid="88s1si5"
                                 >
                                     {downloadedItems.includes(resource.id)
-                                        ? '✓ 访问中...'
-                                        : resource.id === 'udi-guide' ||
-                                            resource.id === 'regulation-2025'
-                                          ? '访问官网'
-                                          : resource.id === 'gs1-manual'
-                                            ? '在线阅读'
-                                            : resource.id === 'implementation-plan'
-                                              ? '查看方案'
-                                              : '免费下载'}
+                                        ? '✓ 正在跳转...'
+                                        : resource.type === 'external'
+                                          ? `🔗 访问${resource.badge}`
+                                          : `📖 查看${resource.badge}`}
                                 </button>
                             </div>
                         ))}
