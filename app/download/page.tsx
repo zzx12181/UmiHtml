@@ -90,13 +90,8 @@ export default function DownloadPage() {
 
     const handleDownload = (resourceId: string, title: string) => {
         if (resourceId === 'gs1-manual') {
-            // 下载GS1赋码操作手册PDF文件
-            const link = document.createElement('a');
-            link.href = '/docs/GS1通用规范.pdf';
-            link.download = 'GS1赋码操作手册.pdf';
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
+            // 跳转到GS1赋码操作手册页面
+            window.open('/gs1-guide', '_blank');
         } else if (resourceId === 'regulation-2025') {
             // 2025年UDI新规解读跳转到指定页面
             window.open('https://udi.nmpa.gov.cn/toMessageList.html?flag=2', '_blank');
@@ -216,7 +211,10 @@ export default function DownloadPage() {
             </section>
 
             {/* Resources Grid */}
-            <section className="py-16 px-6" data-oid="nylv0yz">
+
+            {/* Contact Section */}
+
+            <section className="py-16 px-6" data-oid="nylv0yz" key="olk-TwnC">
                 <div className="max-w-7xl mx-auto" data-oid="mkinqu7">
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-oid="wb:5guv">
                         {filteredResources.map((resource) => (
@@ -263,11 +261,7 @@ export default function DownloadPage() {
                                 <button
                                     onClick={() => handleDownload(resource.id, resource.title)}
                                     disabled={downloadedItems.includes(resource.id)}
-                                    className={`w-full py-3 rounded-lg font-semibold transition-colors ${
-                                        downloadedItems.includes(resource.id)
-                                            ? 'bg-green-100 text-green-800 cursor-not-allowed'
-                                            : 'bg-blue-600 text-white hover:bg-blue-700'
-                                    }`}
+                                    className={`w-full py-3 rounded-lg font-semibold transition-colors ${downloadedItems.includes(resource.id) ? 'bg-green-100 text-green-800 cursor-not-allowed' : 'bg-blue-600 text-white hover:bg-blue-700'}`}
                                     data-oid="dn:l4a."
                                 >
                                     {downloadedItems.includes(resource.id)
@@ -275,7 +269,9 @@ export default function DownloadPage() {
                                         : resource.id === 'udi-guide' ||
                                             resource.id === 'regulation-2025'
                                           ? '访问官网'
-                                          : '免费下载'}
+                                          : resource.id === 'gs1-manual'
+                                            ? '在线阅读'
+                                            : '免费下载'}
                                 </button>
                             </div>
                         ))}
@@ -299,8 +295,6 @@ export default function DownloadPage() {
                     )}
                 </div>
             </section>
-
-            {/* Contact Section */}
             <section
                 className="py-16 bg-gradient-to-r from-blue-600 to-indigo-700"
                 data-oid="yvh47w2"
