@@ -1,129 +1,111 @@
-# 创建部署包脚本
-# 这个脚本会创建一个包含所有必要文件的部署文件夹
+# Create deployment package script
+# This script creates a deployment folder with all necessary files
 
-Write-Host "=== 创建部署包 ===" -ForegroundColor Green
+Write-Host "=== Creating Deployment Package ===" -ForegroundColor Green
 
 $deployFolder = "deploy-package"
 $currentPath = Get-Location
 
-# 创建部署文件夹
+# Create deployment folder
 if (Test-Path $deployFolder) {
-    Write-Host "删除旧的部署文件夹..." -ForegroundColor Yellow
+    Write-Host "Removing old deployment folder..." -ForegroundColor Yellow
     Remove-Item $deployFolder -Recurse -Force
 }
 
-Write-Host "创建部署文件夹..." -ForegroundColor Cyan
+Write-Host "Creating deployment folder..." -ForegroundColor Cyan
 New-Item -ItemType Directory -Path $deployFolder | Out-Null
 
-# 构建项目
-Write-Host "构建项目..." -ForegroundColor Cyan
+# Build project
+Write-Host "Building project..." -ForegroundColor Cyan
 npm run build
 
-# 复制必要的文件和文件夹
-Write-Host "复制文件..." -ForegroundColor Cyan
+# Copy necessary files and folders
+Write-Host "Copying files..." -ForegroundColor Cyan
 
-# 复制构建后的文件
+# Copy core directories
+Write-Host "Copying core directories..." -ForegroundColor Yellow
 Copy-Item ".next" "$deployFolder\.next" -Recurse -Force
+if (Test-Path ".next-prod") {
+    Copy-Item ".next-prod" "$deployFolder\.next-prod" -Recurse -Force
+}
 Copy-Item "public" "$deployFolder\public" -Recurse -Force
 Copy-Item "app" "$deployFolder\app" -Recurse -Force
-Copy-Item "lib" "$deployFolder\lib" -Recurse -Force
+if (Test-Path "lib") {
+    Copy-Item "lib" "$deployFolder\lib" -Recurse -Force
+}
+Copy-Item "node_modules" "$deployFolder\node_modules" -Recurse -Force
 
-# 复制配置文件
-Copy-Item "package.json" "$deployFolder\package.json"
-Copy-Item "package-lock.json" "$deployFolder\package-lock.json"
-Copy-Item "next.config.mjs" "$deployFolder\next.config.mjs"
-Copy-Item "tsconfig.json" "$deployFolder\tsconfig.json"
-Copy-Item "tailwind.config.ts" "$deployFolder\tailwind.config.ts"
-Copy-Item "postcss.config.mjs" "$deployFolder\postcss.config.mjs"
-Copy-Item "components.json" "$deployFolder\components.json"
+# Copy configuration files
+Write-Host "Copying configuration files..." -ForegroundColor Yellow
+$configFiles = @(
+    "package.json",
+    "package-lock.json", 
+    "next.config.mjs",
+    "next-env.d.ts",
+    "tsconfig.json",
+    "tailwind.config.ts",
+    "postcss.config.mjs",
+    "components.json",
+    "ecosystem.config.js"
+)
 
-# 复制部署脚本
-Copy-Item "ecosystem.config.js" "$deployFolder\ecosystem.config.js"
+foreach ($file in $configFiles) {
+    if (Test-Path $file) {
+        Copy-Item $file "$deployFolder\$file"
+        Write-Host "  ✓ $file" -ForegroundColor Green
+    } else {
+        Write-Host "  ! $file not found, skipping" -ForegroundColor Yellow
+    }
+}
+
+# Copy IIS configuration file (if exists)
+if (Test-Path "web.config") {
+    Copy-Item "web.config" "$deployFolder\web.config"
+    Write-Host "  ✓ web.config" -ForegroundColor Green
+} else {
+    Write-Host "  ! web.config not found, skipping" -ForegroundColor Yellow
+}
+
+# Copy deployment scripts
+Write-Host "Copying deployment scripts..." -ForegroundColor Yellow
 Copy-Item "deploy.ps1" "$deployFolder\deploy.ps1"
 Copy-Item "deploy.bat" "$deployFolder\deploy.bat"
 
-# 创建 README 文件
-$readmeContent = @"
-# 部署说明
-
-## 前置要求
-- Windows Server
-- Node.js (推荐 LTS 版本)
-- npm
-
-## 部署步骤
-
-### 方法一：使用批处理文件（推荐）
-1. 将整个 deploy-package 文件夹上传到服务器
-2. 双击运行 ``deploy.bat`` 文件
-3. 等待部署完成
-
-### 方法二：使用 PowerShell
-1. 打开 PowerShell（管理员权限）
-2. 切换到部署文件夹：``cd deploy-package``
-3. 执行：``powershell -ExecutionPolicy Bypass -File deploy.ps1``
-
-### 方法三：手动部署
-1. 安装依赖：``npm install --production``
-2. 安装 PM2：``npm install -g pm2``
-3. 启动应用：``pm2 start ecosystem.config.js --env production``
-4. 保存配置：``pm2 save``
-5. 设置开机自启：``pm2 startup``
-
-## 管理命令
-- 查看状态：``pm2 status``
-- 查看日志：``pm2 logs onlook-next-app``
-- 重启应用：``pm2 restart onlook-next-app``
-- 停止应用：``pm2 stop onlook-next-app``
-
-## 访问应用
-部署成功后，在浏览器中访问：http://服务器IP:3000
-
-## 防火墙设置
-如果无法访问，请确保开放 3000 端口：
-``netsh advfirewall firewall add rule name="Next.js App" dir=in action=allow protocol=TCP localport=3000``
-
-## 故障排除
-1. 如果部署失败，检查 Node.js 版本是否兼容
-2. 查看 PM2 日志：``pm2 logs onlook-next-app --lines 50``
-3. 确保服务器有足够的内存和磁盘空间
-"@
-
-$readmeContent | Out-File -FilePath "$deployFolder\README.md" -Encoding UTF8
-
-# 创建环境变量配置文件
+# Create environment configuration file
+Write-Host "Creating environment configuration..." -ForegroundColor Yellow
 $envContent = @"
-# 生产环境配置
+# Production environment configuration
 NODE_ENV=production
 PORT=3000
 
-# 如果需要数据库连接，请在此添加
+# Add database connection if needed
 # DATABASE_URL=your_database_url
 
-# 如果需要其他环境变量，请在此添加
+# Add other environment variables if needed
 "@
 
 $envContent | Out-File -FilePath "$deployFolder\.env.production" -Encoding UTF8
 
-# 创建服务管理脚本
+# Create service management script
+Write-Host "Creating service management script..." -ForegroundColor Yellow
 $serviceScriptContent = @"
 @echo off
 chcp 65001 >nul
-title 应用服务管理
+title Application Service Manager
 
 :menu
 cls
 echo ================================
-echo      应用服务管理
+echo   Application Service Manager
 echo ================================
-echo 1. 查看应用状态
-echo 2. 启动应用
-echo 3. 停止应用
-echo 4. 重启应用
-echo 5. 查看日志
-echo 6. 退出
+echo 1. View application status
+echo 2. Start application
+echo 3. Stop application
+echo 4. Restart application
+echo 5. View logs
+echo 6. Exit
 echo ================================
-set /p choice=请选择操作 (1-6): 
+set /p choice=Please select an option (1-6): 
 
 if "%choice%"=="1" goto status
 if "%choice%"=="2" goto start
@@ -164,11 +146,107 @@ exit
 
 $serviceScriptContent | Out-File -FilePath "$deployFolder\service-manager.bat" -Encoding UTF8
 
-Write-Host "=== 部署包创建完成 ===" -ForegroundColor Green
-Write-Host "部署文件夹：$deployFolder" -ForegroundColor Yellow
-Write-Host "文件夹大小：$((Get-ChildItem $deployFolder -Recurse | Measure-Object -Property Length -Sum).Sum / 1MB) MB" -ForegroundColor Yellow
+# Create README file
+$readmeContent = @"
+# Deployment Instructions
+
+## Included Files and Directories
+This deployment package contains the following files and directories:
+- .next (Next.js build files)
+- .next-prod (Production build files, if exists)
+- app (Application directory)
+- lib (Library directory, if exists)
+- node_modules (Dependencies)
+- public (Static assets)
+- .env.production (Production environment variables)
+- components.json (Component configuration)
+- ecosystem.config.js (PM2 configuration)
+- next.config.mjs (Next.js configuration)
+- next-env.d.ts (TypeScript declaration file)
+- package.json (Project configuration)
+- package-lock.json (Dependency lock file)
+- postcss.config.mjs (PostCSS configuration)
+- tailwind.config.ts (Tailwind CSS configuration)
+- tsconfig.json (TypeScript configuration)
+- web.config (IIS configuration, if exists)
+- service-manager.bat (Service management script)
+
+## Prerequisites
+- Windows Server
+- Node.js (LTS version recommended)
+- npm
+- PM2 (will be installed automatically)
+
+## Deployment Steps
+
+### Method 1: Using batch file (Recommended)
+1. Upload the entire deploy-package folder to the server
+2. Run deploy.bat by double-clicking
+3. Wait for deployment to complete
+
+### Method 2: Using PowerShell
+1. Open PowerShell with administrator privileges
+2. Navigate to deployment folder: cd deploy-package
+3. Execute: powershell -ExecutionPolicy Bypass -File deploy.ps1
+
+### Method 3: Manual deployment
+1. Dependencies are already included (node_modules)
+2. Install PM2: npm install -g pm2
+3. Start application: pm2 start ecosystem.config.js --env production
+4. Save configuration: pm2 save
+5. Setup auto-startup: pm2 startup
+
+## Management Commands
+- Check status: pm2 status
+- View logs: pm2 logs onlook-next-app
+- Restart app: pm2 restart onlook-next-app
+- Stop app: pm2 stop onlook-next-app
+- Run service manager: Double-click service-manager.bat
+
+## Accessing the Application
+After successful deployment, access the application at: http://ServerIP:3000
+
+## IIS Integration (if using IIS)
+If web.config is included, you can use IIS reverse proxy:
+1. Install IIS URL Rewrite module
+2. Place deployment package in IIS website directory
+3. Configure web.config for reverse proxy to port 3000
+
+## Firewall Settings
+If you cannot access the application, ensure port 3000 is open:
+netsh advfirewall firewall add rule name="Next.js App" dir=in action=allow protocol=TCP localport=3000
+
+## Troubleshooting
+1. If deployment fails, check Node.js version compatibility
+2. View PM2 logs: pm2 logs onlook-next-app --lines 50
+3. Ensure server has sufficient memory and disk space
+4. Use service-manager.bat for convenient management
+"@
+
+$readmeContent | Out-File -FilePath "$deployFolder\README.md" -Encoding UTF8
+
+# Verify file copying
+Write-Host "=== Verifying Deployment Package Contents ===" -ForegroundColor Cyan
+$deployedFiles = Get-ChildItem $deployFolder -Recurse | Measure-Object
+$deployedSize = Get-ChildItem $deployFolder -Recurse | Measure-Object -Property Length -Sum
+
+Write-Host "=== Deployment Package Created Successfully ===" -ForegroundColor Green
+Write-Host "Deployment folder: $deployFolder" -ForegroundColor Yellow
+Write-Host "Total files: $($deployedFiles.Count)" -ForegroundColor Yellow
+Write-Host "Folder size: $([math]::Round($deployedSize.Sum / 1MB, 2)) MB" -ForegroundColor Yellow
 Write-Host ""
-Write-Host "下一步操作：" -ForegroundColor Cyan
-Write-Host "1. 将 '$deployFolder' 文件夹压缩并上传到服务器" -ForegroundColor White
-Write-Host "2. 在服务器上解压并运行 deploy.bat" -ForegroundColor White
-Write-Host "3. 或者查看 README.md 了解详细部署步骤" -ForegroundColor White 
+Write-Host "Main directories and files included:" -ForegroundColor Cyan
+$mainItems = @(".next", ".next-prod", "app", "lib", "node_modules", "public", "package.json", "ecosystem.config.js", "web.config", "service-manager.bat")
+foreach ($item in $mainItems) {
+    if (Test-Path "$deployFolder\$item") {
+        Write-Host "  ✓ $item" -ForegroundColor Green
+    } else {
+        Write-Host "  ! $item (not found)" -ForegroundColor Yellow
+    }
+}
+Write-Host ""
+Write-Host "Next Steps:" -ForegroundColor Cyan
+Write-Host "1. Compress the '$deployFolder' folder and upload to server" -ForegroundColor White
+Write-Host "2. Extract on server and run deploy.bat" -ForegroundColor White
+Write-Host "3. Or refer to README.md for detailed deployment steps" -ForegroundColor White
+Write-Host "4. Use service-manager.bat for application management" -ForegroundColor White 
