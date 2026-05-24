@@ -38,3 +38,7 @@ next-env.d.ts
 # vscode
 .vscode
 .next-prod
+
+# build and deployment directories
+/deploy-package/
+/iis-deploy/

@@ -94,6 +94,21 @@ $env:PORT = $Port
 Write-Host "=== Starting Application ===" -ForegroundColor Yellow
 try {
     if (Test-Path "ecosystem.config.js") {
+        # 检查是否是standalone模式构建
+        if (Test-Path ".next-prod\standalone") {
+            Write-Host "Detected standalone build, setting up static files..." -ForegroundColor Cyan
+            # 复制静态文件到standalone目录
+            if (Test-Path ".next-prod\static") {
+                Copy-Item ".next-prod\static" ".next-prod\standalone\.next\static" -Recurse -Force -ErrorAction SilentlyContinue
+                Write-Host "✓ Static files copied to standalone directory" -ForegroundColor Green
+            }
+            # 复制public文件到standalone目录
+            if (Test-Path "public") {
+                Copy-Item "public\*" ".next-prod\standalone\public\" -Recurse -Force -ErrorAction SilentlyContinue
+                Write-Host "✓ Public files copied to standalone directory" -ForegroundColor Green
+            }
+        }
+        
         pm2 start ecosystem.config.js --env production
         Write-Host "✓ Application started using ecosystem.config.js" -ForegroundColor Green
     }
@@ -104,7 +119,21 @@ try {
 }
 catch {
     Write-Host "✗ Failed to start application: $_" -ForegroundColor Red
-    exit 1
+    Write-Host "Attempting to start with fallback configuration..." -ForegroundColor Yellow
+    try {
+        # 如果主配置失败，尝试直接运行node命令
+        if (Test-Path ".next-prod\standalone\server.js") {
+            pm2 start "node" --name "onlook-next-app" -- ".next-prod\standalone\server.js"
+            Write-Host "✓ Application started with fallback standalone mode" -ForegroundColor Green
+        } else {
+            pm2 start "npm" --name "onlook-next-app" -- start
+            Write-Host "✓ Application started with npm start" -ForegroundColor Green
+        }
+    }
+    catch {
+        Write-Host "✗ All startup methods failed: $_" -ForegroundColor Red
+        exit 1
+    }
 }
 
 # Save PM2 configuration
@@ -118,8 +147,17 @@ catch {
 
 # Configure startup
 try {
-    pm2 startup | Invoke-Expression
-    Write-Host "✓ Auto-startup configured" -ForegroundColor Green
+    # 检查操作系统类型
+    if ($env:OS -match "Windows") {
+        Write-Host "! Windows系统不支持PM2的startup命令，跳过自动启动配置" -ForegroundColor Yellow
+        Write-Host "  可以考虑以下Windows开机自启动方案：" -ForegroundColor Cyan
+        Write-Host "  1. 使用Windows任务计划程序" -ForegroundColor White
+        Write-Host "  2. 安装pm2-windows-service" -ForegroundColor White
+        Write-Host "  3. 创建Windows服务" -ForegroundColor White
+    } else {
+        pm2 startup | Invoke-Expression
+        Write-Host "✓ Auto-startup configured" -ForegroundColor Green
+    }
 }
 catch {
     Write-Host "! Auto-startup configuration may require administrator privileges" -ForegroundColor Yellow

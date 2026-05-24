@@ -65,9 +65,29 @@ const downloadResources = [
         type: 'internal', // 内部页面
         badge: '视频教程',
     },
+    {
+        id: 'umi-pc-client',
+        title: 'UDI 全链路合规系统 - PC客户端',
+        description: '适用于 Windows 操作系统的桌面客户端，支持 DI 申报、多级包装管理、标签打印等核心功能',
+        accessCount: '3,856',
+        category: '软件下载',
+        icon: '💻',
+        type: 'external',
+        badge: '正式版 v1.0',
+    },
+    {
+        id: 'umi-pda-app',
+        title: 'UDI 全链路合规系统 - PDA端 (Android)',
+        description: '适用于专业 PDA 及安卓手机端，支持扫码入库、扫码出库、三码融合校验及实时追溯',
+        accessCount: '2,942',
+        category: '软件下载',
+        icon: '📱',
+        type: 'external',
+        badge: '稳定版 v1.0',
+    },
 ];
 
-const categories = ['全部', '技术文档', '操作手册', '政策解读', '方案模板', '案例分析', '培训资料'];
+const categories = ['全部', '软件下载', '技术文档', '操作手册', '政策解读', '方案模板', '案例分析', '培训资料'];
 
 export default function DownloadPage() {
     const [selectedCategory, setSelectedCategory] = useState('全部');
@@ -110,6 +130,12 @@ export default function DownloadPage() {
         } else if (resourceId === 'training-video') {
             // 系统操作培训视频 - 跳转到培训页面
             window.open('/training-videos', '_blank');
+        } else if (resourceId === 'umi-pc-client') {
+            // PC 客户端下载
+            window.open('http://umiudi.cn:1030/download/UmiInstaller.zip', '_blank');
+        } else if (resourceId === 'umi-pda-app') {
+            // PDA 安卓版下载
+            window.open('http://umiudi.cn:1030/download/UmiAppInstaller.apk', '_blank');
         }
 
         // 记录用户访问行为
@@ -122,32 +148,32 @@ export default function DownloadPage() {
     };
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="-4878za">
+        <div className="min-h-screen bg-gradient-to-br from-blue-50 to-white" data-oid="0z9kjsb">
             {/* Header */}
-            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="d7q9zvf">
-                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="g0lwpnb">
-                    <nav className="flex justify-between items-center" data-oid="qam40cz">
-                        <Link href="/" className="flex items-center space-x-3" data-oid=".r_.ff_">
+            <header className="bg-white shadow-sm border-b border-blue-100" data-oid="yavrqwl">
+                <div className="max-w-7xl mx-auto px-6 py-4" data-oid=":qk_oo5">
+                    <nav className="flex justify-between items-center" data-oid="zu7aotk">
+                        <Link href="/" className="flex items-center space-x-3" data-oid="9jk5wcp">
                             <Image
                                 src="/logo.png"
-                                alt="南通灵西智码科技有限公司"
+                                alt="南通南联软件有限公司"
                                 width={40}
                                 height={40}
                                 className="w-10 h-10"
-                                data-oid="o9fouyf"
+                                data-oid="2u4vv-4"
                             />
 
                             <span
                                 className="text-xl font-semibold text-gray-800"
-                                data-oid="ggd9z.g"
+                                data-oid="hp3dc0b"
                             >
-                                南通灵西智码科技有限公司
+                                南通南联软件有限公司
                             </span>
                         </Link>
                         <Link
                             href="/"
                             className="px-4 py-2 text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors"
-                            data-oid="i7emi9p"
+                            data-oid="vr3dm7-"
                         >
                             返回首页
                         </Link>
@@ -156,39 +182,39 @@ export default function DownloadPage() {
             </header>
 
             {/* Hero Section */}
-            <section className="py-16 px-6" data-oid="w0co_7c">
-                <div className="max-w-7xl mx-auto text-center" data-oid="smsy2du">
+            <section className="py-16 px-6" data-oid="42b.gig">
+                <div className="max-w-7xl mx-auto text-center" data-oid="n7o3:7-">
                     <h1
                         className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6"
-                        data-oid="v_ccexk"
+                        data-oid="5zgyr.b"
                     >
                         UDI解决方案
-                        <span className="text-blue-600" data-oid="buj8fqa">
+                        <span className="text-blue-600" data-oid="qu9omti">
                             资源下载中心
                         </span>
                     </h1>
-                    <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-oid="_mp.3xb">
+                    <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto" data-oid="s0d655p">
                         免费获取UDI合规管理相关的技术文档、操作手册、政策解读等专业资料，
                         助力您的企业快速实现合规管理目标
                     </p>
 
                     {/* Search Bar */}
-                    <div className="max-w-md mx-auto mb-8" data-oid="shtjqa0">
-                        <div className="relative" data-oid="ff-.pb7">
+                    <div className="max-w-md mx-auto mb-8" data-oid="rzs6reb">
+                        <div className="relative" data-oid="8ga.flm">
                             <input
                                 type="text"
                                 placeholder="搜索资源..."
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
                                 className="w-full px-4 py-3 pl-12 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                                data-oid="l2-61kd"
+                                data-oid="0:90uxd"
                             />
 
                             <div
                                 className="absolute left-4 top-1/2 transform -translate-y-1/2"
-                                data-oid="8kz3dav"
+                                data-oid="j3azwp1"
                             >
-                                <span className="text-gray-400" data-oid="y7vr76e">
+                                <span className="text-gray-400" data-oid="x.d7b-o">
                                     🔍
                                 </span>
                             </div>
@@ -198,9 +224,9 @@ export default function DownloadPage() {
             </section>
 
             {/* Category Filter */}
-            <section className="py-8 px-6 bg-white border-y border-gray-200" data-oid="qesqfam">
-                <div className="max-w-7xl mx-auto" data-oid="95-m0-n">
-                    <div className="flex flex-wrap justify-center gap-4" data-oid="2lxdpi1">
+            <section className="py-8 px-6 bg-white border-y border-gray-200" data-oid="w9yd7-_">
+                <div className="max-w-7xl mx-auto" data-oid="vl:5r6k">
+                    <div className="flex flex-wrap justify-center gap-4" data-oid="wc3sgf3">
                         {categories.map((category) => (
                             <button
                                 key={category}
@@ -210,7 +236,7 @@ export default function DownloadPage() {
                                         ? 'bg-blue-600 text-white'
                                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                                 }`}
-                                data-oid="sd3fi2i"
+                                data-oid=".3hz39f"
                             >
                                 {category}
                             </button>
@@ -223,30 +249,30 @@ export default function DownloadPage() {
 
             {/* Contact Section */}
 
-            <section className="py-16 px-6" data-oid="32l.q-8">
-                <div className="max-w-7xl mx-auto" data-oid="6x08:r4">
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-oid=":dc7d.8">
+            <section className="py-16 px-6" data-oid="ew5j-lx">
+                <div className="max-w-7xl mx-auto" data-oid="ewsac2i">
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8" data-oid="zmvn8hr">
                         {filteredResources.map((resource) => (
                             <div
                                 key={resource.id}
                                 className="bg-white rounded-2xl p-6 shadow-lg border border-blue-100 hover:shadow-xl transition-all duration-300 group flex flex-col h-full"
-                                data-oid="mpwq1gm"
+                                data-oid="01vd8c0"
                             >
                                 {/* Header Section - Fixed Height */}
                                 <div
                                     className="flex items-start justify-between mb-4 min-h-[60px]"
-                                    data-oid=".kasnik"
+                                    data-oid="-qkvrd."
                                 >
-                                    <div className="text-3xl flex items-center" data-oid="zcbvkjv">
+                                    <div className="text-3xl flex items-center" data-oid=":qz-fae">
                                         {resource.icon}
                                     </div>
                                     <div
                                         className="flex flex-col items-end gap-2"
-                                        data-oid="s0_y49k"
+                                        data-oid="29-:mdn"
                                     >
                                         <span
                                             className="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full whitespace-nowrap"
-                                            data-oid="6_.5d1g"
+                                            data-oid="8d5fc8c"
                                         >
                                             {resource.category}
                                         </span>
@@ -256,7 +282,7 @@ export default function DownloadPage() {
                                                     ? 'bg-green-100 text-green-700'
                                                     : 'bg-purple-100 text-purple-700'
                                             }`}
-                                            data-oid="la77wgu"
+                                            data-oid="maw-i9v"
                                         >
                                             {resource.badge}
                                         </span>
@@ -266,7 +292,7 @@ export default function DownloadPage() {
                                 {/* Title Section - Fixed Height */}
                                 <h3
                                     className="text-xl font-semibold text-gray-900 mb-3 min-h-[56px] flex items-start leading-tight"
-                                    data-oid="j19:sqt"
+                                    data-oid="f1x28jf"
                                 >
                                     {resource.title}
                                 </h3>
@@ -274,7 +300,7 @@ export default function DownloadPage() {
                                 {/* Description Section - Flexible Height */}
                                 <p
                                     className="text-gray-600 mb-6 line-clamp-3 flex-grow"
-                                    data-oid="1jg8283"
+                                    data-oid="ksk28xm"
                                 >
                                     {resource.description}
                                 </p>
@@ -282,18 +308,18 @@ export default function DownloadPage() {
                                 {/* Stats Section - Fixed Height */}
                                 <div
                                     className="flex items-center justify-start text-sm text-gray-500 mb-6 min-h-[20px]"
-                                    data-oid="jdeg2b-"
+                                    data-oid="wseyae0"
                                 >
-                                    <div className="flex items-center gap-4" data-oid="409mcv:">
+                                    <div className="flex items-center gap-4" data-oid=".3waq1e">
                                         <span
                                             className="flex items-center gap-1"
-                                            data-oid="widnoh5"
+                                            data-oid="vx632uj"
                                         >
                                             👥 {resource.accessCount} 次访问
                                         </span>
                                         <span
                                             className="flex items-center gap-1"
-                                            data-oid="km-pw4z"
+                                            data-oid="d:28s6x"
                                         >
                                             {resource.type === 'external'
                                                 ? '🔗 外部链接'
@@ -313,7 +339,7 @@ export default function DownloadPage() {
                                               ? 'bg-green-600 text-white hover:bg-green-700 group-hover:shadow-lg'
                                               : 'bg-blue-600 text-white hover:bg-blue-700 group-hover:shadow-lg'
                                     }`}
-                                    data-oid="88s1si5"
+                                    data-oid="9wgs_75"
                                 >
                                     {downloadedItems.includes(resource.id)
                                         ? '✓ 正在跳转...'
@@ -326,17 +352,17 @@ export default function DownloadPage() {
                     </div>
 
                     {filteredResources.length === 0 && (
-                        <div className="text-center py-16" data-oid="b_8pl8b">
-                            <div className="text-6xl mb-4" data-oid="wu6hc9l">
+                        <div className="text-center py-16" data-oid="-:3352l">
+                            <div className="text-6xl mb-4" data-oid="12fbjo2">
                                 📭
                             </div>
                             <h3
                                 className="text-xl font-semibold text-gray-900 mb-2"
-                                data-oid="j4mdby1"
+                                data-oid="-:gw345"
                             >
                                 未找到相关资源
                             </h3>
-                            <p className="text-gray-600" data-oid="fy:ioiq">
+                            <p className="text-gray-600" data-oid="uzaj9ts">
                                 请尝试其他搜索关键词或选择不同的分类
                             </p>
                         </div>
@@ -345,28 +371,28 @@ export default function DownloadPage() {
             </section>
             <section
                 className="py-16 bg-gradient-to-r from-blue-600 to-indigo-700"
-                data-oid="7sdctyp"
+                data-oid="c0:3qrb"
             >
-                <div className="max-w-4xl mx-auto text-center px-6" data-oid="lk6jv7m">
-                    <h2 className="text-3xl font-bold text-white mb-6" data-oid="2rfs:me">
+                <div className="max-w-4xl mx-auto text-center px-6" data-oid="9.z7p38">
+                    <h2 className="text-3xl font-bold text-white mb-6" data-oid="1p0lcmc">
                         需要更多技术支持？
                     </h2>
-                    <p className="text-xl text-blue-100 mb-8" data-oid="wpzz:5:">
+                    <p className="text-xl text-blue-100 mb-8" data-oid=":gdoje2">
                         我们的专家团队随时为您提供专业的UDI合规管理咨询服务
                     </p>
                     <div
                         className="flex flex-col sm:flex-row gap-4 justify-center"
-                        data-oid="fpy9kdv"
+                        data-oid="xdl2fum"
                     >
                         <button
                             className="px-8 py-4 bg-white text-blue-600 rounded-lg text-lg font-semibold hover:bg-gray-100 transition-colors"
-                            data-oid="12::esz"
+                            data-oid="n-i_g7x"
                         >
                             在线咨询
                         </button>
                         <button
                             className="px-8 py-4 border-2 border-white text-white rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors"
-                            data-oid="vpewm1z"
+                            data-oid="lne0jdl"
                         >
                             预约演示
                         </button>
@@ -375,31 +401,31 @@ export default function DownloadPage() {
             </section>
 
             {/* Footer */}
-            <footer className="bg-gray-900 text-white py-12" data-oid="kzjihl6">
-                <div className="max-w-7xl mx-auto px-6" data-oid=":2ylgn0">
-                    <div className="text-center" data-oid="imw6vt4">
+            <footer className="bg-gray-900 text-white py-12" data-oid="61:3b8z">
+                <div className="max-w-7xl mx-auto px-6" data-oid="zco-8a7">
+                    <div className="text-center" data-oid="v305phe">
                         <div
                             className="flex items-center justify-center space-x-3 mb-4"
-                            data-oid="6k25rv2"
+                            data-oid="uevvl7v"
                         >
                             <Image
                                 src="/logo.png"
-                                alt="南通灵西智码科技有限公司"
+                                alt="南通南联软件有限公司"
                                 width={32}
                                 height={32}
                                 className="w-8 h-8"
-                                data-oid="cg8ulsn"
+                                data-oid="rnxii5a"
                             />
 
-                            <span className="text-lg font-semibold" data-oid="2:picxr">
-                                南通灵西智码科技有限公司
+                            <span className="text-lg font-semibold" data-oid="q9x:uqj">
+                                南通南联软件有限公司
                             </span>
                         </div>
-                        <p className="text-gray-400 mb-4" data-oid="sa3e7wv">
+                        <p className="text-gray-400 mb-4" data-oid="kcsi9ka">
                             全链路UDI合规管理解决方案提供商
                         </p>
-                        <p className="text-gray-500" data-oid="0oqqh22">
-                            © 2025 南通灵西智码科技有限公司. 保留所有权利.
+                        <p className="text-gray-500" data-oid="yq6_-yh">
+                            © 2025 南通南联软件有限公司. 保留所有权利.
                         </p>
                     </div>
                 </div>

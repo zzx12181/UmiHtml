@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 export const metadata: Metadata = {
-    title: '南通灵西智码科技有限公司 - 全链路UDI合规管理专家系统',
+    title: '南通南联软件有限公司 - 全链路UDI合规管理专家系统',
     description:
         '专业的UDI合规管理解决方案，支持申报/下载DI数据，GS1标准兼容，全流程追溯能力，助力医疗器械企业实现合规管理',
     icons: {
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
     return (
-        <html lang="en" data-oid="gk.odii">
-            <body className="" data-oid="u:mfgcj">
+        <html lang="en" data-oid="1t:w:3p">
+            <body className="" data-oid="btx1lb8">
                 {children}
             </body>
         </html>

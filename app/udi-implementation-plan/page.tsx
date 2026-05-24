@@ -31,45 +31,45 @@ export default function UDIImplementationPlan() {
     };
 
     return (
-        <div className="min-h-screen bg-gray-50" data-oid="kc2bhro">
+        <div className="min-h-screen bg-gray-50" data-oid="m6::orr">
             {/* Header */}
             <header
                 className="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50"
-                data-oid="2gbv4:o"
+                data-oid="tt3mwht"
             >
-                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="4gm_9zh">
-                    <div className="flex justify-between items-center" data-oid=".yvq5:8">
-                        <div className="flex items-center space-x-3" data-oid="yjick1e">
+                <div className="max-w-7xl mx-auto px-6 py-4" data-oid="036e7ga">
+                    <div className="flex justify-between items-center" data-oid="3h4c81h">
+                        <div className="flex items-center space-x-3" data-oid=":hki_mb">
                             <Link
                                 href="/"
                                 className="flex items-center space-x-3"
-                                data-oid="n-.kqni"
+                                data-oid="3s9t83h"
                             >
                                 <Image
                                     src="/logo.png"
-                                    alt="南通灵西智码科技有限公司"
+                                    alt="南通南联软件有限公司"
                                     width={40}
                                     height={40}
                                     className="w-10 h-10"
-                                    data-oid="2:..4cn"
+                                    data-oid=":lowob."
                                 />
 
                                 <span
                                     className="text-xl font-semibold text-gray-800"
-                                    data-oid="a246pk8"
+                                    data-oid="ibg99xl"
                                 >
-                                    南通灵西智码科技有限公司
+                                    南通南联软件有限公司
                                 </span>
                             </Link>
                         </div>
-                        <div className="flex items-center space-x-4" data-oid="ea:-f44">
-                            <span className="text-sm text-gray-600" data-oid="y58nj.t">
+                        <div className="flex items-center space-x-4" data-oid="ecv6zo:">
+                            <span className="text-sm text-gray-600" data-oid="29-ac31">
                                 UDI实施方案模板
                             </span>
                             <Link
                                 href="/"
                                 className="px-4 py-2 text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 transition-colors"
-                                data-oid="2d24.n."
+                                data-oid=".zrecw9"
                             >
                                 返回首页
                             </Link>
@@ -78,22 +78,22 @@ export default function UDIImplementationPlan() {
                 </div>
             </header>
 
-            <div className="max-w-7xl mx-auto px-6 py-8" data-oid="0nqn3x6">
-                <div className="grid lg:grid-cols-4 gap-8" data-oid="gr41ywg">
+            <div className="max-w-7xl mx-auto px-6 py-8" data-oid="iyxkqtt">
+                <div className="grid lg:grid-cols-4 gap-8" data-oid="_pd164q">
                     {/* Sidebar Navigation */}
-                    <div className="lg:col-span-1" data-oid="uwkh51o">
+                    <div className="lg:col-span-1" data-oid="3o:omr_">
                         <div
                             className="bg-white rounded-lg shadow-sm border border-gray-200 sticky top-24"
-                            data-oid="3xn5s6u"
+                            data-oid="497e9ed"
                         >
-                            <div className="p-6" data-oid="fjhco7-">
+                            <div className="p-6" data-oid="u5hoapa">
                                 <h3
                                     className="text-lg font-semibold text-gray-900 mb-4"
-                                    data-oid="u3_2gv-"
+                                    data-oid="g8k0:2l"
                                 >
                                     目录导航
                                 </h3>
-                                <nav className="space-y-2" data-oid="ivofym_">
+                                <nav className="space-y-2" data-oid="1poqooj">
                                     {sections.map((section) => (
                                         <button
                                             key={section.id}
@@ -103,10 +103,10 @@ export default function UDIImplementationPlan() {
                                                     ? 'bg-blue-50 text-blue-700 border border-blue-200'
                                                     : 'text-gray-600 hover:bg-gray-50'
                                             }`}
-                                            data-oid="9btos-b"
+                                            data-oid="z1pn6dj"
                                         >
-                                            <span data-oid=".ioh30g">{section.icon}</span>
-                                            <span data-oid="1a53uv4">{section.title}</span>
+                                            <span data-oid="j8o97xa">{section.icon}</span>
+                                            <span data-oid="puel2_4">{section.title}</span>
                                         </button>
                                     ))}
                                 </nav>
@@ -115,152 +115,152 @@ export default function UDIImplementationPlan() {
                     </div>
 
                     {/* Main Content */}
-                    <div className="lg:col-span-3" data-oid="fr8.5ah">
+                    <div className="lg:col-span-3" data-oid="idhfoj6">
                         <div
                             className="bg-white rounded-lg shadow-sm border border-gray-200"
-                            data-oid="at7hu8o"
+                            data-oid="6-j1v-1"
                         >
                             {/* Document Header */}
                             <div
                                 className="p-8 border-b border-gray-200 bg-gradient-to-r from-blue-50 to-indigo-50"
-                                data-oid="vea1wmd"
+                                data-oid="sn:srv6"
                             >
                                 <h1
                                     className="text-3xl font-bold text-gray-900 mb-4"
-                                    data-oid="rmexr::"
+                                    data-oid="4_kshqn"
                                 >
                                     医疗器械UDI实施方案模板
                                 </h1>
                                 <div
                                     className="grid md:grid-cols-2 gap-4 text-sm text-gray-600"
-                                    data-oid="49oyyku"
+                                    data-oid="oef1844"
                                 >
-                                    <div data-oid="gzx74nd">
-                                        <p data-oid="0_riczp">
-                                            <strong data-oid=".h6wgi-">文档版本：</strong> v3.0
+                                    <div data-oid="89:35bk">
+                                        <p data-oid="3wt56a7">
+                                            <strong data-oid="dih_y0a">文档版本：</strong> v3.0
                                         </p>
-                                        <p data-oid="2asm3r3">
-                                            <strong data-oid="xenikuk">编制单位：</strong>{' '}
-                                            南通灵西智码科技有限公司
+                                        <p data-oid="8rov6b1">
+                                            <strong data-oid="lls:v7_">编制单位：</strong>{' '}
+                                            南通南联软件有限公司
                                         </p>
                                     </div>
-                                    <div data-oid="ca:fdur">
-                                        <p data-oid="1xo_8xq">
-                                            <strong data-oid="-2luoxb">编制日期：</strong> 2025年1月
+                                    <div data-oid="0dzu:mw">
+                                        <p data-oid="k3iiao7">
+                                            <strong data-oid="sfqxg8h">编制日期：</strong> 2025年1月
                                         </p>
-                                        <p data-oid="pibq5ag">
-                                            <strong data-oid="zlb_7fd">适用范围：</strong>{' '}
+                                        <p data-oid="xtwb5qa">
+                                            <strong data-oid="y:-8-fq">适用范围：</strong>{' '}
                                             医疗器械生产企业UDI合规实施
                                         </p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div className="p-8 space-y-12" data-oid="9vm2p.t">
+                            <div className="p-8 space-y-12" data-oid="95r0e8t">
                                 {/* 1. 项目概述 */}
-                                <section id="overview" className="scroll-mt-24" data-oid="ybvc_pi">
+                                <section id="overview" className="scroll-mt-24" data-oid="8k4vyoq">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="kf3s.lw"
+                                        data-oid="-4_m_ka"
                                     >
-                                        <span className="mr-3" data-oid="7-wnb.z">
+                                        <span className="mr-3" data-oid="w4pe699">
                                             📋
                                         </span>
                                         1. 项目概述
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="nn11dun">
-                                        <div data-oid="quu40u_">
+                                    <div className="space-y-6" data-oid="s:_.yl0">
+                                        <div data-oid="d9sm:zu">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="wshcm:l"
+                                                data-oid="pppz.4m"
                                             >
                                                 1.1 项目背景
                                             </h3>
                                             <p
                                                 className="text-gray-600 leading-relaxed"
-                                                data-oid="l_fy_lv"
+                                                data-oid="8deb70_"
                                             >
                                                 根据国家药品监督管理局《医疗器械唯一标识系统规则》（国家药监局令第53号）和相关配套文件要求，
                                                 医疗器械生产企业需在规定时间内完成UDI系统实施，实现医疗器械全生命周期追溯管理。
                                             </p>
                                         </div>
 
-                                        <div data-oid="oenbf.a">
+                                        <div data-oid="efd:w42">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="dm.p35:"
+                                                data-oid="ktz1a.2"
                                             >
                                                 1.2 项目目标
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-2 gap-4"
-                                                data-oid="ipw_.x9"
+                                                data-oid="yv_te0."
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="lx8vgme"
+                                                    data-oid="cqoai9r"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-2"
-                                                        data-oid="xtlk.25"
+                                                        data-oid="11gnnpd"
                                                     >
                                                         合规目标
                                                     </h4>
                                                     <p
                                                         className="text-blue-700 text-sm"
-                                                        data-oid="cva85:e"
+                                                        data-oid="7houeb-"
                                                     >
                                                         满足国家药监局UDI法规要求
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="opdwk8x"
+                                                    data-oid="tkd4_lg"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-2"
-                                                        data-oid="lrl.mzn"
+                                                        data-oid="j-lcar7"
                                                     >
                                                         管理目标
                                                     </h4>
                                                     <p
                                                         className="text-green-700 text-sm"
-                                                        data-oid="72l1aq0"
+                                                        data-oid="-o5rx5h"
                                                     >
                                                         建立完善的产品追溯体系
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                    data-oid="ygj3vyl"
+                                                    data-oid="_x4qu6h"
                                                 >
                                                     <h4
                                                         className="font-medium text-purple-900 mb-2"
-                                                        data-oid="-ntercq"
+                                                        data-oid="-b8txhy"
                                                     >
                                                         效率目标
                                                     </h4>
                                                     <p
                                                         className="text-purple-700 text-sm"
-                                                        data-oid="7oso55o"
+                                                        data-oid="ux8jbj1"
                                                     >
                                                         提升供应链管理效率
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-orange-50 p-4 rounded-lg border border-orange-200"
-                                                    data-oid=":sgdvw-"
+                                                    data-oid="c1og.qw"
                                                 >
                                                     <h4
                                                         className="font-medium text-orange-900 mb-2"
-                                                        data-oid="cyk9crg"
+                                                        data-oid="srs5fr3"
                                                     >
                                                         质量目标
                                                     </h4>
                                                     <p
                                                         className="text-orange-700 text-sm"
-                                                        data-oid="jz3iiki"
+                                                        data-oid="ji5e0eg"
                                                     >
                                                         增强产品质量控制能力
                                                     </p>
@@ -268,14 +268,14 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="8b34o_0">
+                                        <div data-oid="tc3yjxi">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="n5s9:-j"
+                                                data-oid="g6.c27r"
                                             >
                                                 1.3 实施原则
                                             </h3>
-                                            <div className="space-y-3" data-oid="huw:cyp">
+                                            <div className="space-y-3" data-oid="_to.juf">
                                                 {[
                                                     { title: '合规性', desc: '严格遵循法规要求' },
                                                     { title: '系统性', desc: '全流程统一规划' },
@@ -285,21 +285,21 @@ export default function UDIImplementationPlan() {
                                                     <div
                                                         key={index}
                                                         className="flex items-center space-x-3"
-                                                        data-oid="3lrm4ey"
+                                                        data-oid="bygv95w"
                                                     >
                                                         <div
                                                             className="w-2 h-2 bg-blue-600 rounded-full"
-                                                            data-oid="_mv0g04"
+                                                            data-oid="1tswdxw"
                                                         ></div>
                                                         <span
                                                             className="font-medium text-gray-800"
-                                                            data-oid="r7b3eq4"
+                                                            data-oid="_a1cvqq"
                                                         >
                                                             {principle.title}：
                                                         </span>
                                                         <span
                                                             className="text-gray-600"
-                                                            data-oid="ewxexp_"
+                                                            data-oid="4odipk."
                                                         >
                                                             {principle.desc}
                                                         </span>
@@ -314,162 +314,162 @@ export default function UDIImplementationPlan() {
                                 <section
                                     id="objectives"
                                     className="scroll-mt-24"
-                                    data-oid="pu9cwm4"
+                                    data-oid="plmpc5t"
                                 >
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="dup:m7z"
+                                        data-oid="pqbpu3b"
                                     >
-                                        <span className="mr-3" data-oid="_107f7t">
+                                        <span className="mr-3" data-oid="-0liyl3">
                                             🎯
                                         </span>
                                         2. 实施目标与范围
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="b3.fb5j">
-                                        <div data-oid="7_m:9u8">
+                                    <div className="space-y-6" data-oid="rf0rf6o">
+                                        <div data-oid="_r9nfy7">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="dx0i6a_"
+                                                data-oid="979j-si"
                                             >
                                                 2.1 总体目标
                                             </h3>
-                                            <p className="text-gray-600 mb-4" data-oid="g_uf8n5">
+                                            <p className="text-gray-600 mb-4" data-oid="kz2:ll7">
                                                 建立符合法规要求的UDI系统，实现：
                                             </p>
                                             <ul
                                                 className="space-y-2 text-gray-600"
-                                                data-oid="d5skie5"
+                                                data-oid="be8b8qa"
                                             >
                                                 <li
                                                     className="flex items-start space-x-2"
-                                                    data-oid="vj51x1w"
+                                                    data-oid=".4sw8gl"
                                                 >
                                                     <span
                                                         className="text-blue-600 mt-1"
-                                                        data-oid="8ii3jxw"
+                                                        data-oid="g7p0w:9"
                                                     >
                                                         •
                                                     </span>
-                                                    <span data-oid="nqvyza1">
+                                                    <span data-oid="wmmi9ze">
                                                         产品唯一标识的生成、赋予和管理
                                                     </span>
                                                 </li>
                                                 <li
                                                     className="flex items-start space-x-2"
-                                                    data-oid=":tl5ysy"
+                                                    data-oid="qo.w.wz"
                                                 >
                                                     <span
                                                         className="text-blue-600 mt-1"
-                                                        data-oid="xs80:-4"
+                                                        data-oid="txm.5:x"
                                                     >
                                                         •
                                                     </span>
-                                                    <span data-oid="jdd7ctc">
+                                                    <span data-oid="2geov-b">
                                                         UDI数据库的建立和维护
                                                     </span>
                                                 </li>
                                                 <li
                                                     className="flex items-start space-x-2"
-                                                    data-oid="4eqxobe"
+                                                    data-oid="15mnyeg"
                                                 >
                                                     <span
                                                         className="text-blue-600 mt-1"
-                                                        data-oid="7s:_zj:"
+                                                        data-oid="3i.hsii"
                                                     >
                                                         •
                                                     </span>
-                                                    <span data-oid="ika611i">
+                                                    <span data-oid="c-e:ugv">
                                                         产品追溯体系的完善
                                                     </span>
                                                 </li>
                                                 <li
                                                     className="flex items-start space-x-2"
-                                                    data-oid="i:l:wf1"
+                                                    data-oid="2:.y2tl"
                                                 >
                                                     <span
                                                         className="text-blue-600 mt-1"
-                                                        data-oid="q0fsd0j"
+                                                        data-oid="_uvsn34"
                                                     >
                                                         •
                                                     </span>
-                                                    <span data-oid="z.6_zz3">
+                                                    <span data-oid="d8cis_1">
                                                         供应链各环节的信息互联互通
                                                     </span>
                                                 </li>
                                             </ul>
                                         </div>
 
-                                        <div data-oid="h_:ji8r">
+                                        <div data-oid="h7tu:o2">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="d0o2888"
+                                                data-oid="iofwkjj"
                                             >
                                                 2.2 实施范围
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="o0an7k7"
+                                                data-oid="-w762xx"
                                             >
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="auofif_"
+                                                    data-oid="i07xkwg"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="b9gg6f4"
+                                                        data-oid="f:7ufis"
                                                     >
                                                         产品范围
                                                     </h4>
                                                     <ul
                                                         className="space-y-1 text-sm text-gray-600"
-                                                        data-oid="91sjmwt"
+                                                        data-oid="fpzk1ox"
                                                     >
-                                                        <li data-oid="31cihwo">• 第三类医疗器械</li>
-                                                        <li data-oid="knrnqp:">• 第二类医疗器械</li>
-                                                        <li data-oid="zqqdlq_">• 第一类医疗器械</li>
+                                                        <li data-oid="xe99q6z">• 第三类医疗器械</li>
+                                                        <li data-oid="czk2yf4">• 第二类医疗器械</li>
+                                                        <li data-oid="wm2zz-1">• 第一类医疗器械</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="8416m_e"
+                                                    data-oid="qgfakqr"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="bs.frll"
+                                                        data-oid="wom-s6z"
                                                     >
                                                         业务范围
                                                     </h4>
                                                     <ul
                                                         className="space-y-1 text-sm text-gray-600"
-                                                        data-oid="it3ygol"
+                                                        data-oid="svsr96q"
                                                     >
-                                                        <li data-oid="rqa9inp">• 产品注册管理</li>
-                                                        <li data-oid="xv2jszb">• 生产过程管理</li>
-                                                        <li data-oid="k-zhr-m">• 质量管理</li>
-                                                        <li data-oid="v3aleok">• 销售管理</li>
-                                                        <li data-oid="133l4lg">• 售后服务管理</li>
+                                                        <li data-oid="pxk_og:">• 产品注册管理</li>
+                                                        <li data-oid="5t0-1e3">• 生产过程管理</li>
+                                                        <li data-oid="d2:21d_">• 质量管理</li>
+                                                        <li data-oid="gx2f8mn">• 销售管理</li>
+                                                        <li data-oid="5ivzgfm">• 售后服务管理</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="r1.g40l"
+                                                    data-oid="4anrdzu"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="xlaf:7q"
+                                                        data-oid="cyv_3ov"
                                                     >
                                                         系统范围
                                                     </h4>
                                                     <ul
                                                         className="space-y-1 text-sm text-gray-600"
-                                                        data-oid="qkuw_ak"
+                                                        data-oid="3_ldmpi"
                                                     >
-                                                        <li data-oid="12l6-9a">• UDI编码系统</li>
-                                                        <li data-oid="p2nx1ys">• 生产管理系统</li>
-                                                        <li data-oid="dxtr33-">• 质量管理系统</li>
-                                                        <li data-oid="itph_o-">• 仓储管理系统</li>
-                                                        <li data-oid="svan-5y">• 销售管理系统</li>
+                                                        <li data-oid="cgkn.4b">• UDI编码系统</li>
+                                                        <li data-oid="qwcxygo">• 生产管理系统</li>
+                                                        <li data-oid="b0h68ii">• 质量管理系统</li>
+                                                        <li data-oid="ml4paw6">• 仓储管理系统</li>
+                                                        <li data-oid="-puoao2">• 销售管理系统</li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -481,51 +481,51 @@ export default function UDIImplementationPlan() {
                                 <section
                                     id="regulations"
                                     className="scroll-mt-24"
-                                    data-oid="uo4:6r0"
+                                    data-oid="gb8i4r8"
                                 >
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="206t0qr"
+                                        data-oid="ty8lkxk"
                                     >
-                                        <span className="mr-3" data-oid="j4qd6x2">
+                                        <span className="mr-3" data-oid="5tn:70j">
                                             📜
                                         </span>
                                         3. 法规要求分析
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="srpji-c">
-                                        <div data-oid="4mcwppi">
+                                    <div className="space-y-6" data-oid="v2bzm8x">
+                                        <div data-oid="0svpo.p">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="hn4lkx8"
+                                                data-oid="fdc5zbr"
                                             >
                                                 3.1 核心法规文件
                                             </h3>
-                                            <div className="overflow-x-auto" data-oid="-y::tj5">
+                                            <div className="overflow-x-auto" data-oid="-qnt2wm">
                                                 <table
                                                     className="w-full border border-gray-200 rounded-lg"
-                                                    data-oid="g-ziy6:"
+                                                    data-oid="9mbwfkx"
                                                 >
                                                     <thead
                                                         className="bg-gray-50"
-                                                        data-oid="812kgg1"
+                                                        data-oid="n46:he8"
                                                     >
-                                                        <tr data-oid="f508602">
+                                                        <tr data-oid="_n.tjpt">
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900 border-b"
-                                                                data-oid=".bpcicd"
+                                                                data-oid="bzrc75u"
                                                             >
                                                                 法规文件
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900 border-b"
-                                                                data-oid="crprmb2"
+                                                                data-oid="a3rh6i2"
                                                             >
                                                                 发布机构
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900 border-b"
-                                                                data-oid="ewvnthz"
+                                                                data-oid="qcp42s0"
                                                             >
                                                                 主要内容
                                                             </th>
@@ -533,64 +533,64 @@ export default function UDIImplementationPlan() {
                                                     </thead>
                                                     <tbody
                                                         className="divide-y divide-gray-200"
-                                                        data-oid="6sugxvz"
+                                                        data-oid="-j2t68n"
                                                     >
-                                                        <tr data-oid="49-yim-">
+                                                        <tr data-oid="d6w.5ij">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="x3u3bhh"
+                                                                data-oid="y_.ceoy"
                                                             >
                                                                 《医疗器械唯一标识系统规则》
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="7v:283."
+                                                                data-oid="yxvif:e"
                                                             >
                                                                 国家药监局
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="w:gm61e"
+                                                                data-oid="3k8r679"
                                                             >
                                                                 UDI系统基本要求
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid=":fv.ocn">
+                                                        <tr data-oid="_guc-qx">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="rdnfxbb"
+                                                                data-oid="s:v3qiy"
                                                             >
                                                                 《医疗器械唯一标识数据库基本数据集》
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid=":l-0.8q"
+                                                                data-oid="8fk5_29"
                                                             >
                                                                 国家药监局
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="6ze2:8g"
+                                                                data-oid="zeov3he"
                                                             >
                                                                 数据要求规范
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="-al99eb">
+                                                        <tr data-oid="xn99q4k">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="byxq2:w"
+                                                                data-oid="7yctf-s"
                                                             >
                                                                 《医疗器械唯一标识系统试点工作方案》
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="t5bi5-k"
+                                                                data-oid="mul5.n2"
                                                             >
                                                                 国家药监局
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="e:.al6o"
+                                                                data-oid="eo-j6c6"
                                                             >
                                                                 试点实施指导
                                                             </td>
@@ -600,83 +600,83 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="6ppl27r">
+                                        <div data-oid="-vxahb4">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="tqt25d7"
+                                                data-oid="7drqzau"
                                             >
                                                 3.2 关键要求解读
                                             </h3>
-                                            <div className="space-y-4" data-oid="0bbmr9h">
+                                            <div className="space-y-4" data-oid="ojtakw:">
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="3d-.ev9"
+                                                    data-oid="4vjp2jd"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-2"
-                                                        data-oid="klyp3fm"
+                                                        data-oid="od6556w"
                                                     >
                                                         UDI码制要求
                                                     </h4>
                                                     <ul
                                                         className="text-blue-700 text-sm space-y-1"
-                                                        data-oid="abt33.y"
+                                                        data-oid="tm.z4nd"
                                                     >
-                                                        <li data-oid="ixl6:cl">
+                                                        <li data-oid="83._n73">
                                                             • 产品标识（DI）：唯一且稳定
                                                         </li>
-                                                        <li data-oid="vjbhfoc">
+                                                        <li data-oid="9g5ze:h">
                                                             • 生产标识（PI）：可变信息
                                                         </li>
-                                                        <li data-oid="-h3duo0">
+                                                        <li data-oid="l_.k4v7">
                                                             • 编码机构：GS1、HIBC、ICCBBA
                                                         </li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="haxukro"
+                                                    data-oid="p6n_hkc"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-2"
-                                                        data-oid="54xt88l"
+                                                        data-oid=":42d::z"
                                                     >
                                                         时间节点要求
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="07l4p.4"
+                                                        data-oid="zg.-1j-"
                                                     >
-                                                        <li data-oid="_j4q46p">
+                                                        <li data-oid="a842.x9">
                                                             • 第三类医疗器械：2021年1月1日起
                                                         </li>
-                                                        <li data-oid="5lzsdvq">
+                                                        <li data-oid="95.kh6e">
                                                             • 第二类医疗器械：2022年6月1日起
                                                         </li>
-                                                        <li data-oid="megz-x-">
+                                                        <li data-oid=":h2uy40">
                                                             • 第一类医疗器械：2023年6月1日起
                                                         </li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                    data-oid="q0bj0o:"
+                                                    data-oid="elinnm5"
                                                 >
                                                     <h4
                                                         className="font-medium text-purple-900 mb-2"
-                                                        data-oid="mi.4fi8"
+                                                        data-oid="0f5_qli"
                                                     >
                                                         标识载体要求
                                                     </h4>
                                                     <ul
                                                         className="text-purple-700 text-sm space-y-1"
-                                                        data-oid=".5vwrqg"
+                                                        data-oid="x4d944y"
                                                     >
-                                                        <li data-oid="q85x8vk">• 人工可读形式</li>
-                                                        <li data-oid="sr4yw3h">
+                                                        <li data-oid="ysmkrot">• 人工可读形式</li>
+                                                        <li data-oid="38ii575">
                                                             • 机器可读形式（条形码/二维码）
                                                         </li>
-                                                        <li data-oid="5l9870q">
+                                                        <li data-oid="k.0d06.">
                                                             • 载体选择与产品特性匹配
                                                         </li>
                                                     </ul>
@@ -687,110 +687,110 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 4. 现状调研与差距分析 */}
-                                <section id="analysis" className="scroll-mt-24" data-oid="fcoe0p5">
+                                <section id="analysis" className="scroll-mt-24" data-oid="drbhp_2">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="::k6459"
+                                        data-oid="rdalyhh"
                                     >
-                                        <span className="mr-3" data-oid="ni13kay">
+                                        <span className="mr-3" data-oid="7z5w0yz">
                                             🔍
                                         </span>
                                         4. 现状调研与差距分析
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="-dmep62">
-                                        <div data-oid="89ln1_v">
+                                    <div className="space-y-6" data-oid="v4id92_">
+                                        <div data-oid="taz-t::">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="8k0-y5r"
+                                                data-oid="h6a1xgs"
                                             >
                                                 4.1 现状调研
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="i0qd:bl"
+                                                data-oid="g536bpo"
                                             >
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="azcc38k"
+                                                    data-oid="bq6:1e."
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="m1s6_4z"
+                                                        data-oid="us0pcg8"
                                                     >
                                                         产品情况调研
                                                     </h4>
                                                     <div
                                                         className="space-y-2 text-sm text-gray-600"
-                                                        data-oid="ie-g-h6"
+                                                        data-oid="f:3hu9j"
                                                     >
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="l5hty0y"
+                                                            data-oid="x2k-_h-"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="d96z83-"
+                                                                data-oid="-jiwa0."
                                                             />
 
-                                                            <span data-oid="8zen0i3">
+                                                            <span data-oid="9ognji.">
                                                                 产品注册证清单
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="wsey37q"
+                                                            data-oid="isvu35h"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="1rmhk5c"
+                                                                data-oid="sdrqsyl"
                                                             />
 
-                                                            <span data-oid="-:bmo.d">
+                                                            <span data-oid="h-nlkhl">
                                                                 产品技术要求
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="7jbwp_i"
+                                                            data-oid="v:udlx:"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="tjti:pl"
+                                                                data-oid="qzhc8tb"
                                                             />
 
-                                                            <span data-oid="06rrqcz">
+                                                            <span data-oid="cl3fdrz">
                                                                 现有编码体系
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="trwxhlm"
+                                                            data-oid="g2oukts"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="5jfym75"
+                                                                data-oid="v_w:4cs"
                                                             />
 
-                                                            <span data-oid="sozpu9:">
+                                                            <span data-oid="a_2hq_c">
                                                                 包装标识现状
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="sj9sav8"
+                                                            data-oid="vdlsnr0"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="aifoiu0"
+                                                                data-oid="xep2mqs"
                                                             />
 
-                                                            <span data-oid="-dob:_4">
+                                                            <span data-oid="eym_o:z">
                                                                 生产工艺流程
                                                             </span>
                                                         </div>
@@ -798,85 +798,85 @@ export default function UDIImplementationPlan() {
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="7903232"
+                                                    data-oid="3:i.:x7"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="groz-93"
+                                                        data-oid="cfhg-:f"
                                                     >
                                                         信息系统调研
                                                     </h4>
                                                     <div
                                                         className="space-y-2 text-sm text-gray-600"
-                                                        data-oid="d979y75"
+                                                        data-oid="jeoub3h"
                                                     >
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="cuc_l8e"
+                                                            data-oid="k5s4v3e"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="j1ldbxs"
+                                                                data-oid=".2:-lc7"
                                                             />
 
-                                                            <span data-oid="1j5e-.1">
+                                                            <span data-oid="qklah5d">
                                                                 ERP系统现状
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="_y:9:qm"
+                                                            data-oid="547yhei"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="0u82ifd"
+                                                                data-oid="tjzjsap"
                                                             />
 
-                                                            <span data-oid="moaip-c">
+                                                            <span data-oid="53o8vb:">
                                                                 生产管理系统
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="7s7i_8n"
+                                                            data-oid="3f5k._y"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="db-:fo5"
+                                                                data-oid="uc0s7d7"
                                                             />
 
-                                                            <span data-oid="pxn7-10">
+                                                            <span data-oid="d9ypt0o">
                                                                 质量管理系统
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="0e-15sz"
+                                                            data-oid="_-k0e7:"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="z4j_x3p"
+                                                                data-oid="jfkh.-5"
                                                             />
 
-                                                            <span data-oid="xeek6j8">
+                                                            <span data-oid="s.kgsme">
                                                                 仓储管理系统
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="2v40hmh"
+                                                            data-oid="l-l:__."
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="x5e634."
+                                                                data-oid="-7iiftz"
                                                             />
 
-                                                            <span data-oid="imojrph">
+                                                            <span data-oid="67oh3gu">
                                                                 数据接口能力
                                                             </span>
                                                         </div>
@@ -884,132 +884,132 @@ export default function UDIImplementationPlan() {
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid=":jgj8:z"
+                                                    data-oid="yxhf77t"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="y_67dwf"
+                                                        data-oid="en5khkv"
                                                     >
                                                         组织管理调研
                                                     </h4>
                                                     <div
                                                         className="space-y-2 text-sm text-gray-600"
-                                                        data-oid="wbl8q.k"
+                                                        data-oid="2mt0_8o"
                                                     >
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="6e5t0m0"
+                                                            data-oid="dgv-8.u"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="tjuzp.6"
+                                                                data-oid="ldbnmhj"
                                                             />
 
-                                                            <span data-oid="wwr-2oy">组织架构</span>
+                                                            <span data-oid="vf0xa-v">组织架构</span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="bkif1eb"
+                                                            data-oid="e1marof"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="d75_v16"
+                                                                data-oid="0_p1:r:"
                                                             />
 
-                                                            <span data-oid="r29jy_y">人员配置</span>
+                                                            <span data-oid="5fsvkbx">人员配置</span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="n4u11dc"
+                                                            data-oid="qul7i_3"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="1u:i-1i"
+                                                                data-oid="rwvextn"
                                                             />
 
-                                                            <span data-oid="cr5rmba">管理制度</span>
+                                                            <span data-oid="m7b7h4q">管理制度</span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="_yqdtun"
+                                                            data-oid="glh1ft0"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="6vf6eu6"
+                                                                data-oid="2z8953e"
                                                             />
 
-                                                            <span data-oid="ov26u2v">操作流程</span>
+                                                            <span data-oid="33zfzvf">操作流程</span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="pvo3lye"
+                                                            data-oid="6tiwy71"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="ap84gf5"
+                                                                data-oid=".4nrp:d"
                                                             />
 
-                                                            <span data-oid="e-093ca">培训需求</span>
+                                                            <span data-oid="o:_hw-b">培训需求</span>
                                                         </div>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
 
-                                        <div data-oid="tc0h32f">
+                                        <div data-oid="7wz-8aj">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="6_ml-gu"
+                                                data-oid="y-7c5u_"
                                             >
                                                 4.2 差距分析
                                             </h3>
-                                            <div className="space-y-4" data-oid="q3or4.r">
-                                                <div data-oid="ggf-trt">
+                                            <div className="space-y-4" data-oid="4pac1uu">
+                                                <div data-oid="yd9wvzc">
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="g4sdp4i"
+                                                        data-oid="wgzc9s_"
                                                     >
                                                         技术差距
                                                     </h4>
                                                     <div
                                                         className="overflow-x-auto"
-                                                        data-oid="036z0r0"
+                                                        data-oid="u:32-sa"
                                                     >
                                                         <table
                                                             className="w-full border border-gray-200 rounded-lg"
-                                                            data-oid="_pvj_9j"
+                                                            data-oid="0eu.uap"
                                                         >
                                                             <thead
                                                                 className="bg-gray-50"
-                                                                data-oid="iie72_p"
+                                                                data-oid="vms6n7o"
                                                             >
-                                                                <tr data-oid="ac1:mxw">
+                                                                <tr data-oid="8ruf7lf">
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="maz--:m"
+                                                                        data-oid="2lllc::"
                                                                     >
                                                                         现状
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="8t.iql3"
+                                                                        data-oid="jvap5j_"
                                                                     >
                                                                         目标要求
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="c_m.12b"
+                                                                        data-oid="3ejan0r"
                                                                     >
                                                                         差距
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="uifdr.w"
+                                                                        data-oid="9.uo9sk"
                                                                     >
                                                                         改进措施
                                                                     </th>
@@ -1017,82 +1017,82 @@ export default function UDIImplementationPlan() {
                                                             </thead>
                                                             <tbody
                                                                 className="divide-y divide-gray-200"
-                                                                data-oid="dgze3ha"
+                                                                data-oid=".o:q73f"
                                                             >
-                                                                <tr data-oid="dwd1l6t">
+                                                                <tr data-oid="s_e2hm7">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="7w:6j0n"
+                                                                        data-oid="26tis7y"
                                                                     >
                                                                         内部编码体系
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="h9vrn9q"
+                                                                        data-oid="prg1ne0"
                                                                     >
                                                                         UDI标准编码
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid="f-j5xdt"
+                                                                        data-oid=".pwlmbk"
                                                                     >
                                                                         编码规则不符合
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="-_skbdo"
+                                                                        data-oid="hquk5.-"
                                                                     >
                                                                         重新设计编码体系
                                                                     </td>
                                                                 </tr>
-                                                                <tr data-oid="efc_lcb">
+                                                                <tr data-oid="zlp9s4-">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="3d7a460"
+                                                                        data-oid="di2mhfy"
                                                                     >
                                                                         手工标识
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="_t:jnzm"
+                                                                        data-oid="y37_le-"
                                                                     >
                                                                         自动化标识
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid=":oioxiq"
+                                                                        data-oid="4c8t:rg"
                                                                     >
                                                                         缺乏自动化设备
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="5ydm8le"
+                                                                        data-oid="7etkgzu"
                                                                     >
                                                                         采购标识设备
                                                                     </td>
                                                                 </tr>
-                                                                <tr data-oid="31qm9jp">
+                                                                <tr data-oid="6vg.fd-">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="y4:1qrc"
+                                                                        data-oid="5b7n7:l"
                                                                     >
                                                                         独立系统
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-600"
-                                                                        data-oid="fo3jp12"
+                                                                        data-oid="u3lsmgi"
                                                                     >
                                                                         集成系统
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid="p0y7xxr"
+                                                                        data-oid="4.lzjrs"
                                                                     >
                                                                         系统间缺乏集成
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="t57bra_"
+                                                                        data-oid="8f_g9h2"
                                                                     >
                                                                         开发接口程序
                                                                     </td>
@@ -1107,78 +1107,78 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 5. 实施策略与方案 */}
-                                <section id="strategy" className="scroll-mt-24" data-oid="sqk-ux4">
+                                <section id="strategy" className="scroll-mt-24" data-oid="-pnrmhp">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="iuhygn5"
+                                        data-oid="_:70vm3"
                                     >
-                                        <span className="mr-3" data-oid="qply-a8">
+                                        <span className="mr-3" data-oid="tx8528p">
                                             📊
                                         </span>
                                         5. 实施策略与方案
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="vk9grxi">
-                                        <div data-oid="r.jmmwt">
+                                    <div className="space-y-6" data-oid="unv6kkb">
+                                        <div data-oid="j-k.5qu">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="wkt.1zd"
+                                                data-oid="rtrtt-."
                                             >
                                                 5.1 实施策略
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="0:jb0su"
+                                                data-oid="c93i3rp"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="ckm5vv_"
+                                                    data-oid="sdkl.at"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-3"
-                                                        data-oid="hkz0t3n"
+                                                        data-oid="4w6imh9"
                                                     >
                                                         分阶段实施
                                                     </h4>
                                                     <ul
                                                         className="text-blue-700 text-sm space-y-1"
-                                                        data-oid="rd15u_9"
+                                                        data-oid="hfg57z_"
                                                     >
-                                                        <li data-oid="jmeyy4l">
+                                                        <li data-oid="::f668k">
                                                             • 第一阶段：基础建设（3个月）
                                                         </li>
-                                                        <li data-oid="arh8hsj">
+                                                        <li data-oid="7fewisg">
                                                             • 第二阶段：试点实施（2个月）
                                                         </li>
-                                                        <li data-oid="tmobl2l">
+                                                        <li data-oid="wemwy1-">
                                                             • 第三阶段：全面推广（3个月）
                                                         </li>
-                                                        <li data-oid="h:w3acw">
+                                                        <li data-oid="k1qf0qy">
                                                             • 第四阶段：优化完善（2个月）
                                                         </li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="2sdp8mc"
+                                                    data-oid="8inhzeh"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-3"
-                                                        data-oid="3-3d5u2"
+                                                        data-oid="ntz3v9k"
                                                     >
                                                         分产品推进
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="0cgl3o."
+                                                        data-oid="9we7clt"
                                                     >
-                                                        <li data-oid="twigixs">
+                                                        <li data-oid="0jjh2hz">
                                                             • 优先级1：第三类医疗器械
                                                         </li>
-                                                        <li data-oid="oi:slvy">
+                                                        <li data-oid="mnmsaj0">
                                                             • 优先级2：第二类医疗器械
                                                         </li>
-                                                        <li data-oid="q-9d-::">
+                                                        <li data-oid="-e-5po9">
                                                             • 优先级3：第一类医疗器械
                                                         </li>
                                                     </ul>
@@ -1186,72 +1186,72 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="k0c2gf4">
+                                        <div data-oid="25u6fa3">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="ryx1-9x"
+                                                data-oid="-3zdx-q"
                                             >
                                                 5.2 技术方案
                                             </h3>
-                                            <div className="space-y-4" data-oid="ngk_x8.">
+                                            <div className="space-y-4" data-oid="yr54lj2">
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="dcpka5b"
+                                                    data-oid="5weoh47"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-2"
-                                                        data-oid="3v4rkbx"
+                                                        data-oid="7v3o828"
                                                     >
                                                         UDI编码方案
                                                     </h4>
                                                     <div
                                                         className="text-sm text-gray-600 space-y-1"
-                                                        data-oid="65mtwkz"
+                                                        data-oid="rb173nk"
                                                     >
-                                                        <p data-oid="s:tve7q">编码标准：GS1</p>
-                                                        <p data-oid="78q5lmy">编码结构：GTIN-14</p>
-                                                        <p data-oid="pry.9qa">
+                                                        <p data-oid="stgeuz6">编码标准：GS1</p>
+                                                        <p data-oid="ywt7p19">编码结构：GTIN-14</p>
+                                                        <p data-oid="ro:4xkk">
                                                             DI分配原则：一个规格型号一个DI
                                                         </p>
-                                                        <p data-oid="55xk9yt">
+                                                        <p data-oid="afsen4_">
                                                             PI包含信息：生产日期、批号、序列号、失效日期
                                                         </p>
                                                     </div>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="738o0o:"
+                                                    data-oid="hs11k7m"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-2"
-                                                        data-oid="u.c01la"
+                                                        data-oid="pvgej.s"
                                                     >
                                                         系统架构方案
                                                     </h4>
                                                     <div
                                                         className="text-sm text-gray-600"
-                                                        data-oid="m88je4c"
+                                                        data-oid="n-5ru9e"
                                                     >
                                                         <div
                                                             className="space-y-1"
-                                                            data-oid=":-:mv.g"
+                                                            data-oid="b.y1tai"
                                                         >
-                                                            <p data-oid="7ih.qp5">
+                                                            <p data-oid="maao29j">
                                                                 ├── UDI管理平台（核心）
                                                             </p>
-                                                            <p data-oid="tvdoqok">
+                                                            <p data-oid="bukj2-e">
                                                                 ├── 编码生成模块
                                                             </p>
-                                                            <p data-oid="1ll3ni:">
+                                                            <p data-oid="ffju1cm">
                                                                 ├── 标识打印模块
                                                             </p>
-                                                            <p data-oid="9ge6nrn">
+                                                            <p data-oid="6gdn6n9">
                                                                 ├── 数据采集模块
                                                             </p>
-                                                            <p data-oid="_:eyo9z">
+                                                            <p data-oid=".r34w-m">
                                                                 ├── 追溯查询模块
                                                             </p>
-                                                            <p data-oid="msecys.">
+                                                            <p data-oid="1v9m3.1">
                                                                 └── 接口集成模块
                                                             </p>
                                                         </div>
@@ -1266,99 +1266,99 @@ export default function UDIImplementationPlan() {
                                 <section
                                     id="organization"
                                     className="scroll-mt-24"
-                                    data-oid="ljg1p.u"
+                                    data-oid="za71gd1"
                                 >
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="kzn1jst"
+                                        data-oid="ot.nst7"
                                     >
-                                        <span className="mr-3" data-oid="gk:91sw">
+                                        <span className="mr-3" data-oid="widc91t">
                                             👥
                                         </span>
                                         6. 组织架构与职责
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="_i--89j">
-                                        <div data-oid="e6bn6uh">
+                                    <div className="space-y-6" data-oid="nwp1-js">
+                                        <div data-oid="h065h73">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="0qp3ic:"
+                                                data-oid=".lt6ctr"
                                             >
                                                 6.1 项目组织架构
                                             </h3>
                                             <div
                                                 className="bg-gray-50 p-6 rounded-lg"
-                                                data-oid="ej61z93"
+                                                data-oid="m7hkjj."
                                             >
                                                 <div
                                                     className="text-sm text-gray-700 space-y-2"
-                                                    data-oid="7njdp9w"
+                                                    data-oid="7p-b_pb"
                                                 >
-                                                    <div className="font-medium" data-oid="wphc7pa">
+                                                    <div className="font-medium" data-oid="hv8ikq5">
                                                         UDI实施项目组
                                                     </div>
-                                                    <div className="ml-4" data-oid="mj.hbkr">
-                                                        <div data-oid="49vbfo1">
+                                                    <div className="ml-4" data-oid="f0__f9g">
+                                                        <div data-oid="q8-fm.l">
                                                             ├── 项目指导委员会
                                                         </div>
                                                         <div
                                                             className="ml-4 space-y-1"
-                                                            data-oid="mxb4-u:"
+                                                            data-oid="idc15ni"
                                                         >
-                                                            <div data-oid=":bynns0">
+                                                            <div data-oid="07:25g3">
                                                                 │ ├── 总经理（主任委员）
                                                             </div>
-                                                            <div data-oid="-.29xme">
+                                                            <div data-oid="pwawmft">
                                                                 │ ├── 质量负责人
                                                             </div>
-                                                            <div data-oid="6rcfjxo">
+                                                            <div data-oid="c32.z21">
                                                                 │ ├── 生产负责人
                                                             </div>
-                                                            <div data-oid=":wk5fx4">
+                                                            <div data-oid="q9hqwa8">
                                                                 │ └── 技术负责人
                                                             </div>
                                                         </div>
-                                                        <div data-oid="5c-g_q:">
+                                                        <div data-oid="b:pvjzo">
                                                             ├── 项目执行小组
                                                         </div>
                                                         <div
                                                             className="ml-4 space-y-1"
-                                                            data-oid="n0ipz_4"
+                                                            data-oid="1scjbg2"
                                                         >
-                                                            <div data-oid="yy8u9sd">
+                                                            <div data-oid="z6fstoj">
                                                                 │ ├── 项目经理
                                                             </div>
-                                                            <div data-oid="ha9u-v-">
+                                                            <div data-oid="7hy:f43">
                                                                 │ ├── 技术组长
                                                             </div>
-                                                            <div data-oid="foh7-h0">
+                                                            <div data-oid="7j5w8wf">
                                                                 │ ├── 生产组长
                                                             </div>
-                                                            <div data-oid="cb-nwai">
+                                                            <div data-oid="9qn3uyp">
                                                                 │ ├── 质量组长
                                                             </div>
-                                                            <div data-oid="2if6x_.">
+                                                            <div data-oid="7.:9ou3">
                                                                 │ └── 销售组长
                                                             </div>
                                                         </div>
-                                                        <div data-oid="1n56bbk">└── 专业工作组</div>
+                                                        <div data-oid="e3hnyik">└── 专业工作组</div>
                                                         <div
                                                             className="ml-4 space-y-1"
-                                                            data-oid="iyj.wft"
+                                                            data-oid="emrp7_v"
                                                         >
-                                                            <div data-oid="dz3e.y:">
+                                                            <div data-oid="y09yrke">
                                                                 {' '}
                                                                 ├── 系统开发组
                                                             </div>
-                                                            <div data-oid="g-o0rtl">
+                                                            <div data-oid="_mat3c2">
                                                                 {' '}
                                                                 ├── 设备实施组
                                                             </div>
-                                                            <div data-oid="wfj7n0q">
+                                                            <div data-oid="4dd9vjo">
                                                                 {' '}
                                                                 ├── 培训推广组
                                                             </div>
-                                                            <div data-oid="lio:_ry">
+                                                            <div data-oid="z.-ai58">
                                                                 {' '}
                                                                 └── 验证测试组
                                                             </div>
@@ -1368,75 +1368,75 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="f91homf">
+                                        <div data-oid="slkt.1v">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="2sk9j:w"
+                                                data-oid="lulik_1"
                                             >
                                                 6.2 职责分工
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="yanve.o"
+                                                data-oid="j-n.qaj"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="_4y:krg"
+                                                    data-oid="w_2n:3d"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-3"
-                                                        data-oid="qugp4xv"
+                                                        data-oid=".qvde1j"
                                                     >
                                                         项目指导委员会
                                                     </h4>
                                                     <ul
                                                         className="text-blue-700 text-sm space-y-1"
-                                                        data-oid="q31wgc2"
+                                                        data-oid="qhj1ej0"
                                                     >
-                                                        <li data-oid="031zujp">• 项目重大决策</li>
-                                                        <li data-oid="g3u5fek">• 资源配置协调</li>
-                                                        <li data-oid="ppm38o8">• 进度监督检查</li>
-                                                        <li data-oid="-tmyaxc">• 问题解决指导</li>
+                                                        <li data-oid="_whokkm">• 项目重大决策</li>
+                                                        <li data-oid="l7:p_vr">• 资源配置协调</li>
+                                                        <li data-oid="fk30-i3">• 进度监督检查</li>
+                                                        <li data-oid="3n45gws">• 问题解决指导</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="54yu-6j"
+                                                    data-oid="txewux0"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-3"
-                                                        data-oid="3llyyfr"
+                                                        data-oid="ip41ech"
                                                     >
                                                         项目执行小组
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="onn7bnr"
+                                                        data-oid="23j-mo4"
                                                     >
-                                                        <li data-oid="ld0rhp0">• 项目具体实施</li>
-                                                        <li data-oid="irw-f6-">• 计划制定执行</li>
-                                                        <li data-oid="nuo3kxy">• 进度跟踪汇报</li>
-                                                        <li data-oid="hqlxmq.">• 问题收集反馈</li>
+                                                        <li data-oid="fcxqza3">• 项目具体实施</li>
+                                                        <li data-oid="2d_:smn">• 计划制定执行</li>
+                                                        <li data-oid="s9rlhyo">• 进度跟踪汇报</li>
+                                                        <li data-oid="i0:yryn">• 问题收集反馈</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                    data-oid="2jkuatv"
+                                                    data-oid="4e1p2ka"
                                                 >
                                                     <h4
                                                         className="font-medium text-purple-900 mb-3"
-                                                        data-oid="ew6eqw5"
+                                                        data-oid="w49po:p"
                                                     >
                                                         专业工作组
                                                     </h4>
                                                     <ul
                                                         className="text-purple-700 text-sm space-y-1"
-                                                        data-oid="ya8sbjn"
+                                                        data-oid="3aiste4"
                                                     >
-                                                        <li data-oid="sj04454">• 专业技术支持</li>
-                                                        <li data-oid="cmdkrdp">• 具体任务执行</li>
-                                                        <li data-oid="dj7ttcb">• 技术方案制定</li>
-                                                        <li data-oid="zxls53t">• 成果验收评价</li>
+                                                        <li data-oid="t8l6yfc">• 专业技术支持</li>
+                                                        <li data-oid="4g3:mgh">• 具体任务执行</li>
+                                                        <li data-oid="e4orc2w">• 技术方案制定</li>
+                                                        <li data-oid="ctnk5v-">• 成果验收评价</li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -1445,56 +1445,56 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 7. 实施计划与时间表 */}
-                                <section id="timeline" className="scroll-mt-24" data-oid="_v5m6m5">
+                                <section id="timeline" className="scroll-mt-24" data-oid="wlh67gc">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="b2z1.p:"
+                                        data-oid="9b:9n1z"
                                     >
-                                        <span className="mr-3" data-oid="f39scbd">
+                                        <span className="mr-3" data-oid="zhh9-17">
                                             📅
                                         </span>
                                         7. 实施计划与时间表
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="_dm660w">
-                                        <div data-oid="j95ns0p">
+                                    <div className="space-y-6" data-oid="q8cd5cb">
+                                        <div data-oid="7yps.:6">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="05sk07m"
+                                                data-oid="janwcw1"
                                             >
                                                 7.1 总体进度计划
                                             </h3>
-                                            <div className="overflow-x-auto" data-oid="ahlmnvg">
+                                            <div className="overflow-x-auto" data-oid=":yvckr_">
                                                 <table
                                                     className="w-full border border-gray-200 rounded-lg"
-                                                    data-oid="eboetf9"
+                                                    data-oid="edwunl9"
                                                 >
                                                     <thead
                                                         className="bg-gray-50"
-                                                        data-oid="6p8u5qh"
+                                                        data-oid="-v5udr2"
                                                     >
-                                                        <tr data-oid="6sblkn2">
+                                                        <tr data-oid=".b4-z3c">
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="e:8k.l."
+                                                                data-oid="1-i43j9"
                                                             >
                                                                 阶段
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="bzzms9r"
+                                                                data-oid="eo-w8zh"
                                                             >
                                                                 时间
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="-pwqd92"
+                                                                data-oid="4ia01-q"
                                                             >
                                                                 主要任务
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="s6h3mb2"
+                                                                data-oid="va2xq3z"
                                                             >
                                                                 里程碑
                                                             </th>
@@ -1502,134 +1502,134 @@ export default function UDIImplementationPlan() {
                                                     </thead>
                                                     <tbody
                                                         className="divide-y divide-gray-200"
-                                                        data-oid="hu-jp4p"
+                                                        data-oid="rz21di8"
                                                     >
-                                                        <tr data-oid="beh2zgh">
+                                                        <tr data-oid="_ejzy4z">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="ke9g1-2"
+                                                                data-oid="qhx-ohg"
                                                             >
                                                                 准备阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="x.x5p9-"
+                                                                data-oid="7gnstte"
                                                             >
                                                                 Month 1
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="th8wk2o"
+                                                                data-oid="a4x:1g7"
                                                             >
                                                                 项目启动、现状调研
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-green-600"
-                                                                data-oid="ehkf_g."
+                                                                data-oid="fnzw:xe"
                                                             >
                                                                 调研报告完成
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="6vvlm4g">
+                                                        <tr data-oid="afj.d4u">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="8rffcic"
+                                                                data-oid="dztkxnn"
                                                             >
                                                                 设计阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="zn2w3tg"
+                                                                data-oid="sb.6rvm"
                                                             >
                                                                 Month 2-3
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="n_y5e7:"
+                                                                data-oid=".345peg"
                                                             >
                                                                 方案设计、系统开发
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-green-600"
-                                                                data-oid="c4wjtqz"
+                                                                data-oid="48mrd5u"
                                                             >
                                                                 技术方案确定
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="3jpkf5.">
+                                                        <tr data-oid="opqc4se">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="83vwd9k"
+                                                                data-oid="s93lbjo"
                                                             >
                                                                 实施阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="4n298to"
+                                                                data-oid="r_501ir"
                                                             >
                                                                 Month 4-6
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="5kf7ug_"
+                                                                data-oid="m_mnm7n"
                                                             >
                                                                 系统部署、试点运行
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-green-600"
-                                                                data-oid="xx40yok"
+                                                                data-oid="1.4940u"
                                                             >
                                                                 试点成功
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="tytybt:">
+                                                        <tr data-oid=".qo7w.k">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="a.0tnqr"
+                                                                data-oid="sc8vwb4"
                                                             >
                                                                 推广阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid=".fbg9m1"
+                                                                data-oid="ibuj0.e"
                                                             >
                                                                 Month 7-9
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="6y0gfoi"
+                                                                data-oid="5noncrp"
                                                             >
                                                                 全面推广、培训验收
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-green-600"
-                                                                data-oid="xis45zk"
+                                                                data-oid="mhnxj4s"
                                                             >
                                                                 全面上线
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="c:ux8mo">
+                                                        <tr data-oid="zg9l2a0">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="3nn_89s"
+                                                                data-oid="8tmfn0f"
                                                             >
                                                                 完善阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="z72wzb."
+                                                                data-oid="rmuqzci"
                                                             >
                                                                 Month 10
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="lwbt5w:"
+                                                                data-oid="3ydhxv4"
                                                             >
                                                                 优化完善、经验总结
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-green-600"
-                                                                data-oid="092kvdm"
+                                                                data-oid="zc7:om_"
                                                             >
                                                                 项目验收
                                                             </td>
@@ -1642,73 +1642,73 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 8. 风险评估与应对 */}
-                                <section id="risks" className="scroll-mt-24" data-oid="5xyptg_">
+                                <section id="risks" className="scroll-mt-24" data-oid="aelo7sw">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="f-6dw0k"
+                                        data-oid="_9k6k_o"
                                     >
-                                        <span className="mr-3" data-oid="sye6ugd">
+                                        <span className="mr-3" data-oid="o:rp::l">
                                             ⚠️
                                         </span>
                                         8. 风险评估与应对
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="b0zc3sl">
-                                        <div data-oid="9x5iz-0">
+                                    <div className="space-y-6" data-oid="83.k3gl">
+                                        <div data-oid="d_radp6">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="mjx201u"
+                                                data-oid="zf0tmxd"
                                             >
                                                 8.1 风险识别
                                             </h3>
-                                            <div className="space-y-4" data-oid="m-s28n2">
-                                                <div data-oid="qvxg6qw">
+                                            <div className="space-y-4" data-oid="p-5w3u9">
+                                                <div data-oid="0jy-pli">
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="m9lk2a1"
+                                                        data-oid="kigr7y_"
                                                     >
                                                         技术风险
                                                     </h4>
                                                     <div
                                                         className="overflow-x-auto"
-                                                        data-oid="kvt0d-o"
+                                                        data-oid="y:qyyin"
                                                     >
                                                         <table
                                                             className="w-full border border-gray-200 rounded-lg"
-                                                            data-oid="6invb7_"
+                                                            data-oid="otfg4qy"
                                                         >
                                                             <thead
                                                                 className="bg-gray-50"
-                                                                data-oid="v6vo-i3"
+                                                                data-oid="y3yx4d:"
                                                             >
-                                                                <tr data-oid="ilet.d.">
+                                                                <tr data-oid="nqpd-sx">
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="u1htgij"
+                                                                        data-oid="m-w::xp"
                                                                     >
                                                                         风险
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="y9bu:3k"
+                                                                        data-oid="t-d2ggr"
                                                                     >
                                                                         可能性
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="._2sv3k"
+                                                                        data-oid="6js1mm."
                                                                     >
                                                                         影响度
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="z2:9jqj"
+                                                                        data-oid=":04rts3"
                                                                     >
                                                                         风险等级
                                                                     </th>
                                                                     <th
                                                                         className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                        data-oid="zl:3nq9"
+                                                                        data-oid="y-wh1dw"
                                                                     >
                                                                         应对措施
                                                                     </th>
@@ -1716,100 +1716,100 @@ export default function UDIImplementationPlan() {
                                                             </thead>
                                                             <tbody
                                                                 className="divide-y divide-gray-200"
-                                                                data-oid="7tfq.l7"
+                                                                data-oid="v3fxh3j"
                                                             >
-                                                                <tr data-oid="5ugo9hb">
+                                                                <tr data-oid="661gf3q">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-900"
-                                                                        data-oid="dmew2-5"
+                                                                        data-oid="l6mqefz"
                                                                     >
                                                                         系统集成困难
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-yellow-600"
-                                                                        data-oid="2owjs:t"
+                                                                        data-oid="hrcatv5"
                                                                     >
                                                                         中
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid="hplm7l:"
+                                                                        data-oid="lcp.fl1"
                                                                     >
                                                                         高
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid="sjlxulj"
+                                                                        data-oid="wov8st6"
                                                                     >
                                                                         高
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="c4thewr"
+                                                                        data-oid="9k6i7b-"
                                                                     >
                                                                         提前做好接口设计
                                                                     </td>
                                                                 </tr>
-                                                                <tr data-oid="6q8g8f.">
+                                                                <tr data-oid="54aoe.v">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-900"
-                                                                        data-oid="4ak8br-"
+                                                                        data-oid="svmv.o0"
                                                                     >
                                                                         数据迁移风险
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-green-600"
-                                                                        data-oid="xixergy"
+                                                                        data-oid="xvql.b-"
                                                                     >
                                                                         低
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-red-600"
-                                                                        data-oid="2ze.krz"
+                                                                        data-oid="g_.my.m"
                                                                     >
                                                                         高
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-yellow-600"
-                                                                        data-oid="njnfam-"
+                                                                        data-oid="id2ct.q"
                                                                     >
                                                                         中
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="d_9p3q-"
+                                                                        data-oid="55qaybz"
                                                                     >
                                                                         制定详细迁移方案
                                                                     </td>
                                                                 </tr>
-                                                                <tr data-oid="91qiwi-">
+                                                                <tr data-oid="v.2.476">
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-gray-900"
-                                                                        data-oid="jeouj.a"
+                                                                        data-oid="spfzanm"
                                                                     >
                                                                         设备故障风险
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-green-600"
-                                                                        data-oid="y8v77pp"
+                                                                        data-oid="y18irse"
                                                                     >
                                                                         低
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-yellow-600"
-                                                                        data-oid="s1f4dfz"
+                                                                        data-oid="tm2pi_w"
                                                                     >
                                                                         中
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-green-600"
-                                                                        data-oid="avw:904"
+                                                                        data-oid="motku5o"
                                                                     >
                                                                         低
                                                                     </td>
                                                                     <td
                                                                         className="px-4 py-3 text-sm text-blue-600"
-                                                                        data-oid="j18scgy"
+                                                                        data-oid="b9gm9di"
                                                                     >
                                                                         建立备份机制
                                                                     </td>
@@ -1821,61 +1821,61 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="0.wlp2v">
+                                        <div data-oid=":6aly9x">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="aryw:jo"
+                                                data-oid="ghxxxia"
                                             >
                                                 8.2 风险应对策略
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="z.0aout"
+                                                data-oid="b:mvpz7"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="ky1j-j9"
+                                                    data-oid="ma4zoyi"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-3"
-                                                        data-oid="g8umu6l"
+                                                        data-oid="cqhe1_c"
                                                     >
                                                         风险预防
                                                     </h4>
                                                     <ul
                                                         className="text-blue-700 text-sm space-y-1"
-                                                        data-oid="mrauoyq"
+                                                        data-oid="x9e7k_a"
                                                     >
-                                                        <li data-oid="7xex49:">• 充分的前期调研</li>
-                                                        <li data-oid="-eo-ysq">• 详细的方案设计</li>
-                                                        <li data-oid="1g59y1n">• 严格的质量控制</li>
-                                                        <li data-oid="21gqbz8">• 完善的测试验证</li>
+                                                        <li data-oid="s:_tvt1">• 充分的前期调研</li>
+                                                        <li data-oid="-qtmcmf">• 详细的方案设计</li>
+                                                        <li data-oid="q6e3owd">• 严格的质量控制</li>
+                                                        <li data-oid="ko036iz">• 完善的测试验证</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="rb832t1"
+                                                    data-oid="f1pn2s:"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-3"
-                                                        data-oid=".709fq5"
+                                                        data-oid="2cewaxc"
                                                     >
                                                         风险缓解
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="plw01ln"
+                                                        data-oid="9inp.1g"
                                                     >
-                                                        <li data-oid="not4kv_">
+                                                        <li data-oid="2-s4byk">
                                                             • 建立风险监控机制
                                                         </li>
-                                                        <li data-oid="m1gu5.8">
+                                                        <li data-oid="ygovh.b">
                                                             • 制定应急处理预案
                                                         </li>
-                                                        <li data-oid="rcu89dd">
+                                                        <li data-oid="k_d0bjf">
                                                             • 保持与专家的沟通
                                                         </li>
-                                                        <li data-oid="2niaikm">
+                                                        <li data-oid="wwblawp">
                                                             • 及时调整实施策略
                                                         </li>
                                                     </ul>
@@ -1886,67 +1886,67 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 9. 质量管控 */}
-                                <section id="quality" className="scroll-mt-24" data-oid="zaispjj">
+                                <section id="quality" className="scroll-mt-24" data-oid="op.z06r">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="ygmkz96"
+                                        data-oid="qq59arh"
                                     >
-                                        <span className="mr-3" data-oid="e_bt_cg">
+                                        <span className="mr-3" data-oid="bnm9466">
                                             ✅
                                         </span>
                                         9. 质量管控
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="a6zu4l2">
-                                        <div data-oid="640cv1g">
+                                    <div className="space-y-6" data-oid="pt8ksv5">
+                                        <div data-oid="7hf1j48">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="mdrq55l"
+                                                data-oid="a3psm0g"
                                             >
                                                 9.1 质量管理体系
                                             </h3>
-                                            <div className="space-y-4" data-oid="-_mi10f">
+                                            <div className="space-y-4" data-oid="p-lhu.u">
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="zd8eeli"
+                                                    data-oid="wzykzj-"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-2"
-                                                        data-oid="3yu4_xn"
+                                                        data-oid="jqsqbu5"
                                                     >
                                                         质量方针
                                                     </h4>
                                                     <p
                                                         className="text-blue-700 text-sm"
-                                                        data-oid="y6pon7j"
+                                                        data-oid="rpwsj3b"
                                                     >
                                                         确保UDI实施满足法规要求，建立可靠的产品追溯体系，持续改进质量管理水平。
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="q3tu.43"
+                                                    data-oid="2snz1g5"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-2"
-                                                        data-oid="q27gv6."
+                                                        data-oid="uumrr_."
                                                     >
                                                         质量目标
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="::n50c8"
+                                                        data-oid="k-8:gm1"
                                                     >
-                                                        <li data-oid="zo-p7ut">
+                                                        <li data-oid="n5mizrk">
                                                             • 系统功能符合率：100%
                                                         </li>
-                                                        <li data-oid="01lq3mr">
+                                                        <li data-oid="mdu6d-1">
                                                             • 数据准确率：≥99.9%
                                                         </li>
-                                                        <li data-oid="hfxc9-p">
+                                                        <li data-oid="rzfie.4">
                                                             • 系统可用率：≥99%
                                                         </li>
-                                                        <li data-oid="u57k3zx">
+                                                        <li data-oid="07dhsf3">
                                                             • 用户满意度：≥90%
                                                         </li>
                                                     </ul>
@@ -1954,72 +1954,72 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="9d2t9gu">
+                                        <div data-oid="rsb0-bv">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="mv4_x0u"
+                                                data-oid="oxejqfr"
                                             >
                                                 9.2 质量控制措施
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="6wz4.g9"
+                                                data-oid="lp09_d."
                                             >
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="5:-50up"
+                                                    data-oid="q6.mvvb"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="oxzs5.d"
+                                                        data-oid="v6z30u8"
                                                     >
                                                         设计质量控制
                                                     </h4>
                                                     <ul
                                                         className="text-gray-600 text-sm space-y-1"
-                                                        data-oid="48-c287"
+                                                        data-oid="lswhv05"
                                                     >
-                                                        <li data-oid=".t3m4ou">• 方案评审机制</li>
-                                                        <li data-oid="8qz:se.">• 技术标准检查</li>
-                                                        <li data-oid="o6spf-u">• 专家论证评价</li>
+                                                        <li data-oid="1vgnr-5">• 方案评审机制</li>
+                                                        <li data-oid="gk50r3u">• 技术标准检查</li>
+                                                        <li data-oid="14.hlaf">• 专家论证评价</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="fc23.9y"
+                                                    data-oid="a:8dmbs"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="1977gjf"
+                                                        data-oid="ldpe.80"
                                                     >
                                                         实施质量控制
                                                     </h4>
                                                     <ul
                                                         className="text-gray-600 text-sm space-y-1"
-                                                        data-oid="q8lcth0"
+                                                        data-oid="7fdt-t2"
                                                     >
-                                                        <li data-oid="ha-d7nn">• 阶段性验收</li>
-                                                        <li data-oid="0oo_ptf">• 里程碑检查</li>
-                                                        <li data-oid="7y_8s9r">• 持续监督检查</li>
+                                                        <li data-oid="yyysmsp">• 阶段性验收</li>
+                                                        <li data-oid="wipypp2">• 里程碑检查</li>
+                                                        <li data-oid="z:6.1ug">• 持续监督检查</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="vrbir3i"
+                                                    data-oid="5n5_z-d"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="wuh_5ii"
+                                                        data-oid="i55p_hc"
                                                     >
                                                         成果质量控制
                                                     </h4>
                                                     <ul
                                                         className="text-gray-600 text-sm space-y-1"
-                                                        data-oid="erwu..n"
+                                                        data-oid="i0:t83l"
                                                     >
-                                                        <li data-oid="33p9.me">• 功能测试验证</li>
-                                                        <li data-oid="._ydon4">• 性能测试验证</li>
-                                                        <li data-oid="0yc5abq">• 用户验收测试</li>
+                                                        <li data-oid="gxktbbi">• 功能测试验证</li>
+                                                        <li data-oid="wksu5th">• 性能测试验证</li>
+                                                        <li data-oid="ga0p78n">• 用户验收测试</li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -2028,76 +2028,76 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 10. 培训计划 */}
-                                <section id="training" className="scroll-mt-24" data-oid="-9..g91">
+                                <section id="training" className="scroll-mt-24" data-oid="._ym-y-">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="h9z930o"
+                                        data-oid="fl89ot2"
                                     >
-                                        <span className="mr-3" data-oid="0oxb6x5">
+                                        <span className="mr-3" data-oid="zio7kxi">
                                             📚
                                         </span>
                                         10. 培训计划
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="ga_iu6.">
-                                        <div data-oid="6u76bi6">
+                                    <div className="space-y-6" data-oid="9siunq1">
+                                        <div data-oid="c303lx4">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="80qr.su"
+                                                data-oid="pipgrnc"
                                             >
                                                 10.1 培训体系
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="fwtc4b:"
+                                                data-oid="fx6_7ar"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="28m8p02"
+                                                    data-oid="nk-sawn"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-2"
-                                                        data-oid="a_6xaw6"
+                                                        data-oid="kq2.89y"
                                                     >
                                                         高级管理层
                                                     </h4>
                                                     <p
                                                         className="text-blue-700 text-sm"
-                                                        data-oid="3onkill"
+                                                        data-oid="9.qbaeq"
                                                     >
                                                         政策法规、管理要求
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="z6l29kh"
+                                                    data-oid="bh:kow6"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-2"
-                                                        data-oid="833kv:0"
+                                                        data-oid="04o_acu"
                                                     >
                                                         中级管理层
                                                     </h4>
                                                     <p
                                                         className="text-green-700 text-sm"
-                                                        data-oid="-dx2kui"
+                                                        data-oid="gy1-l8i"
                                                     >
                                                         业务流程、操作规范
                                                     </p>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                    data-oid="rfvb6_y"
+                                                    data-oid="c3:_:dd"
                                                 >
                                                     <h4
                                                         className="font-medium text-purple-900 mb-2"
-                                                        data-oid="r0glb7r"
+                                                        data-oid="gcq:v-p"
                                                     >
                                                         基层操作员
                                                     </h4>
                                                     <p
                                                         className="text-purple-700 text-sm"
-                                                        data-oid="zknms03"
+                                                        data-oid="ye1x3yr"
                                                     >
                                                         具体操作、注意事项
                                                     </p>
@@ -2105,50 +2105,50 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="90thkqu">
+                                        <div data-oid="vx_a-4f">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="7l.:ujm"
+                                                data-oid="q:ak.wk"
                                             >
                                                 10.2 培训实施计划
                                             </h3>
-                                            <div className="overflow-x-auto" data-oid="9y5j5to">
+                                            <div className="overflow-x-auto" data-oid="zw:srqa">
                                                 <table
                                                     className="w-full border border-gray-200 rounded-lg"
-                                                    data-oid="jfu1gmj"
+                                                    data-oid="s3m7nr8"
                                                 >
                                                     <thead
                                                         className="bg-gray-50"
-                                                        data-oid="-6at90o"
+                                                        data-oid="qg2-5uh"
                                                     >
-                                                        <tr data-oid="6i--__k">
+                                                        <tr data-oid="u7qvx0n">
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="tee80lg"
+                                                                data-oid="1:5s3nm"
                                                             >
                                                                 阶段
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="b7-gtc-"
+                                                                data-oid="fswtsn:"
                                                             >
                                                                 培训对象
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="-icklx7"
+                                                                data-oid="ynrw4u6"
                                                             >
                                                                 培训内容
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="kqpgl-v"
+                                                                data-oid="kv4yi2t"
                                                             >
                                                                 培训方式
                                                             </th>
                                                             <th
                                                                 className="px-4 py-3 text-left text-sm font-medium text-gray-900"
-                                                                data-oid="d7o4mub"
+                                                                data-oid="0px4hkj"
                                                             >
                                                                 时间安排
                                                             </th>
@@ -2156,132 +2156,132 @@ export default function UDIImplementationPlan() {
                                                     </thead>
                                                     <tbody
                                                         className="divide-y divide-gray-200"
-                                                        data-oid="pqvv4v0"
+                                                        data-oid="qyqmqh3"
                                                     >
-                                                        <tr data-oid="nwhqvv2">
+                                                        <tr data-oid="aiddu43">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="rfrjs-."
+                                                                data-oid="bgfz5_z"
                                                             >
                                                                 启动阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="42732_:"
+                                                                data-oid=":m11q7f"
                                                             >
                                                                 项目组成员
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="q9_n0r7"
+                                                                data-oid=":127fml"
                                                             >
                                                                 UDI政策法规
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="gs3r5:t"
+                                                                data-oid="d405.-m"
                                                             >
                                                                 集中授课
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="a0-p9gn"
+                                                                data-oid="niye-9x"
                                                             >
                                                                 2天
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="v69fdjd">
+                                                        <tr data-oid="6uhp.b8">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="qqo753-"
+                                                                data-oid="c:qzo1h"
                                                             >
                                                                 实施阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="ph2ac3_"
+                                                                data-oid="fhzr.0y"
                                                             >
                                                                 业务人员
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="1ewpcl4"
+                                                                data-oid="oi6lng-"
                                                             >
                                                                 系统操作
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="1vxuovf"
+                                                                data-oid="dj55d-t"
                                                             >
                                                                 分批培训
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="v.b0hut"
+                                                                data-oid="qqkymgm"
                                                             >
                                                                 5天
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid=".g4_e1p">
+                                                        <tr data-oid="d0fimk8">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="s9x.r8p"
+                                                                data-oid="cxsb-x5"
                                                             >
                                                                 推广阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="ccb5zjk"
+                                                                data-oid="d16i94f"
                                                             >
                                                                 全体员工
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="ksgtf.m"
+                                                                data-oid="0h-vnao"
                                                             >
                                                                 操作规范
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="9z2tw:k"
+                                                                data-oid="9h2y8fe"
                                                             >
                                                                 现场指导
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="pr_au82"
+                                                                data-oid="-7ryu1z"
                                                             >
                                                                 10天
                                                             </td>
                                                         </tr>
-                                                        <tr data-oid="8vqdts1">
+                                                        <tr data-oid="56jewcx">
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-900"
-                                                                data-oid="6y5ph9r"
+                                                                data-oid="bghy_rx"
                                                             >
                                                                 运行阶段
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="as18tp_"
+                                                                data-oid="t.67zg8"
                                                             >
                                                                 新员工
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="p3bi1rw"
+                                                                data-oid="lsti61g"
                                                             >
                                                                 综合培训
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="erl873a"
+                                                                data-oid=":4c6sur"
                                                             >
                                                                 定期培训
                                                             </td>
                                                             <td
                                                                 className="px-4 py-3 text-sm text-gray-600"
-                                                                data-oid="b7zfbwj"
+                                                                data-oid="en407iu"
                                                             >
                                                                 持续
                                                             </td>
@@ -2297,110 +2297,110 @@ export default function UDIImplementationPlan() {
                                 <section
                                     id="evaluation"
                                     className="scroll-mt-24"
-                                    data-oid="d88o:tn"
+                                    data-oid="9i6ss:4"
                                 >
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="qa_poii"
+                                        data-oid=".l0.75i"
                                     >
-                                        <span className="mr-3" data-oid="42xgm0c">
+                                        <span className="mr-3" data-oid="f4i1_ge">
                                             📈
                                         </span>
                                         11. 效果评估
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="6iy:8-h">
-                                        <div data-oid="kq-n0qa">
+                                    <div className="space-y-6" data-oid="3pk05h3">
+                                        <div data-oid="95a.nlj">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="tepe:8l"
+                                                data-oid="8he3n_u"
                                             >
                                                 11.1 评估指标体系
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-3 gap-6"
-                                                data-oid="e.jsvm9"
+                                                data-oid="-lrx-82"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="jy0iue-"
+                                                    data-oid="oyx68vs"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-3"
-                                                        data-oid="hcyhddj"
+                                                        data-oid="454kwvi"
                                                     >
                                                         合规性指标
                                                     </h4>
                                                     <ul
                                                         className="text-blue-700 text-sm space-y-1"
-                                                        data-oid="1b6f6rf"
+                                                        data-oid="i9becqx"
                                                     >
-                                                        <li data-oid="9_v:.c0">
+                                                        <li data-oid="b9dxfg-">
                                                             • UDI码制符合率：100%
                                                         </li>
-                                                        <li data-oid="7i0z1oa">
+                                                        <li data-oid="d_bsskz">
                                                             • 数据库提交及时率：100%
                                                         </li>
-                                                        <li data-oid="9.a13z1">
+                                                        <li data-oid=":yn1hr:">
                                                             • 标识载体规范率：100%
                                                         </li>
-                                                        <li data-oid="45ls28s">
+                                                        <li data-oid="alwc4fz">
                                                             • 法规要求满足率：100%
                                                         </li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="39dv9u7"
+                                                    data-oid="7rfhyp:"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-3"
-                                                        data-oid="82u7gxh"
+                                                        data-oid="pp3gdtj"
                                                     >
                                                         功能性指标
                                                     </h4>
                                                     <ul
                                                         className="text-green-700 text-sm space-y-1"
-                                                        data-oid="-79h6v3"
+                                                        data-oid="d:om5m3"
                                                     >
-                                                        <li data-oid="wuxd59e">
+                                                        <li data-oid="3.jfb2k">
                                                             • 系统功能完整性：≥95%
                                                         </li>
-                                                        <li data-oid="7u2014f">
+                                                        <li data-oid="abmbw25">
                                                             • 数据处理准确性：≥99.9%
                                                         </li>
-                                                        <li data-oid="3vsp1vq">
+                                                        <li data-oid="h-urs7w">
                                                             • 系统响应时间：≤3秒
                                                         </li>
-                                                        <li data-oid="jb.u9f-">
+                                                        <li data-oid="fzhcmhn">
                                                             • 系统可用率：≥99%
                                                         </li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-purple-50 p-4 rounded-lg border border-purple-200"
-                                                    data-oid="dcfo9s9"
+                                                    data-oid="4g2yvoi"
                                                 >
                                                     <h4
                                                         className="font-medium text-purple-900 mb-3"
-                                                        data-oid="rn_v0_1"
+                                                        data-oid="42tw_-d"
                                                     >
                                                         效益性指标
                                                     </h4>
                                                     <ul
                                                         className="text-purple-700 text-sm space-y-1"
-                                                        data-oid="o9dguy:"
+                                                        data-oid="x5fvikf"
                                                     >
-                                                        <li data-oid="dhhgy.c">
+                                                        <li data-oid="in14su2">
                                                             • 追溯效率提升：≥50%
                                                         </li>
-                                                        <li data-oid="7.v3uhm">
+                                                        <li data-oid="ajx7ob1">
                                                             • 库存管理精度：≥98%
                                                         </li>
-                                                        <li data-oid="mgdp5rk">
+                                                        <li data-oid=".l.ui3c">
                                                             • 召回响应时间：缩短70%
                                                         </li>
-                                                        <li data-oid="bewkj88">
+                                                        <li data-oid="-a:l4z.">
                                                             • 客户满意度：≥90%
                                                         </li>
                                                     </ul>
@@ -2408,55 +2408,55 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="p815h5a">
+                                        <div data-oid="5kt6sxs">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="c57bd5b"
+                                                data-oid="bmb0efi"
                                             >
                                                 11.2 评估方法
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="moy8mn9"
+                                                data-oid="6_6u1ds"
                                             >
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="7tnx9nt"
+                                                    data-oid="iz7_o1k"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="3:vyo9-"
+                                                        data-oid="xf7-qsb"
                                                     >
                                                         定量评估
                                                     </h4>
                                                     <ul
                                                         className="text-gray-600 text-sm space-y-1"
-                                                        data-oid="u9z76tf"
+                                                        data-oid="nj65fmm"
                                                     >
-                                                        <li data-oid=":yq5y.w">• 数据统计分析</li>
-                                                        <li data-oid="x2yfl79">• 系统性能监控</li>
-                                                        <li data-oid="zgr9:9v">• 业务指标对比</li>
-                                                        <li data-oid="x6ns5t2">• 成本效益分析</li>
+                                                        <li data-oid="5hsg0xh">• 数据统计分析</li>
+                                                        <li data-oid="-89hqva">• 系统性能监控</li>
+                                                        <li data-oid="zbkjpye">• 业务指标对比</li>
+                                                        <li data-oid="-o._6eu">• 成本效益分析</li>
                                                     </ul>
                                                 </div>
                                                 <div
                                                     className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="3j3gfh4"
+                                                    data-oid="wlxrre9"
                                                 >
                                                     <h4
                                                         className="font-medium text-gray-900 mb-3"
-                                                        data-oid="r:6-s.f"
+                                                        data-oid="cq_8up9"
                                                     >
                                                         定性评估
                                                     </h4>
                                                     <ul
                                                         className="text-gray-600 text-sm space-y-1"
-                                                        data-oid="nw4ndql"
+                                                        data-oid="9f8q_9y"
                                                     >
-                                                        <li data-oid="e88d.fz">• 用户满意度调查</li>
-                                                        <li data-oid="eze_vwb">• 专家评价意见</li>
-                                                        <li data-oid="xn54t2g">• 管理层反馈</li>
-                                                        <li data-oid="j:2u4r9">• 第三方评估</li>
+                                                        <li data-oid="m491g99">• 用户满意度调查</li>
+                                                        <li data-oid="dbfs-g-">• 专家评价意见</li>
+                                                        <li data-oid="qhmsphb">• 管理层反馈</li>
+                                                        <li data-oid="6snycms">• 第三方评估</li>
                                                     </ul>
                                                 </div>
                                             </div>
@@ -2465,44 +2465,44 @@ export default function UDIImplementationPlan() {
                                 </section>
 
                                 {/* 12. 附录 */}
-                                <section id="appendix" className="scroll-mt-24" data-oid="3o_rwbo">
+                                <section id="appendix" className="scroll-mt-24" data-oid="tmylwxw">
                                     <h2
                                         className="text-2xl font-bold text-gray-900 mb-6 flex items-center"
-                                        data-oid="s0397is"
+                                        data-oid="xv46bd8"
                                     >
-                                        <span className="mr-3" data-oid="2uen0wg">
+                                        <span className="mr-3" data-oid="j7h735q">
                                             📎
                                         </span>
                                         12. 附录
                                     </h2>
 
-                                    <div className="space-y-6" data-oid="9x3.:z7">
-                                        <div data-oid="b8en84f">
+                                    <div className="space-y-6" data-oid="jzn0t-g">
+                                        <div data-oid="4yusih5">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="yef6_56"
+                                                data-oid="vc3nxe8"
                                             >
                                                 12.1 相关法规文件清单
                                             </h3>
                                             <div
                                                 className="bg-gray-50 p-4 rounded-lg"
-                                                data-oid="9g:1kis"
+                                                data-oid="2i_p_s:"
                                             >
                                                 <ol
                                                     className="text-gray-600 text-sm space-y-2"
-                                                    data-oid="586j.7w"
+                                                    data-oid="fgb_:ye"
                                                 >
-                                                    <li data-oid=".eg9zyj">
+                                                    <li data-oid="5z9cc:z">
                                                         1.
                                                         《医疗器械唯一标识系统规则》（国家药监局令第53号）
                                                     </li>
-                                                    <li data-oid="z2niwpv">
+                                                    <li data-oid="c00y4:5">
                                                         2. 《医疗器械唯一标识数据库基本数据集》
                                                     </li>
-                                                    <li data-oid="zz68lf9">
+                                                    <li data-oid="f4asjp8">
                                                         3. 《医疗器械唯一标识系统试点工作方案》
                                                     </li>
-                                                    <li data-oid="bgcuj.9">
+                                                    <li data-oid="2r5-t1x">
                                                         4.
                                                         《关于做好第一批实施医疗器械唯一标识工作有关事项的通告》
                                                     </li>
@@ -2510,98 +2510,98 @@ export default function UDIImplementationPlan() {
                                             </div>
                                         </div>
 
-                                        <div data-oid="uxjpvim">
+                                        <div data-oid="f_tu95x">
                                             <h3
                                                 className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid=":s7cb70"
+                                                data-oid="r5-7trs"
                                             >
                                                 12.2 检查清单
                                             </h3>
                                             <div
                                                 className="grid md:grid-cols-2 gap-6"
-                                                data-oid="-a10_61"
+                                                data-oid="514ndy2"
                                             >
                                                 <div
                                                     className="bg-blue-50 p-4 rounded-lg border border-blue-200"
-                                                    data-oid="b-a8u1i"
+                                                    data-oid="z_fc9w_"
                                                 >
                                                     <h4
                                                         className="font-medium text-blue-900 mb-3"
-                                                        data-oid="kz:i446"
+                                                        data-oid="mrh9tje"
                                                     >
                                                         UDI合规检查清单
                                                     </h4>
                                                     <div
                                                         className="space-y-2 text-sm text-blue-700"
-                                                        data-oid="mto87cr"
+                                                        data-oid="lvb.wvk"
                                                     >
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="fcyyx1e"
+                                                            data-oid="0f-v7rp"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="dgq4yde"
+                                                                data-oid="v7r_esg"
                                                             />
 
-                                                            <span data-oid="rkcw-k9">
+                                                            <span data-oid="ink1qop">
                                                                 产品DI编码是否唯一
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="589g88w"
+                                                            data-oid="5yjetnt"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="y9f_o6l"
+                                                                data-oid="74ob6qf"
                                                             />
 
-                                                            <span data-oid="qtkjnh0">
+                                                            <span data-oid="a7ztehp">
                                                                 生产PI信息是否完整
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="44ptagl"
+                                                            data-oid=".p-9pqa"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="o_icx9a"
+                                                                data-oid="vf4kh55"
                                                             />
 
-                                                            <span data-oid="_yj2opv">
+                                                            <span data-oid="ajigzj3">
                                                                 标识载体是否规范
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="z07x_af"
+                                                            data-oid="6-e9_:q"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="74x9fcr"
+                                                                data-oid="ddoboyi"
                                                             />
 
-                                                            <span data-oid="bysq11n">
+                                                            <span data-oid="e6oa_4p">
                                                                 数据库提交是否及时
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="em5pn36"
+                                                            data-oid="1otkhc0"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="l3h19ss"
+                                                                data-oid="4h7.31:"
                                                             />
 
-                                                            <span data-oid="t.sdamk">
+                                                            <span data-oid="od7.e19">
                                                                 追溯信息是否准确
                                                             </span>
                                                         </div>
@@ -2609,85 +2609,85 @@ export default function UDIImplementationPlan() {
                                                 </div>
                                                 <div
                                                     className="bg-green-50 p-4 rounded-lg border border-green-200"
-                                                    data-oid="0smlm8n"
+                                                    data-oid="9ga9c8x"
                                                 >
                                                     <h4
                                                         className="font-medium text-green-900 mb-3"
-                                                        data-oid="6ydn_ae"
+                                                        data-oid="r5i3spy"
                                                     >
                                                         系统验收检查清单
                                                     </h4>
                                                     <div
                                                         className="space-y-2 text-sm text-green-700"
-                                                        data-oid="nlz5-os"
+                                                        data-oid="vtx47mo"
                                                     >
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="moc8f.g"
+                                                            data-oid="i1q6.n9"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="j-0-d0y"
+                                                                data-oid="aj_h1ez"
                                                             />
 
-                                                            <span data-oid="l--v290">
+                                                            <span data-oid="6g0pllm">
                                                                 编码生成功能
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="gui.q_w"
+                                                            data-oid="nnthe::"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="6d31hk1"
+                                                                data-oid="dsz1lbh"
                                                             />
 
-                                                            <span data-oid="h4f18am">
+                                                            <span data-oid="tm15mtd">
                                                                 标识打印功能
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="wk.des."
+                                                            data-oid="hkyeki:"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="ri9n32v"
+                                                                data-oid="bf83db1"
                                                             />
 
-                                                            <span data-oid="dl9hayo">
+                                                            <span data-oid="mn:owq-">
                                                                 数据采集功能
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="rki-if-"
+                                                            data-oid="_zyecqu"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="j24cfmm"
+                                                                data-oid="xgimxz."
                                                             />
 
-                                                            <span data-oid="ywt2u3.">
+                                                            <span data-oid="q5ovs:6">
                                                                 追溯查询功能
                                                             </span>
                                                         </div>
                                                         <div
                                                             className="flex items-center space-x-2"
-                                                            data-oid="lb7soft"
+                                                            data-oid="wyjh53l"
                                                         >
                                                             <input
                                                                 type="checkbox"
                                                                 className="rounded"
-                                                                data-oid="7crlrt8"
+                                                                data-oid="pyjc269"
                                                             />
 
-                                                            <span data-oid="dre:pw9">
+                                                            <span data-oid="tlvxrpg">
                                                                 数据导入导出功能
                                                             </span>
                                                         </div>
@@ -2695,106 +2695,8 @@ export default function UDIImplementationPlan() {
                                                 </div>
                                             </div>
                                         </div>
-
-                                        <div data-oid="dih:l0m">
-                                            <h3
-                                                className="text-lg font-semibold text-gray-800 mb-3"
-                                                data-oid="l93rwy4"
-                                            >
-                                                12.3 联系方式
-                                            </h3>
-                                            <div
-                                                className="grid md:grid-cols-2 gap-6"
-                                                data-oid="asiwuxs"
-                                            >
-                                                <div
-                                                    className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="_3uz1ri"
-                                                >
-                                                    <h4
-                                                        className="font-medium text-gray-900 mb-3"
-                                                        data-oid="-on66f4"
-                                                    >
-                                                        项目团队联系方式
-                                                    </h4>
-                                                    <div
-                                                        className="space-y-2 text-sm text-gray-600"
-                                                        data-oid="ve9_aio"
-                                                    >
-                                                        <p data-oid="ixx4-m0">
-                                                            <strong data-oid="d1jlj0j">
-                                                                项目经理：
-                                                            </strong>{' '}
-                                                            [姓名] [电话] [邮箱]
-                                                        </p>
-                                                        <p data-oid="r4:sdqv">
-                                                            <strong data-oid="y:3mlz4">
-                                                                技术负责人：
-                                                            </strong>{' '}
-                                                            [姓名] [电话] [邮箱]
-                                                        </p>
-                                                        <p data-oid="xtc4itp">
-                                                            <strong data-oid="jom_gt_">
-                                                                业务负责人：
-                                                            </strong>{' '}
-                                                            [姓名] [电话] [邮箱]
-                                                        </p>
-                                                    </div>
-                                                </div>
-                                                <div
-                                                    className="bg-gray-50 p-4 rounded-lg"
-                                                    data-oid="tdfz2sm"
-                                                >
-                                                    <h4
-                                                        className="font-medium text-gray-900 mb-3"
-                                                        data-oid="wzb4qi8"
-                                                    >
-                                                        外部支持联系方式
-                                                    </h4>
-                                                    <div
-                                                        className="space-y-2 text-sm text-gray-600"
-                                                        data-oid="l5m_pg-"
-                                                    >
-                                                        <p data-oid="hueoahv">
-                                                            <strong data-oid="f.hn.__">
-                                                                中国物品编码中心：
-                                                            </strong>{' '}
-                                                            010-84295058
-                                                        </p>
-                                                        <p data-oid="vzqh5we">
-                                                            <strong data-oid="uc3c8yt">
-                                                                国家药监局：
-                                                            </strong>{' '}
-                                                            010-88330866
-                                                        </p>
-                                                        <p data-oid="3lbo6zt">
-                                                            <strong data-oid="5nupc5r">
-                                                                技术服务商：
-                                                            </strong>{' '}
-                                                            [联系方式]
-                                                        </p>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
                                     </div>
                                 </section>
-                            </div>
-
-                            {/* Document Footer */}
-                            <div
-                                className="p-8 border-t border-gray-200 bg-gray-50 text-center"
-                                data-oid=".1aeznu"
-                            >
-                                <p
-                                    className="text-lg font-semibold text-gray-900 mb-2"
-                                    data-oid="x15lia-"
-                                >
-                                    文档结束
-                                </p>
-                                <p className="text-sm text-gray-600 italic" data-oid="waewmv:">
-                                    *本模板可根据企业实际情况进行调整和完善*
-                                </p>
                             </div>
                         </div>
                     </div>
